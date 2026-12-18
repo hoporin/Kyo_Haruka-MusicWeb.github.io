@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-album="gentou" data-motion="poetic">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>ヨルシカ · 夜鹿書簡美術館 — Yorushika Literary Monograph</title>
+  <meta name="description" content="日本文学概念二人乐队 ヨルシカ（Yorushika / 夜鹿）交互式视听画册：8 张概念专辑与 14 首代表作幻灯音画剧场、艾米与艾尔玛书简档案、n-buna × suis 创作志与 B站官方影像画廊。">
+  <link rel="preconnect" href="https://fonts.loli.net">
+  <link rel="preconnect" href="https://gstatic.loli.net" crossorigin>
+  <link href="https://fonts.loli.net/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+SC:wght@300;400;500;700&family=Noto+Serif+SC:wght@400;600;700&family=Shippori+Mincho:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/motion.css">
+</head>
+<body>
+  <div class="washi-grain" aria-hidden="true"></div>
+
+  <!-- Minimal Translucent Museum Index Header -->
+  <header class="exhibition-header" id="exhibition-header">
+    <div class="header-wrap">
+      <div class="header-left">
+        <a href="../" class="portal-back" title="返回音乐总站">← 总站</a>
+        <span class="hairline-sep" aria-hidden="true"></span>
+        <a href="#prelude" class="brand-mincho" aria-label="ヨルシカ 回到序言">
+          <span class="brand-ja">ヨルシカ</span>
+          <span class="brand-sub">MONOGRAPH</span>
+          <span id="nav-lantern-dot" class="lantern-dot" aria-hidden="true"></span>
+        </a>
+      </div>
+
+      <nav class="index-nav" aria-label="画册章节目录">
+        <a href="#prelude" data-nav="prelude" class="is-active">序言</a>
+        <a href="#gallery" data-nav="gallery">幻灯画廊</a>
+        <a href="#creators" data-nav="creators">二人</a>
+        <a href="#letters" data-nav="letters">书简物语</a>
+        <a href="#cinema" data-nav="cinema">映像与年谱</a>
+      </nav>
+
+      <div class="header-right">
+        <button id="motion-toggle" class="btn-hairline" type="button" title="切换光影响应模式">光影: 诗意</button>
+        <button id="nav-lantern-btn" class="btn-lantern-pill" type="button">
+          <span class="lantern-glyph" aria-hidden="true">▶</span>
+          <span id="nav-track-label">又三郎</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- CHAPTER I: Nocturnal Japanese Book-Jacket Cover -->
+    <section id="prelude" class="prelude" aria-label="夜鹿书简画册序幕">
+      <canvas id="prelude-canvas" class="prelude-canvas" aria-hidden="true"></canvas>
+
+      <div class="prelude-inner container">
+        <!-- Left Preface Column -->
+        <div class="prelude-preface">
+          <p class="eyebrow-mono">MONOGRAPH NO. 02 · 2017 — 2026 · 8 VOLUMES · 14 TRACKS</p>
+          <p class="preface-latin">Yorushika — Letters, Summer Ghosts &amp; Magic Lanterns</p>
+          <h1 class="preface-title">夜鹿書簡美術館</h1>
+          <p class="preface-lead">
+            把未曾寄出的信、夏夜的积雨云与世界文学的残影，谱成十四段流动的光。创作者退居画外，只留文字、旋律与你自己的夏天。
+          </p>
+
+          <div class="prelude-actions">
+            <button id="prelude-ignite-btn" class="wax-seal-btn" type="button">
+              <span class="seal-ring" aria-hidden="true"></span>
+              <span class="seal-text">
+                <strong id="prelude-ignite-main">灯りを点す</strong>
+                <small id="prelude-ignite-sub">点亮幻灯 · 开启音画同步</small>
+              </span>
+            </button>
+            <a href="#gallery" class="btn-editorial-link">步入八卷画廊 ↓</a>
+          </div>
+
+          <div class="constellation-bar" aria-label="八张专辑快速切幕">
+            <span class="constellation-label">VOLUMES</span>
+            <div id="prelude-constellation" class="constellation-dots" role="group"></div>
+          </div>
+        </div>
+
+        <!-- Center Gallery Exhibition Triptych -->
+        <div class="prelude-triptych" aria-label="专辑视觉陈列">
+          <figure class="triptych-side is-back-left">
+            <img src="assets/covers/03-dakaboku.jpg" alt="だから僕は音楽を辞めた 专辑封面" loading="eager">
+          </figure>
+          <figure class="triptych-center" id="prelude-active-frame">
+            <div class="lantern-halo" aria-hidden="true"></div>
+            <img id="prelude-active-cover" src="assets/covers/07-gentou.jpg" alt="幻燈 专辑封面" fetchpriority="high">
+            <figcaption id="prelude-active-caption">VII · 幻燈（2023）</figcaption>
+          </figure>
+          <figure class="triptych-side is-back-right">
+            <img src="assets/covers/08-ninishou.jpg" alt="二人称 专辑封面" loading="eager">
+          </figure>
+        </div>
+
+        <!-- Right Vertical Japanese Book Spine Calligraphy -->
+        <aside class="prelude-vertical" aria-label="日语竖排题字">
+          <div class="vertical-title-ja">ヨルシカ</div>
+          <div class="vertical-rule" aria-hidden="true"></div>
+          <p class="vertical-epigraph">「夜しかもう眠れずに」</p>
+        </aside>
+      </div>
+
+      <!-- Subtle bottom lyric whisper strip -->
+      <div class="prelude-whisper" id="prelude-whisper" aria-live="polite">
+        <div class="container whisper-inner">
+          <span id="whisper-meta" class="eyebrow-mono">VII · 幻燈 — 又三郎</span>
+          <span id="whisper-lyric" class="whisper-lyric">どっどど どどうど どどうど どどう</span>
+          <span class="whisper-keys">Space 播放 · 1–8 换卷 · V 竖排歌词 · C 乐章高潮</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- CHAPTER II: The Crown Jewel — 8-Volume / 14-Track Magic Lantern Salon -->
+    <section id="gallery" class="chapter-section gallery-section">
+      <div class="container">
+        <header class="chapter-head">
+          <div class="chapter-head-left">
+            <span class="chapter-num">CHAPTER I // DISCOGRAPHY SALON</span>
+            <h2 class="chapter-title">八卷文库与幻灯听觉画廊</h2>
+          </div>
+          <p class="chapter-intro">
+            点选任意一卷唱片，整座美术馆的光线与纸色将随之流转；每卷收录 1–2 首精选代表曲目，支持竖排/横排同步歌词与诗意光影卡点。
+          </p>
+        </header>
+
+        <!-- Horizontal 8-Volume Paperback / Gallery Spine Shelf -->
+        <div id="album-shelf" class="album-shelf" role="tablist" aria-label="八张专辑书架"></div>
+
+        <!-- Full-Width Atmospheric Magic Lantern Projection Stage -->
+        <div id="lantern-salon" class="lantern-salon">
+          <canvas id="salon-canvas" class="salon-canvas" aria-hidden="true"></canvas>
+
+          <!-- Top Salon Bar -->
+          <div class="salon-top-bar">
+            <div class="salon-meta-left">
+              <span id="salon-vol-tag" class="salon-tag">VOL. VII · 2023</span>
+              <span id="salon-bpm-tag" class="salon-tag-dim">100.4 BPM</span>
+              <span id="salon-motif-tag" class="salon-tag-dim">LANTERN &amp; EMBER</span>
+            </div>
+
+            <div class="salon-meta-right">
+              <div id="album-track-pills" class="track-pills" role="group" aria-label="本卷收录试听曲目"></div>
+              <button id="lyric-orient-toggle" class="btn-hairline btn-sm" type="button" title="切换竖排/横排歌词排版">横排歌词</button>
+            </div>
+          </div>
+
+          <!-- Centerpiece Exhibition Artwork + Literary Kinetic Lyrics -->
+          <div class="salon-stage-body">
+            <div class="salon-plate-col">
+              <div id="salon-artwork-wrap" class="salon-artwork-wrap">
+                <div class="artwork-aura" aria-hidden="true"></div>
+                <img id="salon-cover" src="assets/covers/07-gentou.jpg" alt="当前专辑封面">
+              </div>
+              <div class="salon-now-meta">
+                <h3 id="salon-track-title">又三郎</h3>
+                <p id="salon-album-sub">幻燈 · Art Book Album (2023)</p>
+              </div>
+            </div>
+
+            <div id="salon-lyric-box" class="salon-lyric-box" data-orient="horizontal" aria-live="polite">
+              <p id="salon-lyric-prev" class="s-lyric is-prev">&nbsp;</p>
+              <p id="salon-lyric-current" class="s-lyric is-current">点击灯火播放，展开同步歌词与光影</p>
+              <p id="salon-lyric-next" class="s-lyric is-next">&nbsp;</p>
+            </div>
+          </div>
+
+          <!-- Bottom Salon Acoustic Console -->
+          <div class="salon-console">
+            <div class="silk-wave-wrap" id="silk-wave-wrap" title="点击或拖动丝线波形跳转进度">
+              <canvas id="silk-wave-canvas" class="silk-wave-canvas"></canvas>
+              <span id="silk-wave-tip" class="silk-wave-tip" aria-hidden="true">00:00</span>
+            </div>
+
+            <div class="salon-transport">
+              <div class="transport-left">
+                <button id="btn-prev-track" class="btn-circle" type="button" aria-label="上一首">‹</button>
+                <button id="btn-play-salon" class="btn-circle-play" type="button" aria-label="播放或暂停">
+                  <span id="salon-play-glyph" aria-hidden="true">▶</span>
+                </button>
+                <button id="btn-next-track" class="btn-circle" type="button" aria-label="下一首">›</button>
+                <span id="salon-timecode" class="timecode-mono">00:00 / 03:49</span>
+              </div>
+
+              <div class="transport-cues">
+                <span class="cue-prefix">乐章节点</span>
+                <div id="salon-cues" class="cue-pills"></div>
+              </div>
+
+              <label class="salon-vol" aria-label="音量">
+                <span>VOL</span>
+                <input id="salon-volume" type="range" min="0" max="1" step="0.01" value="0.85">
+              </label>
+            </div>
+          </div>
+        </div>
+
+        <!-- Curatorial Museum Catalog Notes (2 Balanced Editorial Columns below Salon) -->
+        <div class="catalog-grid">
+          <article class="catalog-essay">
+            <div id="catalog-badges" class="catalog-badges"></div>
+            <div class="catalog-heading">
+              <h3 id="catalog-title">幻燈</h3>
+              <span id="catalog-reading" class="catalog-reading">げんとう · 幻灯</span>
+            </div>
+            <p id="catalog-concept" class="catalog-concept"></p>
+
+            <div class="curatorial-notes">
+              <div class="curatorial-row">
+                <span class="curatorial-key">装帧与画作</span>
+                <p id="catalog-cover-note"></p>
+              </div>
+              <div class="curatorial-row">
+                <span class="curatorial-key">核心意象</span>
+                <p id="catalog-motif-note"></p>
+              </div>
+            </div>
+
+            <div id="catalog-links" class="catalog-links"></div>
+          </article>
+
+          <aside class="catalog-tracks" aria-label="专辑完整曲目索引">
+            <div class="catalog-tracks-head">
+              <span>INDEX · 完整收录曲目</span>
+              <span id="catalog-track-count" class="eyebrow-mono">25 TRACKS</span>
+            </div>
+            <ol id="catalog-tracklist" class="book-tracklist"></ol>
+            <details class="catalog-credits">
+              <summary>词曲与版权注记 · CREDITS</summary>
+              <ul id="catalog-credits-list"></ul>
+            </details>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- CHAPTER III: Anonymous Creators Monograph (n-buna × suis) -->
+    <section id="creators" class="chapter-section creators-section">
+      <div class="container">
+        <header class="chapter-head">
+          <div class="chapter-head-left">
+            <span class="chapter-num">CHAPTER II // THE TWO BEHIND THE CURTAIN</span>
+            <h2 class="chapter-title">退居画外的二人：n-buna × suis</h2>
+          </div>
+          <p class="chapter-intro" id="creators-philosophy"></p>
+        </header>
+
+        <!-- Poetic MV Exhibition Stills Diptych (No personal faces — true to Yorushika!) -->
+        <div class="mv-stills-diptych">
+          <figure class="museum-plate">
+            <img src="assets/media/video-thumbs/dakaboku-mv.jpg" alt="だから僕は音楽を辞めた 动画映像静帧" loading="lazy">
+            <figcaption><span>STILL 01 · 2019</span><span>《だから僕は音楽を辞めた》夏云与艾米的书桌</span></figcaption>
+          </figure>
+          <figure class="museum-plate">
+            <img src="assets/media/video-thumbs/hana-ni-bourei-mv.jpg" alt="花に亡霊 动画映像静帧" loading="lazy">
+            <figcaption><span>STILL 02 · 2020</span><span>《花に亡霊》海滨暮色与并肩的夏天</span></figcaption>
+          </figure>
+        </div>
+
+        <!-- Two Acoustic Ink-Ribbon Creator Monographs -->
+        <div id="creators-grid" class="creators-grid"></div>
+
+        <!-- Narrative Bio & Support Band Colophon -->
+        <div class="origin-monograph">
+          <div class="origin-col">
+            <span class="eyebrow-mono">NAME ORIGIN · 名字的由来</span>
+            <p id="band-name-origin"></p>
+            <div id="band-bio-paras" class="band-bio-paras"></div>
+          </div>
+          <div class="origin-quotes">
+            <div id="band-quotes-list" class="quotes-stack"></div>
+            <div id="support-band-note" class="support-note"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CHAPTER IV: Interactive String-Tied Manuscript Letter Envelopes -->
+    <section id="letters" class="chapter-section letters-section">
+      <div class="container">
+        <header class="chapter-head">
+          <div class="chapter-head-left">
+            <span class="chapter-num">CHAPTER III // EPISTOLARY ARCHIVE</span>
+            <h2 class="chapter-title">拆封书简：四大概念物语弧光</h2>
+          </div>
+          <p class="chapter-intro">
+            灵感取自《二人称》的蓝扣牛皮纸信封与艾米、艾尔玛的往复书信。点击任一封缄信笺，拆读横跨九年的文学线索，并直达对应唱片乐章。
+          </p>
+        </header>
+
+        <div id="envelope-row" class="envelope-row" role="tablist" aria-label="选择要拆封的书简"></div>
+
+        <article id="letter-desk" class="letter-desk" aria-live="polite">
+          <div class="letter-sheet">
+            <div class="letter-sheet-head">
+              <span id="letter-seal-code" class="eyebrow-mono">LETTER-01</span>
+              <div id="letter-motifs" class="letter-motifs"></div>
+            </div>
+            <h3 id="letter-title">艾米与艾尔玛的书简</h3>
+            <p id="letter-subtitle" class="letter-subtitle"></p>
+            <blockquote id="letter-excerpt" class="letter-excerpt"></blockquote>
+            <p id="letter-summary" class="letter-summary"></p>
+            <div id="letter-album-jumps" class="letter-jumps"></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- CHAPTER V: Minimalist Museum Screening Room (Bilibili Official MVs) -->
+    <section id="cinema" class="chapter-section cinema-section">
+      <div class="container">
+        <header class="chapter-head">
+          <div class="chapter-head-left">
+            <span class="chapter-num">CHAPTER IV // VISUAL SCREENING ROOM</span>
+            <h2 class="chapter-title">映像画廊 · 官方音乐录像</h2>
+          </div>
+          <p class="chapter-intro">
+            收录 6 支经核实的 Bilibili 高清官方 / 授权 MV。点击放映将自动暂停幻灯背景音乐，避免声道冲突。
+          </p>
+        </header>
+
+        <div class="screening-room">
+          <div class="matte-screen-frame">
+            <div class="matte-screen" id="matte-screen">
+              <img id="mv-poster" src="assets/media/video-thumbs/itte-mv.jpg" alt="MV 静态剧照" loading="lazy">
+              <button id="mv-play-btn" class="mv-play-trigger" type="button">
+                <span class="mv-play-circle" aria-hidden="true">▶</span>
+                <span>放映此卷映像</span>
+                <small>Bilibili 官方 / 授权源 · 自动暂停背景音乐</small>
+              </button>
+              <div id="mv-iframe-wrap" class="mv-iframe-wrap" hidden></div>
+            </div>
+
+            <div class="matte-plaque">
+              <div class="matte-plaque-text">
+                <span id="mv-meta-tag" class="eyebrow-mono">PLATE 01 · 2017 · BILIBILI</span>
+                <h3 id="mv-title">言って。 / 说吧。</h3>
+                <p id="mv-desc"></p>
+              </div>
+              <div class="matte-plaque-actions">
+                <button id="mv-close-btn" class="btn-hairline" type="button" hidden>结束放映</button>
+                <a id="mv-ext-link" class="btn-hairline" href="https://www.bilibili.com/video/BV19x41167us" target="_blank" rel="noopener noreferrer">
+                  前往 B站 观看 ↗
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div id="mv-filmstrip" class="mv-filmstrip" role="listbox" aria-label="选择映像作品"></div>
+        </div>
+
+        <!-- Chronology List (2017-2026) -->
+        <div class="chronology-wrap">
+          <div class="chronology-head">
+            <span class="chapter-num">CHRONOLOGY // 2017 — 2026</span>
+            <h3>夜鹿九年年谱</h3>
+          </div>
+          <ol id="chronology-list" class="chronology-list"></ol>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- CHAPTER VI: Japanese Book Okuzuke (奥付 / Colophon) & Built-in Disclaimer -->
+  <footer id="colophon" class="okuzuke-footer">
+    <div class="container">
+      <div class="okuzuke-top">
+        <div class="okuzuke-title-group">
+          <span class="eyebrow-mono">OKUZUKE // 夜鹿書簡美術館 · 奥付</span>
+          <div class="okuzuke-display">また、夏のどこかで。</div>
+        </div>
+        <button id="colophon-next-btn" class="btn-lantern-pill btn-lg" type="button">
+          翻阅下一卷唱片 →
+        </button>
+      </div>
+
+      <div class="okuzuke-grid">
+        <div class="okuzuke-col">
+          <h4>馆藏与声源 · ARCHIVE</h4>
+          <ul>
+            <li><strong>发行厂牌</strong>：Polydor Records / Universal Music Japan（早期 U&amp;R Records）</li>
+            <li><strong>收录规模</strong>：8 张概念作品 · 14 首工作区代表曲目与同步日文 LRC 歌词</li>
+            <li><strong>装帧灵感</strong>：加藤隆《幻燈》油画、盲压《創作》稿纸与《二人称》蓝扣书信</li>
+          </ul>
+        </div>
+
+        <div class="okuzuke-col">
+          <h4>官方与正版聆听 · OFFICIAL</h4>
+          <ul id="footer-official-links" class="okuzuke-links"></ul>
+        </div>
+
+        <div class="okuzuke-col">
+          <h4>阅读与聆听快捷键 · SHORTCUTS</h4>
+          <div class="key-list">
+            <span><kbd>Space</kbd> 播放 / 暂停</span>
+            <span><kbd>1</kbd>–<kbd>8</kbd> 切换八卷专辑</span>
+            <span><kbd>V</kbd> 竖排 / 横排歌词</span>
+            <span><kbd>C</kbd> 跳转乐章高潮</span>
+            <span><kbd>←</kbd><kbd>→</kbd> 进退 5 秒</span>
+          </div>
+        </div>
+      </div>
+
+      <aside class="disclaimer-plate" aria-label="版权与免责声明">
+        <span class="eyebrow-mono">DISCLAIMER // 版权与免责声明</span>
+        <p>
+          本页面为非官方乐迷自制致敬画册，<strong>仅用于个人学习、网页视觉创意展示及小范围同好交流，绝不作任何商业用途，亦不包含任何广告、收费或盈利行为</strong>。页面中所引用的音乐作品、歌词、专辑封面艺术、动画静帧及外部 Bilibili 视频链接，其著作权及一切合法权益均归原权利人（ヨルシカ / n-buna / suis、Universal Music Japan、加藤隆及各原制作团队与出版方）所有。请通过官方网站、Apple Music、正版实体唱片与官方视频频道支持乐队创作。<strong>如本页面任何内容不慎侵犯了您的合法权益，请告知作者，收到通知后将第一时间核实并彻底删除相关内容或下线页面。</strong>
+        </p>
+      </aside>
+
+      <div class="okuzuke-bottom">
+        <span>ヨルシカ · YORUSHIKA MONOGRAPH (2017—2026)</span>
+        <span>非官方乐迷致敬页 · 仅个人非商业交流使用 · 侵删</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Slim Frosted Vellum Bookmark Floating Audio Ribbon (Hidden while in Prelude) -->
+  <aside id="bookmark-dock" class="bookmark-dock" aria-label="底部书签播放器">
+    <div class="bookmark-inner">
+      <div class="bm-left">
+        <img id="bm-cover" class="bm-cover" src="assets/covers/07-gentou.jpg" alt="当前封面">
+        <div class="bm-info">
+          <strong id="bm-track">又三郎</strong>
+          <span id="bm-album">VII · 幻燈</span>
+        </div>
+      </div>
+
+      <div class="bm-controls">
+        <button id="bm-prev" class="bm-btn" type="button" aria-label="上一首">‹</button>
+        <button id="bm-play" class="bm-btn bm-btn-main" type="button" aria-label="播放或暂停">▶</button>
+        <button id="bm-next" class="bm-btn" type="button" aria-label="下一首">›</button>
+      </div>
+
+      <div class="bm-center">
+        <div class="bm-lyric-row">
+          <span id="bm-lyric" class="bm-lyric">どっどど どどうど どどうど どどう</span>
+          <span id="bm-time" class="bm-time">00:00 / 03:49</span>
+        </div>
+        <div id="bm-progress" class="bm-progress" role="slider" tabindex="0" aria-label="播放进度" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+          <div id="bm-progress-fill" class="bm-progress-fill"></div>
+          <div id="bm-cue-dots" class="bm-cue-dots" aria-hidden="true"></div>
+        </div>
+      </div>
+
+      <div class="bm-right">
+        <button id="bm-cue-btn" class="btn-hairline btn-sm" type="button" title="跳至下一处乐章高潮">高潮</button>
+        <input id="bm-volume" class="bm-volume" type="range" min="0" max="1" step="0.01" value="0.85" aria-label="底部音量">
+        <button id="bm-collapse" class="bm-btn" type="button" aria-label="收起或展开书签栏">▾</button>
+      </div>
+    </div>
+  </aside>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,192 @@
+/* ==========================================================================
+   CHINESE FOOTBALL — Beat-Synced Motion Choreography & Reduced-Motion Rules
+   Driven by live CSS variables (--beat-kick, --beat-snare, --audio-*)
+   ========================================================================== */
+
+/* Beat-Reactive Top Header LED */
+.beat-dot {
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--accent);
+  border: 1.5px solid var(--ink);
+  transform: scale(calc(1 + var(--beat-kick) * 0.55));
+  box-shadow: 0 0 calc(var(--beat-kick) * 10px) var(--accent);
+  transition: background-color 0.4s ease;
+  will-change: transform;
+}
+
+/* Hero Monumental Wordmark Micro-Impact on Kick Beats */
+.band-wordmark {
+  transform: skewX(-6deg) scale(calc(1 + var(--beat-kick) * 0.022));
+  transform-origin: left center;
+  will-change: transform;
+}
+
+.hero-seal {
+  transform: rotate(calc(-4deg + var(--beat-snare) * 2.5deg)) scale(calc(1 + var(--beat-snare) * 0.04));
+  will-change: transform;
+}
+
+/* Vinyl 33 1/3 RPM Spin */
+@keyframes vinylSpin {
+  from { transform: translateY(-50%) rotate(0deg); }
+  to { transform: translateY(-50%) rotate(360deg); }
+}
+
+.vinyl-disc {
+  animation: vinylSpin 5.4s linear infinite;
+  animation-play-state: paused;
+}
+
+body.is-playing .vinyl-disc {
+  animation-play-state: running;
+}
+
+/* Sleeve Elastic Beat-Punch */
+.vinyl-assembly {
+  transform: scale(calc(1 + var(--beat-kick) * 0.055)) rotate(calc(var(--beat-snare) * -1.4deg));
+  will-change: transform;
+}
+
+.sleeve-frame {
+  box-shadow:
+    calc(7px + var(--beat-kick) * 5px)
+    calc(7px + var(--beat-kick) * 5px)
+    0 var(--shadow-color);
+  will-change: box-shadow;
+}
+
+/* Manga Exclamation Stamp "!" Burst on Kick Hits */
+.manga-bang {
+  opacity: 0;
+  transform: translate(8px, -8px) scale(0.55) rotate(14deg);
+  transition: opacity 0.14s ease-out, transform 0.16s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.beat-stage-panel.is-kick-hit .manga-bang {
+  opacity: 1;
+  transform: translate(0, 0) scale(1.12) rotate(8deg);
+}
+
+/* Stage Beat Badge Flash */
+.beat-badge {
+  opacity: 0.2;
+  transform: scale(0.92);
+  transition: opacity 0.12s ease, transform 0.14s cubic-bezier(0.2, 1, 0.3, 1);
+}
+
+.beat-stage-panel.is-kick-hit .beat-badge,
+.beat-stage-panel.is-snare-hit .beat-badge,
+.beat-stage-panel.is-climax-hit .beat-badge {
+  opacity: 1;
+  transform: scale(1.06);
+}
+
+.beat-stage-panel.is-climax-hit {
+  box-shadow: 0 0 0 3px var(--accent), 10px 10px 0 var(--shadow-color);
+}
+
+/* Live Stage Micro EQ Bars */
+.stage-eq i[data-band="bass"] { transform: scaleY(calc(0.14 + var(--audio-bass) * 0.86)); }
+.stage-eq i[data-band="mid"]  { transform: scaleY(calc(0.14 + var(--audio-mid) * 0.86)); }
+.stage-eq i[data-band="high"] { transform: scaleY(calc(0.14 + var(--audio-high) * 0.86)); }
+.stage-eq i[data-band="rms"]  { transform: scaleY(calc(0.14 + var(--audio-rms) * 0.86)); }
+
+/* Kinetic Synchronized Lyric Snap Entrance */
+@keyframes lyricSnap {
+  0% {
+    opacity: 0;
+    transform: translateY(10px) skewX(-4deg);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) skewX(0deg);
+  }
+}
+
+.lyric-line.is-current.is-fresh {
+  animation: lyricSnap 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.hero-lyric-strip.is-beat-pulse .lyric-text {
+  color: var(--accent);
+}
+
+/* Live Stage Photo Spotlight Audio Pulse */
+.live-stage-glow {
+  opacity: calc(0.12 + var(--audio-rms) * 0.42);
+  transition: opacity 0.1s linear;
+}
+
+/* Member Card Instrument-Linked Border Reaction */
+.member-card.is-band-active {
+  border-color: var(--accent);
+  box-shadow: 6px 6px 0 var(--accent);
+}
+
+/* Recording Dot Blink */
+@keyframes recBlink {
+  0%, 49% { opacity: 1; }
+  50%, 100% { opacity: 0.25; }
+}
+
+.rec-dot {
+  animation: recBlink 1.4s steps(1) infinite;
+}
+
+/* Dock Mini Cover Beat Bounce */
+.dock-cover {
+  transform: scale(calc(1 + var(--beat-kick) * 0.06));
+  will-change: transform;
+}
+
+/* Subtle Mode (40% damped motion, no flashes/rotations) */
+:root[data-fx="subtle"] .band-wordmark {
+  transform: skewX(-6deg) scale(calc(1 + var(--beat-kick) * 0.008));
+}
+:root[data-fx="subtle"] .hero-seal {
+  transform: rotate(-4deg);
+}
+:root[data-fx="subtle"] .vinyl-assembly {
+  transform: scale(calc(1 + var(--beat-kick) * 0.02));
+}
+:root[data-fx="subtle"] .sleeve-frame {
+  box-shadow: 7px 7px 0 var(--shadow-color);
+}
+:root[data-fx="subtle"] .beat-stage-panel.is-climax-hit {
+  box-shadow: var(--panel-shadow);
+}
+
+/* Off Mode & Prefers-Reduced-Motion */
+:root[data-fx="off"] .band-wordmark {
+  transform: skewX(-6deg);
+}
+:root[data-fx="off"] .hero-seal {
+  transform: rotate(-4deg);
+}
+:root[data-fx="off"] .vinyl-assembly,
+:root[data-fx="off"] .dock-cover,
+:root[data-fx="off"] .beat-dot {
+  transform: none;
+  box-shadow: none;
+}
+:root[data-fx="off"] .vinyl-disc,
+:root[data-fx="off"] .rec-dot {
+  animation: none;
+}
+:root[data-fx="off"] .manga-bang {
+  display: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .vinyl-disc,
+  .rec-dot,
+  .lyric-line.is-current.is-fresh {
+    animation: none !important;
+  }
+}

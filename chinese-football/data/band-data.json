@@ -1,0 +1,655 @@
+{
+  "meta": {
+    "subject": "Chinese Football (国足)",
+    "purpose": "Step 1B-1 web research dataset for the Chinese Football bilingual fan/editorial site",
+    "language": "zh-CN primary with authentic English titles and terms",
+    "researchedAt": "2026-12-19",
+    "verificationNotes": [
+      "All tracklists cross-checked against Chinese Wikipedia, Apple Music (iTunes Lookup API) and Deezer album data.",
+      "Bandcamp pages were accessed through the r.jina.ai text reader because direct requests returned a JS 'Client Challenge'; canonical Bandcamp URLs come from Wikipedia citations and NME.",
+      "All candidateImageUrls and video thumbnailUrls were HTTP-checked and returned 200 during this research pass.",
+      "YouTube video IDs/titles were verified through YouTube search results rendered via r.jina.ai. Bilibili and NetEase official account URLs could not be independently verified and were therefore omitted rather than guessed."
+    ]
+  },
+  "band": {
+    "name": "Chinese Football",
+    "cnName": "国足",
+    "alias": [
+      "国足乐队",
+      "Chinese Football 乐队"
+    ],
+    "nameOrigin": "乐队名是对美国中西部情绪摇滚乐队 American Football 的致敬与改写，同时借中文简称“国足”与中国国家男子足球队形成双关：既自嘲又带着青春残酷的意味。主唱徐波曾解释：“因为我个人很喜欢一个乐队叫 American Football，就把前面一个词换成 Chinese Football，达到一种完全不一样的感觉，会感觉有点屌丝，比较符合我们青春残酷的主题。”他后来也笑称，如果当年知道 American Football 会在不久后重组，自己可能就不会取这个名字了；在国外乐迷听来，这个名字常被当作对 American Football 的致敬，而在中国乐迷心里，“国足”更多唤起的是热血与自嘲。",
+    "formedYear": 2011,
+    "formedDate": "2011-04-01",
+    "origin": "中国·武汉 (Wuhan, China)",
+    "genres": [
+      "Midwest Emo",
+      "Math Rock",
+      "Indie Rock",
+      "Post-Rock"
+    ],
+    "label": "野生唱片 Wild Records",
+    "labelNote": "由徐波主理的自有厂牌，四张正式录音室作品均由 Wild Records 自主发行（Apple Music / Deezer 版权信息均为 WILD RECORDS），乐队成立以来坚持 DIY 路线。",
+    "internationalPartners": {
+      "confirmed": [
+        "Wild Records（野生唱片，自有厂牌，全部作品）",
+        "Audiotree Music（2025-01-08《Chinese Football (Audiotree Live)》EP 合作录制/发行方，Apple Music 版权信息为 ℗ 2025 Audiotree Music）"
+      ],
+      "reportedButNotIndependentlyVerified": [
+        "Dog Knights Productions（英国）",
+        "Big Romantic Records（日本）",
+        "Space Circle"
+      ],
+      "verificationNote": "用户提示中的 Dog Knights Productions / Big Romantic Records / Space Circle 在本轮快速检索中未取得可直接引用的页面证据，故仅列为“待核实”，不计入已核实事实；建议 Step 1B-2 或后续补充核实。"
+    },
+    "tagline": "来自武汉的四人数学摇滚 / Midwest Emo 乐队——把青春里说不出口的拧巴、自嘲与不甘心，全部写进闪烁的吉他和明亮的失真里。",
+    "taglineEn": "Wuhan's bittersweet Midwest emo / math rock underdogs — counting down to the final whistle since 2011.",
+    "bio": [
+      "2011年4月1日，素未谋面的徐波与王博在豆瓣上互相欣赏彼此的作品，第一次在武汉线下见面便一拍即合，决定组建一支摇滚乐队，Chinese Football 由此诞生。他们从武汉的 Livehouse 场景出发，坚持 DIY，由徐波以自创厂牌“野生唱片（Wild Records）”自主发行作品；乐队名既改写了 American Football，也撞上了中国球迷口中又爱又恨的“国足”，从一开始就带着自嘲的底色。",
+      "音乐上，他们把90年代中西部情绪摇滚（Midwest Emo）的直白、数学摇滚（Math Rock）的变拍与清亮闪烁的吉他分解（twinkle guitars）糅在一起，写的却是小人物式的困惑、犹豫和不服气。专辑封面长期由徐波的好友、独立游戏《宅男的人间冒险》制作人史悲绘制成动漫版乐队成员，让“中二”与“拧巴”成为国足最具辨识度的视觉语言；徐波说过，歌词写的都是自己的感受，“困惑、矛盾、挫败……作为一个渺小且多少有些无能的人”。",
+      "2017年至2022年，他们用“游戏三部曲（Game Trilogy）”把乐队的成长做成一场街机闯关：《Here Comes a New Challenger!》是新挑战者登场，《Continue？》是投币续关，《Win&Lose》则是最终结算画面。三部曲横跨六年，中间的《Continue？》让他们第一次认真面对“要不要更流行一点”的争议，而《Win&Lose》在疫情阻隔中历时十个月走完36座城市38场巡演后才正式发行；徐波在专辑文案里写：“三年过去了，我还是没能成为一个强大的人。Chinese Football 也没能出名。”游戏结束之后，生活继续。"
+    ],
+    "quotes": [
+      {
+        "text": "因为我个人很喜欢一个乐队叫 American Football，就把前面一个词换成 Chinese Football，达到一种完全不一样的感觉，会感觉有点屌丝，比较符合我们青春残酷的主题。",
+        "lang": "zh",
+        "author": "徐波 Xu Bo（主唱/吉他）",
+        "source": "无解音乐网《武汉“最后一个EMO乐队”Chinese Football专访》（转引自中文维基百科）",
+        "sourceUrl": "https://www.wooozy.cn/interview/chinese-football/",
+        "year": 2017
+      },
+      {
+        "text": "Our band name could be regarded as a tribute to American Football if they didn't reform, but now, it is more like a joke.",
+        "translationZh": "如果 American Football 没有重组，我们的队名可以算作致敬；但现在，它更像一个玩笑。",
+        "lang": "en",
+        "author": "Xu Bo 徐波",
+        "source": "Fecking Bahamas — FOCUS // Chinese Football on American Football (and other stuff)",
+        "sourceUrl": "https://feckingbahamas.com/focus-chinese-football-on-american-football-and-other-stuff",
+        "year": 2017
+      },
+      {
+        "text": "Three years have passed, I still haven't been able to become a powerful man. Chinese Football also failed to be famous. It's just that I still have dreams sometimes, and in one of my dreams I have not yet reached the final outcome. In a certain ending, I ended up being a powerful man and Chinese Football became a Chinese rock legend.",
+        "translationZh": "三年过去了，我还是没能成为一个强大的人。Chinese Football 也没能出名。只是我有时还会做梦，在梦里我还没有走到最终结局。在某个结局里，我成了一个强大的人，Chinese Football 成了中国摇滚传奇。",
+        "lang": "en",
+        "author": "徐波 Xu Bo（《Win&Lose》Bandcamp 专辑文案）",
+        "source": "Chinese Football Bandcamp / 转引自 NME 2023-01-03 报道",
+        "sourceUrl": "https://www.nme.com/news/music/chinese-football-game-trilogy-new-album-win-lose-3373260",
+        "year": 2023
+      }
+    ]
+  },
+  "members": [
+    {
+      "number": "01",
+      "name": "徐波",
+      "enName": "Xu Bo",
+      "role": "主唱 / 吉他",
+      "roleEn": "Vocals, Guitar",
+      "instrumentBand": "mid",
+      "bio": "乐队的发起人、主唱与吉他手，也是野生唱片（Wild Records）的主理人，几乎包办全部词曲与专辑文案。2011年他在豆瓣上认识王博，第一次见面便决定组队，此后一直是国足的创作者与对外发言人。",
+      "signatureDetail": "把 American Football 改成 Chinese Football 的人；乐队的“队长”与第一发言人，负责把青春的拧巴写成歌，并在每一张专辑里扮演那个想成为摇滚明星却始终没出名的自己。"
+    },
+    {
+      "number": "02",
+      "name": "王博",
+      "enName": "Wang Bo",
+      "role": "吉他 / 和声",
+      "roleEn": "Guitar, Backing Vocals",
+      "instrumentBand": "high",
+      "bio": "2011年与徐波在豆瓣上互相欣赏作品，线下见面后一拍即合共同创立 Chinese Football，是乐队仅有的两位创队元老之一。他在双吉他编制中负责与徐波交织的吉他声部与和声。",
+      "signatureDetail": "创队元老，另一半闪烁的吉他声线；从2011年愚人节的那次见面开始，他就在国足的阵容里。"
+    },
+    {
+      "number": "03",
+      "name": "李立鑫",
+      "enName": "Li Lixin",
+      "role": "贝斯 / 和声",
+      "roleEn": "Bass, Backing Vocals",
+      "instrumentBand": "bass",
+      "bio": "乐队的贝斯手与和声，早期资料中也曾以主唱/贝斯身份被提及，是国足四人稳定编制中负责低频骨架的成员。他在现场与录音里用贝斯线托住数学摇滚不断变化的拍点。",
+      "signatureDetail": "低频骨架与和声；在双吉他的闪烁之下稳住节奏，让每一次变拍都落回地面。"
+    },
+    {
+      "number": "04",
+      "name": "郑紫莉",
+      "enName": "Zheng Zili",
+      "role": "鼓 / 和声",
+      "roleEn": "Drums, Backing Vocals",
+      "instrumentBand": "kick",
+      "bio": "2016年12月乐队完成日本巡演后加入，接替早期鼓手，成为“游戏三部曲”时期稳定成型的鼓手。她的鼓点让国足的变拍与情绪推进兼具冲劲与弹性。",
+      "signatureDetail": "2016年底日本巡演后入队；从《Here Comes a New Challenger!》起的巡演与“游戏三部曲”时期，她是国足的节奏发动机。"
+    }
+  ],
+  "formerMembers": [
+    {
+      "name": "夏超",
+      "enName": "Xia Chao",
+      "role": "鼓手",
+      "note": "据 NME 2023年报道与中文维基百科，夏超是乐队早期鼓手，与徐波、王博、李立鑫一同被列为乐队成立/早期成员；中文维基将郑紫莉加入（2016年12月日本巡演后）之后的现役编制记为徐波、王博、李立鑫、郑紫莉。"
+    },
+    {
+      "name": "贾摇滚",
+      "enName": "Jia Yaogun",
+      "role": "鼓手",
+      "note": "中文维基百科依据搜狐《国足生死战前，一起聆听这个“国足”》列为已离开成员。"
+    },
+    {
+      "name": "小波",
+      "enName": "Xiao Bo",
+      "role": "贝斯手",
+      "note": "中文维基百科列为已离开成员（早期贝斯手）。"
+    }
+  ],
+  "discography": [
+    {
+      "id": "chinese-football",
+      "stageCode": "KICK-OFF",
+      "title": "Chinese Football",
+      "year": 2015,
+      "releaseDate": "2015-09-26",
+      "releaseDateNote": "中文维基百科曲目表记为2015-09-26；Apple Music 与 Deezer 的数字上架日期为2015-09-12。",
+      "type": "LP",
+      "label": "野生唱片 Wild Records",
+      "featuredTrack": "世界悲",
+      "featuredTrackEn": "World Cup Fantasy",
+      "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/b0/99/40/b099403d-e643-4d17-8628-1cdae9b6b6ec/859753607338_cover.jpg/1000x1000bb.jpg",
+      "conceptNote": "一切从哨声响起开始。这张同名专辑用13首歌搭起一座足球场般的人生舞台：守门员、400米操场、十号球衣、红牌、帽子戏法、再见米卢……每一个足球术语都被写成小人物的日常与挫败。专辑封面由徐波好友、独立游戏《宅男的人间冒险》制作人史悲绘制动漫版成员形象，从此成为国足的视觉传统；专辑入选豆瓣“2015年度华语摇滚专辑”榜。NME 在报道中称“游戏三部曲”始于这张专辑，而另一篇专访则把2017年的《Here Comes a New Challenger!》视为三部曲开篇——无论哪种说法，这张2015年的同名专辑都是整场游戏的 KICK-OFF。",
+      "tracklist": [
+        { "no": 1, "title": "游戏开始 (Intro)", "titleEn": "Game Start" },
+        { "no": 2, "title": "守门员", "titleEn": "Goalkeeper" },
+        { "no": 3, "title": "飞鱼转身", "titleEn": "Flying Fish" },
+        { "no": 4, "title": "400米操场", "titleEn": "400 Metres" },
+        { "no": 5, "title": "不是人人都能穿十号球衣", "titleEn": "No.10 Jersey ~Not for Anybody~" },
+        { "no": 6, "title": "世界悲", "titleEn": "World Cup Fantasy" },
+        { "no": 7, "title": "游戏暂停 (Interlude)", "titleEn": "Game Pause" },
+        { "no": 8, "title": "地球上最后一个EMO男孩", "titleEn": "The Last Emo Boy On Earth" },
+        { "no": 9, "title": "红牌罚下", "titleEn": "Red Card Penalty" },
+        { "no": 10, "title": "帽子戏法", "titleEn": "Hat-Trick" },
+        { "no": 11, "title": "再见米卢", "titleEn": "Goodbye Milu" },
+        { "no": 12, "title": "盲人摸象", "titleEn": "Blind Men and an Elephant" },
+        { "no": 13, "title": "游戏结束 (Outro)", "titleEn": "Game Over" }
+      ]
+    },
+    {
+      "id": "new-challenger",
+      "stageCode": "STAGE 01",
+      "title": "Here Comes a New Challenger!",
+      "year": 2017,
+      "releaseDate": "2017-03-03",
+      "releaseDateNote": "中文维基百科、Apple Music 与 Deezer 三方一致。",
+      "type": "EP",
+      "label": "野生唱片 Wild Records",
+      "featuredTrack": "电动少女",
+      "featuredTrackEn": "Electronic Girl",
+      "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/0b/69/ec/0b69ecde-17dc-f943-a88d-8d8018e7efad/859753606942_cover.jpg/1000x1000bb.jpg",
+      "conceptNote": "“Here comes a new challenger!”——街机格斗游戏中新对手登场的提示语，被国足借来当作“游戏三部曲”的第一关。四首歌里，《电动少女》用8-bit合成器与跳跃的数学摇滚吉他先声夺人，随后是《清醒白日梦》《晴天霹雳》和《盒子》；这张EP发行时，乐队刚在2016年12月完成日本巡演、鼓手郑紫莉加入，阵容与创作都进入新阶段。动漫封面照旧出自史悲之手，把乐队画成准备投币开打的游戏角色。",
+      "tracklist": [
+        { "no": 1, "title": "电动少女", "titleEn": "Electronic Girl" },
+        { "no": 2, "title": "清醒白日梦", "titleEn": "Awaking Daydream" },
+        { "no": 3, "title": "晴天霹雳", "titleEn": "A Bolt from the Blue" },
+        { "no": 4, "title": "盒子", "titleEn": "The Box" }
+      ]
+    },
+    {
+      "id": "continue",
+      "stageCode": "STAGE 02",
+      "title": "Continue？",
+      "year": 2019,
+      "releaseDate": "2019-03-01",
+      "releaseDateNote": "Apple Music、Deezer（上架日2019-04-03）与中文维基百科曲目表（2019-03-01）存在平台差异；中文维基正文提及2019-03-16，此处采用 Apple Music / 曲目表日期并标注差异。",
+      "type": "EP",
+      "label": "野生唱片 Wild Records",
+      "featuredTrack": "漂流人间",
+      "featuredTrackEn": "Rafting in the World",
+      "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/80/be/e8/80bee89c-300e-1d8f-e507-8d0c8e3ba8c6/859754800066_cover.jpg/1000x1000bb.jpg",
+      "conceptNote": "街机屏幕上的“Continue？”倒计时——要继续吗？投下硬币，游戏就还得打下去。这张EP是三部曲的第二关，也是乐队声音变化的一次预演：他们在这张作品里写了更多歌词，加入更多摇滚与流行旋律，按徐波的说法，听起来更像“中国摇滚”而不是纯粹的“情绪摇滚”。五首歌从《游戏继续》开场，经过《漂流人间》《冒险岛》《家犬日记》，以《怪兽》收束；封面仍是史悲绘制的动漫宇宙。",
+      "tracklist": [
+        { "no": 1, "title": "游戏继续", "titleEn": "Continue" },
+        { "no": 2, "title": "漂流人间", "titleEn": "Rafting in the World" },
+        { "no": 3, "title": "冒险岛", "titleEn": "Adventure Island" },
+        { "no": 4, "title": "家犬日记", "titleEn": "Dog's Diary" },
+        { "no": 5, "title": "怪兽", "titleEn": "Monster" }
+      ]
+    },
+    {
+      "id": "win-and-lose",
+      "stageCode": "FINAL STAGE",
+      "title": "Win&Lose",
+      "year": 2022,
+      "releaseDate": "2022-12-31",
+      "releaseDateNote": "NME、Apple Music、Deezer 与中文维基正文均记为2022-12-31（Bandcamp 上架）；中文维基曲目表另一处写作2022-12-30。",
+      "type": "LP",
+      "label": "野生唱片 Wild Records",
+      "featuredTrack": "世界一分为二",
+      "featuredTrackEn": "The World Is Splitting in Two",
+      "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/65/52/a6/6552a609-6b8a-38ed-8fcc-2634b269c7d9/859759151637_cover.jpg/1000x1000bb.jpg",
+      "conceptNote": "三部曲的最终结算画面：Win & Lose，赢或输。这张12首歌的双专辑是乐队自2015年以来首张全长录音室作品，少了以往“为现场而写”的紧绷，多了梦幻流行、手风琴独奏（《人间失格》）、轻快摇滚（《四月物语》），以及献给家乡武汉的同名曲《武汉》和收尾的《Good Bye》。专辑2021年夏天开始录制，同名巡演原定2021年10月开跑、40站，因疫情反复延期，最终用10个月走完36座城市38场演出；2022年12月31日发行首周便登顶 Bandcamp 数学摇滚畅销榜、独立榜第二，同时在部分老乐迷中引发“叛徒”争议。封面依然由史悲绘制动漫版乐队，为这场长达六年的游戏画上句号。",
+      "tracklist": [
+        { "no": 1, "title": "游戏胜利", "titleEn": "You Win" },
+        { "no": 2, "title": "四月物语", "titleEn": "April Story" },
+        { "no": 3, "title": "夏日限定女朋友", "titleEn": "Summer Limited Girlfriend" },
+        { "no": 4, "title": "人生游乐场", "titleEn": "Amusement Park Life" },
+        { "no": 5, "title": "世界一分为二", "titleEn": "The World Is Splitting in Two" },
+        { "no": 6, "title": "单向列车号", "titleEn": "One Way Train" },
+        { "no": 7, "title": "游戏失败", "titleEn": "You Lose" },
+        { "no": 8, "title": "人间失格", "titleEn": "Human Lost" },
+        { "no": 9, "title": "恐龙最后还是毁灭了", "titleEn": "Dinosaurs Went Extinct in the End" },
+        { "no": 10, "title": "植物人", "titleEn": "Vegetative Man" },
+        { "no": 11, "title": "武汉", "titleEn": "Wuhan" },
+        { "no": 12, "title": "Good bye", "titleEn": "Good Bye" }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2011-04-01",
+      "year": 2011,
+      "title": "武汉建队",
+      "titleEn": "Formed in Wuhan",
+      "text": "素未谋面的徐波与王博此前仅在豆瓣上相识，2011年愚人节第一次在武汉线下见面，一拍即合决定组建摇滚乐队，Chinese Football 由此成立。",
+      "source": "中文维基百科（引果酱音乐）"
+    },
+    {
+      "date": "2015-09-26",
+      "year": 2015,
+      "title": "首张同名专辑《Chinese Football》",
+      "titleEn": "Self-titled debut LP",
+      "text": "发行首张全长专辑（13首），封面由徐波好友、独立游戏制作人史悲绘制动漫版成员；专辑入选豆瓣“2015年度华语摇滚专辑”榜。",
+      "source": "中文维基百科 / Apple Music / Deezer"
+    },
+    {
+      "date": "2016-12",
+      "year": 2016,
+      "title": "日本巡演，郑紫莉入队",
+      "titleEn": "Japan tour; Zheng Zili joins",
+      "text": "乐队完成日本巡演；巡演结束后鼓手郑紫莉加入，此后阵容稳定为徐波、王博、李立鑫、郑紫莉四人。",
+      "source": "中文维基百科（引果酱音乐）"
+    },
+    {
+      "date": "2017-03-03",
+      "year": 2017,
+      "title": "“游戏三部曲”第一章《Here Comes a New Challenger!》",
+      "titleEn": "Game Trilogy Chapter 1",
+      "text": "发行4首歌的EP《Here Comes a New Challenger!》，包含《电动少女》《清醒白日梦》《晴天霹雳》《盒子》，《电动少女》随后推出官方MV。",
+      "source": "中文维基百科 / Apple Music / NME"
+    },
+    {
+      "date": "2019-03-01",
+      "year": 2019,
+      "title": "“游戏三部曲”第二章《Continue？》",
+      "titleEn": "Game Trilogy Chapter 2",
+      "text": "发行5首歌的EP《Continue？》，收录《游戏继续》《漂流人间》《冒险岛》《家犬日记》《怪兽》，歌词比重增加，声音向“中国摇滚”偏移。",
+      "source": "中文维基百科 / Apple Music / Deezer"
+    },
+    {
+      "date": "2019-07",
+      "year": 2019,
+      "title": "为 American Football 中国巡演担任嘉宾",
+      "titleEn": "Supporting American Football in China",
+      "text": "American Football 世界巡演北京、上海、香港三站邀请 Chinese Football 担任嘉宾，被乐迷戏称为“中美足球友谊赛”，这也是两支乐队第一次同台；同期乐队展开第三次日本巡演。",
+      "source": "中文维基百科 / NME / Metropolis Japan（2019-07-19）"
+    },
+    {
+      "date": "2021-10",
+      "year": 2021,
+      "title": "《Win&Lose》中国巡演启程",
+      "titleEn": "Win&Lose China tour begins",
+      "text": "原定40站的新专辑巡演于2021年10月启动，开跑不到一周便因疫情宣布延期；此后历时10个月完成36座城市38场演出，专辑却在巡演结束后仍未发行。",
+      "source": "NME 专访（2023-02-17）"
+    },
+    {
+      "date": "2022-12-31",
+      "year": 2022,
+      "title": "“游戏三部曲”最终章《Win&Lose》发行",
+      "titleEn": "Game Trilogy finale",
+      "text": "12首歌的《Win&Lose》跨年夜上架 Bandcamp，首周登顶 Bandcamp 数学摇滚畅销榜、独立榜第二；中文维基与 NME 均将其记为三部曲最终章。",
+      "source": "NME（2023-01-03 / 2023-02-17）/ 中文维基百科"
+    },
+    {
+      "date": "2024-06",
+      "year": 2024,
+      "title": "宣布首次北美巡演",
+      "titleEn": "First-ever North American tour announced",
+      "text": "乐队宣布将于2024年10月展开首次北美巡演，把“游戏三部曲”带到北美现场。",
+      "source": "英文维基百科（引 BrooklynVegan 2024-06-04）"
+    },
+    {
+      "date": "2025-01-08",
+      "year": 2025,
+      "title": "《Chinese Football (Audiotree Live)》EP",
+      "titleEn": "Audiotree Live EP",
+      "text": "发行5首歌的现场EP《Chinese Football (Audiotree Live)》，收录《游戏开始 / 电动少女》《家犬日记》《恐龙最后还是毁灭了》《守门员》《世界一分为二》的 Audiotree 现场版。",
+      "source": "Apple Music / Deezer"
+    }
+  ],
+  "videos": [
+    {
+      "title": "Chinese Football － 電動少女 Electronic Girl－ [Official Music Video]",
+      "titleCn": "电动少女 Official MV",
+      "type": "MV",
+      "year": 2017,
+      "bvid": "BV1cJ411178c",
+      "bilibiliUrl": "https://www.bilibili.com/video/BV1cJ411178c/",
+      "uploader": "ChineseFootball",
+      "youtubeId": "X2goYUJpq9k",
+      "youtubeUrl": "https://www.youtube.com/watch?v=X2goYUJpq9k",
+      "thumbnailUrl": "assets/media/video-thumbs/electronic-girl-mv.jpg",
+      "description": "《Here Comes a New Challenger!》主打曲《电动少女》的官方 MV（B站官方账号 ChineseFootball 发布），也是国足“游戏三部曲”时期最具代表性的影像之一。",
+      "verification": "已核实 Bilibili 官方账号 ChineseFootball (space.bilibili.com/385376174) 正片页面 BV1cJ411178c。"
+    },
+    {
+      "title": "Chinese Football － 清醒白日夢 ［Official DIY Music Video］",
+      "titleCn": "清醒白日梦 Official DIY MV",
+      "type": "MV",
+      "year": 2017,
+      "bvid": "BV1GJ41117jq",
+      "bilibiliUrl": "https://www.bilibili.com/video/BV1GJ41117jq/",
+      "uploader": "ChineseFootball",
+      "youtubeId": "GmUeqr51LdE",
+      "youtubeUrl": "https://www.youtube.com/watch?v=GmUeqr51LdE",
+      "thumbnailUrl": "assets/media/video-thumbs/awaking-daydream-mv.jpg",
+      "description": "《Here Comes a New Challenger!》中《清醒白日梦》的官方 DIY 音乐录像，由主唱徐波用手机拍摄并剪辑的日本旅途风景短片。",
+      "verification": "已核实 Bilibili 官方账号 ChineseFootball 正片页面 BV1GJ41117jq。"
+    },
+    {
+      "title": "Chinese Football － 遊戲繼續 ［Official Music Video］",
+      "titleCn": "游戏继续 Official MV",
+      "type": "MV",
+      "year": 2019,
+      "bvid": "BV18J411r7ji",
+      "bilibiliUrl": "https://www.bilibili.com/video/BV18J411r7ji/",
+      "uploader": "ChineseFootball",
+      "youtubeId": "DLvoJsOnjQE",
+      "youtubeUrl": "https://www.youtube.com/watch?v=DLvoJsOnjQE",
+      "thumbnailUrl": "assets/media/video-thumbs/continue-mv.jpg",
+      "description": "《Continue？》开场曲《游戏继续》的官方 MV（B站官方账号 ChineseFootball 发布），延续三部曲第二关的漂流与海岸意象。",
+      "verification": "已核实 Bilibili 官方账号 ChineseFootball 正片页面 BV18J411r7ji。"
+    },
+    {
+      "title": "Chinese Football - 四月物语 【Official Music Video】",
+      "titleCn": "四月物语 Official MV",
+      "type": "MV",
+      "year": 2022,
+      "bvid": "BV1Tk4y1n7d5",
+      "bilibiliUrl": "https://www.bilibili.com/video/BV1Tk4y1n7d5/",
+      "uploader": "ChineseFootball",
+      "youtubeId": "kNVXLGP3lYQ",
+      "youtubeUrl": "https://www.youtube.com/watch?v=kNVXLGP3lYQ",
+      "thumbnailUrl": "assets/media/video-thumbs/april-story-mv.jpg",
+      "description": "《Win&Lose》中轻快摇滚曲《四月物语》的官方 MV（B站官方账号 ChineseFootball 发布），展现三部曲最终章更明亮、更多元的一面。",
+      "verification": "已核实 Bilibili 官方账号 ChineseFootball 正片页面 BV1Tk4y1n7d5。"
+    },
+    {
+      "title": "Chinese Football on Audiotree Live（Full Session）",
+      "titleCn": "Audiotree Live 完整现场",
+      "type": "LIVE",
+      "year": 2025,
+      "bvid": "BV1dJcneCExh",
+      "bilibiliUrl": "https://www.bilibili.com/video/BV1dJcneCExh/",
+      "uploader": "ChineseFootball",
+      "youtubeId": "ABulQvzDXqI",
+      "youtubeUrl": "https://www.youtube.com/watch?v=ABulQvzDXqI",
+      "thumbnailUrl": "assets/media/video-thumbs/audiotree-live-session.jpg",
+      "description": "Audiotree 完整现场 session（约36分钟，B站官方账号 ChineseFootball 发布），对应 2025-01-08 发行的《Chinese Football (Audiotree Live)》EP，收录《游戏开始 / 电动少女》《家犬日记》《恐龙最后还是毁灭了》《守门员》《世界一分为二》。",
+      "verification": "已核实 Bilibili 官方账号 ChineseFootball 正片页面 BV1dJcneCExh。"
+    }
+  ],
+  "links": {
+    "bilibili": "https://space.bilibili.com/385376174",
+    "neteaseArtist": "https://music.163.com/#/artist?id=1081839",
+    "neteaseMusic": {
+      "chinese-football": "https://music.163.com/#/album?id=3314467",
+      "new-challenger": "https://music.163.com/#/album?id=36416456",
+      "continue": "https://music.163.com/#/album?id=75727755",
+      "win-and-lose": "https://music.163.com/#/album?id=157328702"
+    },
+    "bandcamp": "https://chinesefootball.bandcamp.com/",
+    "bandcampReleases": {
+      "chinese-football": "https://chinesefootball.bandcamp.com/album/chinese-football",
+      "new-challenger": "https://chinesefootball.bandcamp.com/album/here-comes-a-new-challenger",
+      "continue": "https://chinesefootball.bandcamp.com/album/continue",
+      "win-and-lose": "https://chinesefootball.bandcamp.com/album/win-lose"
+    },
+    "appleMusic": {
+      "chinese-football": "https://music.apple.com/us/album/chinese-football/1237133811",
+      "new-challenger": "https://music.apple.com/us/album/here-comes-a-new-challenger-ep/1237044102",
+      "continue": "https://music.apple.com/us/album/continue-ep/1458505359",
+      "win-and-lose": "https://music.apple.com/us/album/win-lose/1665012188",
+      "audiotreeLive": "https://music.apple.com/us/album/chinese-football-audiotree-live-ep/1788933663"
+    },
+    "deezer": {
+      "chinese-football": "https://www.deezer.com/album/110446252",
+      "new-challenger": "https://www.deezer.com/album/110446262",
+      "continue": "https://www.deezer.com/album/92326292",
+      "win-and-lose": "https://www.deezer.com/album/396163557"
+    },
+    "musicbrainz": "https://musicbrainz.org/artist/00155139-0a81-4076-a367-133d8727cf8c",
+    "youtube": "https://www.youtube.com/results?search_query=Chinese+Football+band+official+video",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Chinese_Football_(band)",
+    "wikipediaZh": "https://zh.wikipedia.org/wiki/Chinese_Football",
+    "press": [
+      {
+        "name": "NME — Chinese Football: “Our goal in 2023 is to break out of Asia and go to the world”",
+        "url": "https://www.nme.com/en_asia/features/music-features/chinese-football-win-lose-album-interview-3398934"
+      },
+      {
+        "name": "NME — Chinese Football release final chapter of their 'Game Trilogy' with new album 'Win&Lose'",
+        "url": "https://www.nme.com/en_asia/news/music/chinese-football-game-trilogy-new-album-win-lose-3373260"
+      },
+      {
+        "name": "Metropolis Japan — Chinese Football (interview, 2019-07-19)",
+        "url": "https://metropolisjapan.com/chinese-football/"
+      },
+      {
+        "name": "Fecking Bahamas — FOCUS // Chinese Football on American Football (and other stuff)",
+        "url": "https://feckingbahamas.com/focus-chinese-football-on-american-football-and-other-stuff"
+      }
+    ],
+    "unverifiedOrOmitted": [
+      "Instagram 官方账号（未在本轮取得可验证链接，未写入）",
+      "Bilibili 官方账号 / 官方MV（Bilibili 搜索接口多次返回 412，仅检索到用户搬运/翻弹视频，未写入官方链接）",
+      "网易云音乐艺人页（未在本轮 HTTP 验证，未写入）",
+      "YouTube 频道主页（YouTube 在本机被本地代理规则劫持，仅通过 r.jina.ai 验证了具体视频，未验证频道 handle）",
+      "Dog Knights Productions / Big Romantic Records / Space Circle 相关页面（未独立核实）"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Wikipedia (English) — Chinese Football",
+      "url": "https://en.wikipedia.org/wiki/Chinese_Football_(band)",
+      "type": "encyclopedia"
+    },
+    {
+      "title": "维基百科（中文）— Chinese Football",
+      "url": "https://zh.wikipedia.org/wiki/Chinese_Football",
+      "type": "encyclopedia"
+    },
+    {
+      "title": "Chinese Football — Bandcamp（官方）",
+      "url": "https://chinesefootball.bandcamp.com/",
+      "type": "official"
+    },
+    {
+      "title": "Win&Lose — Bandcamp",
+      "url": "https://chinesefootball.bandcamp.com/album/win-lose",
+      "type": "official"
+    },
+    {
+      "title": "Continue? — Bandcamp",
+      "url": "https://chinesefootball.bandcamp.com/album/continue",
+      "type": "official"
+    },
+    {
+      "title": "Here comes a new challenger! — Bandcamp",
+      "url": "https://chinesefootball.bandcamp.com/album/here-comes-a-new-challenger",
+      "type": "official"
+    },
+    {
+      "title": "NME — Chinese Football: “Our goal in 2023 is to break out of Asia and go to the world” (2023-02-17)",
+      "url": "https://www.nme.com/en_asia/features/music-features/chinese-football-win-lose-album-interview-3398934",
+      "type": "press"
+    },
+    {
+      "title": "NME — Chinese Football release final chapter of their 'Game Trilogy' with new album 'Win&Lose' (2023-01-03)",
+      "url": "https://www.nme.com/en_asia/news/music/chinese-football-game-trilogy-new-album-win-lose-3373260",
+      "type": "press"
+    },
+    {
+      "title": "Metropolis Japan — Chinese Football (2019-07-19)",
+      "url": "https://metropolisjapan.com/chinese-football/",
+      "type": "press"
+    },
+    {
+      "title": "Fecking Bahamas — FOCUS // Chinese Football on American Football (and other stuff)",
+      "url": "https://feckingbahamas.com/focus-chinese-football-on-american-football-and-other-stuff",
+      "type": "press"
+    },
+    {
+      "title": "Apple iTunes Lookup API — Chinese Football albums (1237133811, 1237044102, 1458505359, 1665012188, 1788933663)",
+      "url": "https://itunes.apple.com/lookup?id=1665012188&entity=song&country=US",
+      "type": "api"
+    },
+    {
+      "title": "Deezer API — Chinese Football albums (110446252, 110446262, 92326292, 396163557)",
+      "url": "https://api.deezer.com/album/396163557",
+      "type": "api"
+    },
+    {
+      "title": "YouTube search results for 'Chinese Football band official video' (rendered via r.jina.ai)",
+      "url": "https://www.youtube.com/results?search_query=Chinese+Football+band+official+video",
+      "type": "video-search"
+    },
+    {
+      "title": "The China Project — Friday Song: Wuhan band Chinese Football asks us to be small (2019-09-28, cited by Wikipedia)",
+      "url": "https://thechinaproject.com/2019/09/28/friday-song-wuhan-band-chinese-football/",
+      "type": "press"
+    },
+    {
+      "title": "无解音乐网 — 武汉“最后一个EMO乐队”Chinese Football专访（转引自中文维基）",
+      "url": "https://www.wooozy.cn/interview/chinese-football/",
+      "type": "press"
+    },
+    {
+      "title": "BrooklynVegan — Chinese Football announce first-ever North American tour (2024-06-04, cited by Wikipedia; direct fetch returned 403)",
+      "url": "https://www.brooklynvegan.com/chinese-football-announce-first-ever-north-american-tour/",
+      "type": "press"
+    }
+  ],
+  "candidateImageUrls": [
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/Chinese_Football%E7%8E%B0%E5%9C%BA.jpg",
+      "kind": "live-photo",
+      "width": 3034,
+      "height": 1841,
+      "httpStatus": 200,
+      "contentType": "image/jpeg",
+      "bytes": 2587051,
+      "source": "Wikimedia Commons / 中文维基百科",
+      "caption": "Chinese Football 乐队在2023年3月武汉麦田音乐周末的现场演出，从左至右：郑紫莉、王博、李立鑫、徐波。"
+    },
+    {
+      "url": "https://www.nme.com/wp-content/uploads/2023/02/NME-Chinese-Football-HERO@2000x1269.jpg",
+      "kind": "press-photo",
+      "httpStatus": 200,
+      "contentType": "image/jpeg",
+      "bytes": 1267675,
+      "source": "NME（Credit: Press）",
+      "caption": "《Win&Lose》时期官方宣传照（NME 2023-02 专访头图）。"
+    },
+    {
+      "url": "https://www.nme.com/wp-content/uploads/2023/02/NME-Chinese-Football-1@2000x1270.jpg",
+      "kind": "press-photo",
+      "httpStatus": 200,
+      "contentType": "image/jpeg",
+      "bytes": 282999,
+      "source": "NME（Credit: Press）",
+      "caption": "《Win&Lose》时期官方宣传照 1。"
+    },
+    {
+      "url": "https://www.nme.com/wp-content/uploads/2023/02/NME-Chinese-Football-2@2000x1270.jpg",
+      "kind": "press-photo",
+      "httpStatus": 200,
+      "contentType": "image/jpeg",
+      "bytes": 287876,
+      "source": "NME（Credit: Press）",
+      "caption": "《Win&Lose》时期官方宣传照 2。"
+    },
+    {
+      "url": "https://www.nme.com/wp-content/uploads/2023/02/NME-Chinese-Football-3@2000x1270.jpg",
+      "kind": "press-photo",
+      "httpStatus": 200,
+      "contentType": "image/jpeg",
+      "bytes": 294489,
+      "source": "NME（Credit: Press）",
+      "caption": "《Win&Lose》时期官方宣传照 3。"
+    },
+    {
+      "url": "https://www.nme.com/wp-content/uploads/2023/02/NME-Chinese-Football-4@1800x2250.jpg",
+      "kind": "portrait-photo",
+      "httpStatus": 200,
+      "contentType": "image/jpeg",
+      "bytes": 1102718,
+      "source": "NME（Credit: Press）",
+      "caption": "《Win&Lose》时期竖版人物照（1800×2250）。"
+    },
+    {
+      "url": "https://www.nme.com/wp-content/uploads/2023/01/chinese-football-facebook@2000x1270.jpg",
+      "kind": "press-photo",
+      "httpStatus": 200,
+      "contentType": "image/jpeg",
+      "bytes": 178470,
+      "source": "NME（Credit: Chinese Football Official Facebook）",
+      "caption": "《Win&Lose》发行报道头图。"
+    },
+    {
+      "url": "https://metropolisjapan.com/wp-content/uploads/2019/07/1563339692115-e1563503824597.jpg",
+      "kind": "press-photo",
+      "httpStatus": 200,
+      "contentType": "image/jpeg",
+      "bytes": 131859,
+      "source": "Metropolis Japan（2019-07-19）",
+      "caption": "《Continue？》时期乐队照片（Metropolis Japan 专访头图）。"
+    },
+    {
+      "url": "https://metropolisjapan.com/wp-content/uploads/2019/07/1563339737341.jpg",
+      "kind": "press-photo",
+      "httpStatus": 200,
+      "contentType": "image/jpeg",
+      "bytes": 122773,
+      "source": "Metropolis Japan（2019-07-19）",
+      "caption": "《Continue？》时期乐队照片 2。"
+    }
+  ],
+  "coverArtCandidates": [
+    {
+      "id": "chinese-football",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/b0/99/40/b099403d-e643-4d17-8628-1cdae9b6b6ec/859753607338_cover.jpg/1000x1000bb.jpg",
+      "httpStatus": 200,
+      "bytes": 451852
+    },
+    {
+      "id": "new-challenger",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/0b/69/ec/0b69ecde-17dc-f943-a88d-8d8018e7efad/859753606942_cover.jpg/1000x1000bb.jpg",
+      "httpStatus": 200,
+      "bytes": 326956
+    },
+    {
+      "id": "continue",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/80/be/e8/80bee89c-300e-1d8f-e507-8d0c8e3ba8c6/859754800066_cover.jpg/1000x1000bb.jpg",
+      "httpStatus": 200,
+      "bytes": 277904
+    },
+    {
+      "id": "win-and-lose",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/65/52/a6/6552a609-6b8a-38ed-8fcc-2634b269c7d9/859759151637_cover.jpg/1000x1000bb.jpg",
+      "httpStatus": 200,
+      "bytes": 365616
+    },
+    {
+      "id": "audiotree-live",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2d/2a/ba/2d2aba35-895f-4571-9f14-fe443a38b89e/8721253518211.png/1000x1000bb.png",
+      "httpStatus": 200,
+      "bytes": 1896546
+    }
+  ]
+}

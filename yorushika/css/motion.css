@@ -1,0 +1,145 @@
+/* ==========================================================================
+   ヨルシカ — Poetic Audio-Reactive Motion & Lantern Light Choreography
+   Luminous, breathing, unhurried — zero harsh comic shakes or strobes
+   ========================================================================== */
+
+/* Breathing Lantern Pulse Dot */
+.lantern-dot {
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--accent);
+  transform: scale(calc(1 + var(--beat-kick) * 0.65));
+  box-shadow: 0 0 calc(6px + var(--beat-kick) * 14px) var(--accent);
+  will-change: transform, box-shadow;
+}
+
+/* Prelude Central Oil-Painting Ambient Lantern Halo */
+.lantern-halo {
+  position: absolute;
+  inset: -26%;
+  border-radius: 50%;
+  background: radial-gradient(circle, var(--accent) 0%, transparent 66%);
+  opacity: calc(0.18 + var(--audio-rms) * 0.34 + var(--beat-kick) * 0.16);
+  transform: scale(calc(0.95 + var(--audio-bass) * 0.14));
+  pointer-events: none;
+  z-index: 0;
+  will-change: transform, opacity;
+}
+
+/* Wax Seal Ignition Button Gentle Harmonic Breath */
+.wax-seal-btn .seal-ring {
+  transform: scale(calc(1 + var(--beat-kick) * 0.08));
+  opacity: calc(0.45 + var(--audio-rms) * 0.55);
+  will-change: transform, opacity;
+}
+
+/* Salon Artwork Luminous Halo (No harsh scale/shake — pure ambient bloom!) */
+.artwork-aura {
+  position: absolute;
+  inset: -22%;
+  border-radius: 50%;
+  background: radial-gradient(circle, var(--accent) 0%, var(--accent-2) 38%, transparent 72%);
+  opacity: calc(0.14 + var(--audio-rms) * 0.32 + var(--climax-glow) * 0.35);
+  transform: scale(calc(0.94 + var(--audio-bass) * 0.12 + var(--beat-kick) * 0.06));
+  filter: blur(28px);
+  pointer-events: none;
+  z-index: 0;
+  will-change: transform, opacity;
+}
+
+.salon-artwork-wrap img {
+  transform: scale(calc(1 + var(--beat-kick) * 0.018));
+  transition: box-shadow 0.45s ease;
+  will-change: transform;
+}
+
+.lantern-salon.is-climax-bloom .salon-artwork-wrap img {
+  box-shadow: 0 0 0 1px var(--accent), 0 32px 84px -18px var(--accent);
+}
+
+/* Literary Ink-Dissolve Lyric Entrance */
+@keyframes inkDissolve {
+  0% {
+    opacity: 0;
+    filter: blur(4px);
+    transform: translateY(7px);
+  }
+  100% {
+    opacity: 1;
+    filter: blur(0);
+    transform: translateY(0);
+  }
+}
+
+.s-lyric.is-current.is-fresh {
+  animation: inkDissolve 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.salon-lyric-box[data-orient="vertical"] .s-lyric.is-current.is-fresh {
+  animation-name: inkDissolveVert;
+}
+
+@keyframes inkDissolveVert {
+  0% {
+    opacity: 0;
+    filter: blur(4px);
+    transform: translateX(8px);
+  }
+  100% {
+    opacity: 1;
+    filter: blur(0);
+    transform: translateX(0);
+  }
+}
+
+/* Gentle Lyric Accent Glow on Vocal / Chorus Swells */
+.s-lyric.is-current {
+  text-shadow: 0 0 calc(var(--audio-mid) * 20px) var(--accent-soft);
+}
+
+/* Envelope Unseal Transition */
+@keyframes letterUnfold {
+  0% {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.letter-sheet.is-unfolding {
+  animation: letterUnfold 0.42s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Gentle / Static Accessibility Overrides */
+:root[data-motion="gentle"] .salon-artwork-wrap img {
+  transform: scale(calc(1 + var(--beat-kick) * 0.007));
+}
+
+:root[data-motion="still"] .lantern-dot,
+:root[data-motion="still"] .lantern-halo,
+:root[data-motion="still"] .artwork-aura,
+:root[data-motion="still"] .salon-artwork-wrap img,
+:root[data-motion="still"] .wax-seal-btn .seal-ring {
+  transform: none !important;
+  box-shadow: none !important;
+}
+
+:root[data-motion="still"] .s-lyric.is-current.is-fresh,
+:root[data-motion="still"] .letter-sheet.is-unfolding {
+  animation: none !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .s-lyric.is-current.is-fresh,
+  .letter-sheet.is-unfolding {
+    animation: none !important;
+  }
+}

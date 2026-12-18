@@ -1,0 +1,41 @@
+{
+  "siteTitle": "SOUND ARCHIVE // 私人音乐人视听档案馆",
+  "subtitle": "CURATED ARTIST MONOGRAPHS & AUDIO-REACTIVE EXHIBITIONS",
+  "lead": "为每一支喜爱的乐队与音乐人搭建独立美学空间的交互式视听展厅。每一座展厅均配有专属排版、实测节拍同步动效与精选代表曲目。",
+  "exhibitions": [
+    {
+      "no": "01",
+      "slug": "chinese-football",
+      "sourceDeploy": "Chinese Football/deploy",
+      "sourceRoot": "Chinese Football",
+      "title": "Chinese Football",
+      "subtitle": "中国足球 · 武汉独立摇滚",
+      "region": "WUHAN, CHINA · 2011 —",
+      "genre": "Midwest Emo / 数学摇滚",
+      "aesthetic": "90s 少年漫画 × 街机格斗志",
+      "summary": "从《Chinese Football》到《Win&Lose》，以四部曲概念唱片、动态分镜卡点剧场、四位成员声部实时电平与 B 站高清现场，记录武汉热浪里的输赢与白日梦。",
+      "cover": "chinese-football/assets/covers/chinese-football-2015.jpg",
+      "secondaryCover": "chinese-football/assets/covers/win-and-lose-2022.jpg",
+      "accent": "#D9462F",
+      "stats": "4 张专辑 · 4 首卡点代表作 · 6 支现场映像",
+      "status": "live"
+    },
+    {
+      "no": "02",
+      "slug": "yorushika",
+      "sourceDeploy": "Yorushika/deploy",
+      "sourceRoot": "Yorushika",
+      "title": "ヨルシカ",
+      "subtitle": "Yorushika / 夜鹿 · 夜鹿書簡美術館",
+      "region": "JAPAN · 2017 — 2026",
+      "genre": "文学概念 J-Pop / 摇滚",
+      "aesthetic": "日系文库画集 × 煤油幻灯画廊",
+      "summary": "收录 2017《夏草が邪魔をする》至 2026《二人称》全部八张概念作品与十四首代表曲目，支持八卷真采色动态换装、日语竖排同步歌词、拆封书简与 B 站官方影像。",
+      "cover": "yorushika/assets/covers/07-gentou.jpg",
+      "secondaryCover": "yorushika/assets/covers/08-ninishou.jpg",
+      "accent": "#ECBA65",
+      "stats": "8 张概念作 · 14 首同步歌词 · 6 支官方 MV",
+      "status": "live"
+    }
+  ]
+}

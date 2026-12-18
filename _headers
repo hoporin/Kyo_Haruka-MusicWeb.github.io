@@ -1,0 +1,10 @@
+/*
+  X-Robots-Tag: noindex, nofollow
+
+/*/audio/*.mp3
+  Content-Type: audio/mpeg
+  Accept-Ranges: bytes
+  Cache-Control: public, max-age=2592000, no-transform
+
+/*/assets/*
+  Cache-Control: public, max-age=2592000, no-transform

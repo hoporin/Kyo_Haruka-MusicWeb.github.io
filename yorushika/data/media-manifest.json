@@ -1,0 +1,138 @@
+{
+  "covers": [
+    {
+      "id": "natsukusa",
+      "path": "assets/covers/01-natsukusa.jpg",
+      "width": 960,
+      "height": 960,
+      "aspectRatio": 1.0,
+      "orientation": "square",
+      "bytes": 177391
+    },
+    {
+      "id": "makeinu",
+      "path": "assets/covers/02-makeinu.jpg",
+      "width": 960,
+      "height": 960,
+      "aspectRatio": 1.0,
+      "orientation": "square",
+      "bytes": 287606
+    },
+    {
+      "id": "dakaboku",
+      "path": "assets/covers/03-dakaboku.jpg",
+      "width": 960,
+      "height": 960,
+      "aspectRatio": 1.0,
+      "orientation": "square",
+      "bytes": 468366
+    },
+    {
+      "id": "elma",
+      "path": "assets/covers/04-elma.jpg",
+      "width": 960,
+      "height": 960,
+      "aspectRatio": 1.0,
+      "orientation": "square",
+      "bytes": 1643180
+    },
+    {
+      "id": "tousaku",
+      "path": "assets/covers/05-tousaku.jpg",
+      "width": 960,
+      "height": 960,
+      "aspectRatio": 1.0,
+      "orientation": "square",
+      "bytes": 1324839
+    },
+    {
+      "id": "sousaku",
+      "path": "assets/covers/06-sousaku.jpg",
+      "width": 960,
+      "height": 960,
+      "aspectRatio": 1.0,
+      "orientation": "square",
+      "bytes": 304567
+    },
+    {
+      "id": "gentou",
+      "path": "assets/covers/07-gentou.jpg",
+      "width": 960,
+      "height": 960,
+      "aspectRatio": 1.0,
+      "orientation": "square",
+      "bytes": 1319500
+    },
+    {
+      "id": "ninishou",
+      "path": "assets/covers/08-ninishou.jpg",
+      "width": 960,
+      "height": 960,
+      "aspectRatio": 1.0,
+      "orientation": "square",
+      "bytes": 394952
+    }
+  ],
+  "videoThumbs": [
+    {
+      "id": "dakaboku-mv",
+      "videoId": "BV1Qb411g7bY",
+      "path": "assets/media/video-thumbs/dakaboku-mv.jpg",
+      "width": 2765,
+      "height": 1728,
+      "aspectRatio": 1.6,
+      "orientation": "landscape",
+      "bytes": 495258
+    },
+    {
+      "id": "hana-ni-bourei-mv",
+      "videoId": "BV1sK4y1a7aB",
+      "path": "assets/media/video-thumbs/hana-ni-bourei-mv.jpg",
+      "width": 1920,
+      "height": 1080,
+      "aspectRatio": 1.778,
+      "orientation": "landscape",
+      "bytes": 254801
+    },
+    {
+      "id": "haru-dorobou-mv",
+      "videoId": "BV1dv4y1Z7my",
+      "path": "assets/media/video-thumbs/haru-dorobou-mv.jpg",
+      "width": 1920,
+      "height": 1080,
+      "aspectRatio": 1.778,
+      "orientation": "landscape",
+      "bytes": 536807
+    },
+    {
+      "id": "haru-mv",
+      "videoId": "BV1Mx4y1k7Ut",
+      "path": "assets/media/video-thumbs/haru-mv.jpg",
+      "width": 3840,
+      "height": 2160,
+      "aspectRatio": 1.778,
+      "orientation": "landscape",
+      "bytes": 668106
+    },
+    {
+      "id": "itte-mv",
+      "videoId": "BV19x41167us",
+      "path": "assets/media/video-thumbs/itte-mv.jpg",
+      "width": 1280,
+      "height": 720,
+      "aspectRatio": 1.778,
+      "orientation": "landscape",
+      "bytes": 111516
+    },
+    {
+      "id": "tada-kimi-mv",
+      "videoId": "BV1dW41137on",
+      "path": "assets/media/video-thumbs/tada-kimi-mv.jpg",
+      "width": 1728,
+      "height": 1080,
+      "aspectRatio": 1.6,
+      "orientation": "landscape",
+      "bytes": 186295
+    }
+  ]
+}

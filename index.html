@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>SOUND ARCHIVE // 私人音乐人视听档案馆</title>
+  <meta name="description" content="个人非商业音乐人交互式视听画册总站：收录 Chinese Football、ヨルシカ (Yorushika) 等独立定制视觉展厅。">
+  <link rel="preconnect" href="https://fonts.loli.net">
+  <link rel="preconnect" href="https://gstatic.loli.net" crossorigin>
+  <link href="https://fonts.loli.net/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+SC:wght@300;400;500;700&family=Noto+Serif+SC:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="paper-grain" aria-hidden="true"></div>
+
+  <header class="hub-header">
+    <div class="container header-inner">
+      <div class="brand-lockup">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span class="brand-code">SOUND ARCHIVE</span>
+        <span class="brand-divider" aria-hidden="true">/</span>
+        <span class="brand-cn">私人音乐人视听档案馆</span>
+      </div>
+      <div class="header-meta" id="header-count">02 EXHIBITIONS LIVE</div>
+    </div>
+  </header>
+
+  <main class="container hub-main">
+    <section class="hub-hero">
+      <p class="eyebrow" id="hub-subtitle">CURATED ARTIST MONOGRAPHS &amp; AUDIO-REACTIVE EXHIBITIONS</p>
+      <h1 class="hero-title">独立音乐人视听展厅索引</h1>
+      <p class="hero-lead" id="hub-lead">
+        为每一支喜爱的乐队与音乐人搭建独立美学空间的交互式视听展厅。每一座展厅均配有专属排版、实测节拍同步动效与精选代表曲目。
+      </p>
+    </section>
+
+    <section class="catalog-section" aria-label="已开放音乐人展厅">
+      <div class="section-bar">
+        <span class="eyebrow">OPEN GALLERIES // 开放展厅</span>
+        <span class="section-hint">点击任意展厅即可进入完整音画体验</span>
+      </div>
+
+      <div id="exhibition-grid" class="exhibition-grid">
+        <!-- Fallback links rendered immediately, upgraded dynamically from catalog.json -->
+        <a class="exhibition-card" href="./chinese-football/" style="--card-accent: #D9462F;">
+          <div class="card-media">
+            <img src="./chinese-football/assets/covers/chinese-football-2015.jpg" alt="Chinese Football 展厅封面">
+          </div>
+          <div class="card-body">
+            <div class="card-top">
+              <span class="card-no">EXHIBITION 01</span>
+              <span class="card-region">WUHAN, CHINA · 2011 —</span>
+            </div>
+            <h2>Chinese Football</h2>
+            <p class="card-sub">中国足球 · 武汉独立摇滚</p>
+            <p class="card-cta">步入展厅 →</p>
+          </div>
+        </a>
+
+        <a class="exhibition-card" href="./yorushika/" style="--card-accent: #ECBA65;">
+          <div class="card-media">
+            <img src="./yorushika/assets/covers/07-gentou.jpg" alt="ヨルシカ 展厅封面">
+          </div>
+          <div class="card-body">
+            <div class="card-top">
+              <span class="card-no">EXHIBITION 02</span>
+              <span class="card-region">JAPAN · 2017 — 2026</span>
+            </div>
+            <h2>ヨルシカ</h2>
+            <p class="card-sub">Yorushika / 夜鹿 · 夜鹿書簡美術館</p>
+            <p class="card-cta">步入展厅 →</p>
+          </div>
+        </a>
+      </div>
+
+      <p class="archive-more-note">
+        <span>ARCHIVE STATUS · </span>馆藏持续扩充中，后续新制作的音乐人展厅将按相同编号结构陆续开放。
+      </p>
+    </section>
+  </main>
+
+  <footer class="hub-footer">
+    <div class="container footer-inner">
+      <div class="disclaimer">
+        <span class="eyebrow">DISCLAIMER // 版权与免责声明</span>
+        <p>
+          本总站及下属全部音乐人展厅均为非官方乐迷自制致敬页面，<strong>仅用于个人学习、网页视觉创意展示与小范围同好交流，绝不作任何商业用途，亦不包含任何广告、收费或盈利行为</strong>。各展厅涉及之音乐、歌词、专辑美术与映像素材著作权均归原音乐人、厂牌及原制作团队所有，请通过各官方渠道与正版平台支持音乐人创作。<strong>如有任何内容不慎侵权，请告知作者，核实后将第一时间删除或下线。</strong>
+        </p>
+      </div>
+      <div class="footer-meta">
+        <span>SOUND ARCHIVE // PERSONAL NON-COMMERCIAL TRIBUTE</span>
+        <span>仅个人非商业学习与小范围交流 · 侵删</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (async () => {
+      try {
+        const res = await fetch('./catalog.json', { cache: 'no-cache' });
+        if (!res.ok) return;
+        const data = await res.json();
+        const live = (data.exhibitions || []).filter((item) => item.status !== 'hidden');
+        if (!live.length) return;
+
+        const subEl = document.getElementById('hub-subtitle');
+        const leadEl = document.getElementById('hub-lead');
+        const countEl = document.getElementById('header-count');
+        const grid = document.getElementById('exhibition-grid');
+
+        if (subEl && data.subtitle) subEl.textContent = data.subtitle;
+        if (leadEl && data.lead) leadEl.textContent = data.lead;
+        if (countEl) {
+          const liveCount = live.filter((x) => x.status === 'live').length;
+          countEl.textContent = `${String(liveCount).padStart(2, '0')} EXHIBITIONS LIVE`;
+        }
+
+        grid.innerHTML = '';
+        live.forEach((item) => {
+          const isLive = item.status === 'live';
+          const card = document.createElement(isLive ? 'a' : 'div');
+          card.className = `exhibition-card${isLive ? '' : ' is-upcoming'}`;
+          if (isLive) card.href = `./${item.slug}/`;
+          if (item.accent) card.style.setProperty('--card-accent', item.accent);
+
+          card.innerHTML = `
+            <div class="card-media">
+              <div class="card-glow" aria-hidden="true"></div>
+              <img class="cover-main" src="./${item.cover}" alt="${item.title} 封面" loading="eager">
+              ${item.secondaryCover ? `<img class="cover-peek" src="./${item.secondaryCover}" alt="" aria-hidden="true" loading="lazy">` : ''}
+              <span class="card-badge">${item.aesthetic || item.genre || ''}</span>
+            </div>
+            <div class="card-body">
+              <div class="card-top">
+                <span class="card-no">EXHIBITION ${item.no}</span>
+                <span class="card-region">${item.region || ''}</span>
+              </div>
+              <div class="card-titles">
+                <h2>${item.title}</h2>
+                <p class="card-sub">${item.subtitle || ''}</p>
+              </div>
+              <p class="card-summary">${item.summary || ''}</p>
+              <div class="card-foot">
+                <span class="card-stats">${item.stats || ''}</span>
+                <span class="card-cta">${isLive ? '步入展厅 →' : '筹备中'}</span>
+              </div>
+            </div>
+          `;
+          grid.appendChild(card);
+        });
+      } catch (err) {
+        console.warn('Catalog enhancement skipped:', err);
+      }
+    })();
+  </script>
+</body>
+</html>

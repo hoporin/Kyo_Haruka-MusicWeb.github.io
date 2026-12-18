@@ -1,0 +1,614 @@
+{
+  "band": {
+    "name": "ヨルシカ",
+    "romaji": "Yorushika",
+    "cnName": "夜鹿",
+    "formedYear": 2017,
+    "origin": "日本 (Japan)",
+    "label": "Polydor Records / Universal Music Japan (早期 U&R Records)",
+    "nameOrigin": "乐队名取自《雲と幽霊》中的歌词「夜しかもう眠れずに」。“夜しか”与“夜鹿”在日语中同音，鹿的意象又恰好呼应了夜鹿作品里反复出现的夏夜、森林与幽灵，因此中文听众将乐队唤作“夜鹿”。",
+    "philosophy": "夜鹿几乎从不公开成员面容。n-buna 希望听众在按下播放键之前，不被年龄、长相、舞台人设或既有标签牵引，而是先遇见歌里的文字、旋律与角色。匿名不是噱头，而是一种保护作品的排版方式：让创作者退到幕后，让每个听者都能在故事里放进自己的夏天。",
+    "tagline": "把文学谱成旋律的二人乐队：在夏夜、书信与告别之间，替不敢说出口的人歌唱。",
+    "bio": [
+      "2017年，曾在 Vocaloid 场景中以“ナブナ”名义活动的 n-buna，与歌声澄澈的 suis 结成ヨルシカ，并发行首张迷你专辑《夏草が邪魔をする》。他们以「夜しかもう眠れずに」为名，把夏夜、积云、花束与幽灵写进音乐，在 J-Pop 与网络音乐场景之间开辟出一片独特的文学地带。",
+      "夜鹿的作品常以整张专辑为一部小说：从《だから僕は音楽を辞めた》与《エルマ》的艾米—艾尔玛书简，到《盗作》对原创与引用的自省，再到《創作》《幻燈》与《二人称》，n-buna 把诗、画、文学典故和叙事视角嵌入编曲，suis 则以克制而透明的声线为角色与故事代言。",
+      "二人始终不公开露脸，也不以个人形象作为宣传中心。他们相信，创作者的脸不应先于作品被记住；当名字退到幕后，音乐与文字便获得更辽阔的想象空间。这也让夜鹿的唱片与现场更像一封封寄给听众的信，等待每个人用自己的夏天拆封。"
+    ],
+    "quotes": [
+      {
+        "speaker": "n-buna",
+        "role": "词曲 / 制作",
+        "text": "不露脸，是不想让创作者的脸先于作品被记住；信息越少，听者能带进音乐里的想象就越多。",
+        "context": "谈匿名创作与作品先行",
+        "source": "夜鹿创作理念综述（据 n-buna 访谈意译）"
+      },
+      {
+        "speaker": "suis",
+        "role": "主唱",
+        "text": "我愿把自己当作故事里的一个声部，而不是站在故事外面解释它的人。",
+        "context": "谈演唱与概念叙事",
+        "source": "夜鹿创作理念综述（据 suis 访谈意译）"
+      }
+    ]
+  },
+  "creators": [
+    {
+      "id": "n-buna",
+      "name": "n-buna",
+      "nameJa": "ナブナ",
+      "role": "词曲 / 编曲 / 吉他 / 文学构想",
+      "acousticRole": "harmonic",
+      "profile": "Vocaloid P 出身的创作者，夜鹿的词曲、编曲与故事原案基本由其一手包办。",
+      "bio": "在成为夜鹿之前，n-buna 以“ナブナ”名义在 Vocaloid 场景发表《透明エレジー》《メリュー》等作品，擅长把钢琴、吉他与人声编织成带有文学气息的青春叙事。2017年与 suis 组成ヨルシカ后，他继续扩展“专辑即小说”的写法：从艾米与艾尔玛的书简，到《盗作》《創作》的元叙事，再到2026年亲自执笔小说《二人称》，文学构想始终是其音乐的核心。"
+    },
+    {
+      "id": "suis",
+      "name": "suis",
+      "nameJa": "suis",
+      "role": "主唱",
+      "acousticRole": "vocal",
+      "profile": "夜鹿唯一的歌声，以透明、带呼吸感的声线承载叙事。",
+      "bio": "suis 的嗓音清亮而不失厚度，气息与咬字带有贴近耳边的私语感。她不靠夸张的戏剧化处理，而是以克制、留白的演唱把角色与故事托起；从《言って。》的少年心事到《二人称》的书简回响，她的声音始终是夜鹿文学世界最直接的入口。"
+    }
+  ],
+  "supportBand": "长期支援乐手：吉他 下鶴光康、贝斯 キタニタツヤ、鼓 Masack、键盘/钢琴 平畑徹也。他们与 n-buna、suis 共同完成录音与现场编制，让夜鹿的二人构想拥有更完整的乐队声响。",
+  "discography": [
+    {
+      "id": "natsukusa",
+      "index": 1,
+      "title": "夏草が邪魔をする",
+      "titleReading": "なつくさがじゃまをする",
+      "titleCn": "夏草碍事",
+      "titleEn": "The Summer Grass Gets in the Way",
+      "year": 2017,
+      "releaseDate": "2017-06-28",
+      "type": "Mini Album",
+      "label": "U&R Records",
+      "arcTag": "初期夏夜",
+      "featuredTrackIds": [
+        "itte"
+      ],
+      "conceptNote": "2017年初夏，七首歌像七张夹在夏草里的旧照片：钢琴、积雨云、花束与幽灵。n-buna 把 Vocaloid 时期对文字与音色的敏感带入乐队编制，suis 的声音第一次成为这些少年心事的叙述者；《雲と幽霊》里「夜しかもう眠れずに」一句，也为乐队写下名字。",
+      "literaryMotif": "夏草、花束、钢琴、积雨云与幽灵；未说出口的告白。",
+      "coverArtNote": "褪色拍立得般的花束拼贴：百合、向日葵与粉玫瑰被夏日强光洗淡，花影叠在白色信纸般的底上。",
+      "tracklist": [
+        "夏陰、ピアノを弾く",
+        "カトレア",
+        "言って。",
+        "あの夏に咲け",
+        "飛行",
+        "靴の花火",
+        "雲と幽霊"
+      ],
+      "appleMusicUrl": "https://music.apple.com/jp/album/%E5%A4%8F%E8%8D%89%E3%81%8C%E9%82%AA%E9%AD%94%E3%82%92%E3%81%99%E3%82%8B/1648881903?uo=4"
+    },
+    {
+      "id": "makeinu",
+      "index": 2,
+      "title": "負け犬にアンコールはいらない",
+      "titleReading": "まけいぬにアンコールはいらない",
+      "titleCn": "败犬不需要安可",
+      "titleEn": "A Loser Doesn't Need an Encore",
+      "year": 2018,
+      "releaseDate": "2018-05-09",
+      "type": "Mini Album",
+      "label": "U&R Records",
+      "arcTag": "青春残响 · 败犬安可",
+      "featuredTrackIds": [
+        "tada-kimi-ni-hare",
+        "hitchcock"
+      ],
+      "conceptNote": "从《前世》到《夏、バス停、君を待つ》，这张迷你专辑把“败犬”的青春写得又明亮又狼狈：晴空、瞳孔、白日梦与冬眠交替出现。《ただ君に晴れ》让夜鹿被更多人听见，《ヒッチコック》则把电影式的凝视转向自我——不求安可，只把没有唱完的夏天留在原地。",
+      "literaryMotif": "败犬、安可、瞳孔、希区柯克、晴天与冬眠；青春的自嘲与不甘。",
+      "coverArtNote": "撕开的白纸后露出一只棕褐色瞳孔，虹膜与反光构成“被凝视”的青春肖像，标题竖排于瞳孔中央。",
+      "tracklist": [
+        "前世",
+        "負け犬にアンコールはいらない",
+        "爆弾魔",
+        "ヒッチコック",
+        "落下",
+        "準透明少年",
+        "ただ君に晴れ",
+        "冬眠",
+        "夏、バス停、君を待つ"
+      ],
+      "appleMusicUrl": "https://music.apple.com/jp/album/%E8%B2%A0%E3%81%91%E7%8A%AC%E3%81%AB%E3%82%A2%E3%83%B3%E3%82%B3%E3%83%BC%E3%83%AB%E3%81%AF%E3%81%84%E3%82%89%E3%81%AA%E3%81%84/1648875799?uo=4"
+    },
+    {
+      "id": "dakaboku",
+      "index": 3,
+      "title": "だから僕は音楽を辞めた",
+      "titleReading": "だからぼくはおんがくをやめた",
+      "titleCn": "所以我放弃了音乐",
+      "titleEn": "So I Quit Music",
+      "year": 2019,
+      "releaseDate": "2019-04-10",
+      "type": "1st Full Album",
+      "label": "U&R Records",
+      "arcTag": "艾米与艾尔玛 · 上篇",
+      "featuredTrackIds": [
+        "dakara-boku-wa",
+        "ai-nijou"
+      ],
+      "conceptNote": "艾米与艾尔玛的故事从一封没有回音的信开始。以 8/31、7/13、5/6、4/10 等日期为题，n-buna 把专辑写成一本残破的旅行日记：决定放弃音乐的青年艾米离开日本，把诗句、悔意与最后的歌留在斯德哥尔摩旧城与哥德堡的旅途中，作为写给艾尔玛的告白。",
+      "literaryMotif": "斯德哥尔摩旧城、哥德堡、日期、书信与音乐手稿；离开与告白。",
+      "coverArtNote": "斯德哥尔摩旧城的老街与鹅卵石巷，红褐色墙面和铸铁街灯之间，一个被白色线条抹去面容的旅人身影。",
+      "tracklist": [
+        "8/31",
+        "藍二乗",
+        "八月、某、月明かり",
+        "詩書きとコーヒー",
+        "7/13",
+        "踊ろうぜ",
+        "六月は雨上がりの街を書く",
+        "五月は花緑青の窓辺から",
+        "夜紛い",
+        "5/6",
+        "パレード",
+        "エルマ",
+        "4/10",
+        "だから僕は音楽を辞めた"
+      ],
+      "appleMusicUrl": "https://music.apple.com/jp/album/%E3%81%A0%E3%81%8B%E3%82%89%E5%83%95%E3%81%AF%E9%9F%B3%E6%A5%BD%E3%82%92%E8%BE%9E%E3%82%81%E3%81%9F/1648876058?uo=4"
+    },
+    {
+      "id": "elma",
+      "index": 4,
+      "title": "エルマ",
+      "titleReading": "エルマ",
+      "titleCn": "艾尔玛",
+      "titleEn": "Elma",
+      "year": 2019,
+      "releaseDate": "2019-08-28",
+      "type": "2nd Full Album",
+      "label": "Universal J / Universal Music LLC",
+      "arcTag": "艾米与艾尔玛 · 下篇",
+      "featuredTrackIds": [
+        "ame-to-cappuccino"
+      ],
+      "conceptNote": "作为回信，《エルマ》让艾尔玛沿着艾米留下的地址与旋律前往哥德堡：车窗外是湖与雨，教堂、咖啡馆与海底的月光接住了留下之人的告别。《雨とカプチーノ》《心に穴が空いた》《ノーチラス》把哀悼写成一场安静的长途旅行，也让上篇的每一句伏笔得到回声。",
+      "literaryMotif": "哥德堡、湖、雨、咖啡、教堂与海；回信、哀悼与继续前行。",
+      "coverArtNote": "哥德堡的绿荫公园与石造城堡游乐设施，浓绿树影下叠印着白色线描的少女，像从记忆里被风吹出的轮廓。",
+      "tracklist": [
+        "車窓",
+        "憂一乗",
+        "夕凪、某、花惑い",
+        "雨とカプチーノ",
+        "湖の街",
+        "神様のダンス",
+        "雨晴るる",
+        "歩く",
+        "心に穴が空いた",
+        "森の教会",
+        "声",
+        "エイミー",
+        "海底、月明かり",
+        "ノーチラス"
+      ],
+      "appleMusicUrl": "https://music.apple.com/jp/album/elma/1474061924?uo=4"
+    },
+    {
+      "id": "tousaku",
+      "index": 5,
+      "title": "盗作",
+      "titleReading": "とうさく",
+      "titleCn": "盗作",
+      "titleEn": "Plagiarism",
+      "year": 2020,
+      "releaseDate": "2020-07-29",
+      "type": "3rd Full Album",
+      "label": "Universal J / Universal Music LLC",
+      "arcTag": "盗作与创作 · 镜面",
+      "featuredTrackIds": [
+        "hana-ni-bourei",
+        "hanamotase"
+      ],
+      "conceptNote": "《盗作》把“原创”本身放上审判席。拼贴封面、被改写的旧作与《花に亡霊》《思想犯》《夜行》等曲目，共同构成一场关于抄袭、引用与作者身份的元叙事：当所有旋律都站在前人的肩膀上，创作者还能留下什么？专辑没有给出廉价的答案，只让音乐在自白与狡辩之间循环。",
+      "literaryMotif": "盗作、引用、拼贴、剽窃与原创；音乐产业的自我审判。",
+      "coverArtNote": "高密度拼贴：双手、五线谱、古典雕像、眼睛与“plagiarism”字样彼此覆盖，四周压着巨大的“盗作”汉字，像被反复引用的档案。",
+      "tracklist": [
+        "音楽泥棒の自白",
+        "昼鳶",
+        "春ひさぎ",
+        "爆弾魔 (Re-Recording)",
+        "青年期、空き巣",
+        "レプリカント",
+        "花人局",
+        "朱夏期、音楽泥棒",
+        "盗作",
+        "思想犯",
+        "逃亡",
+        "幼年期、思い出の中",
+        "夜行",
+        "花に亡霊"
+      ],
+      "appleMusicUrl": "https://music.apple.com/jp/album/plagiarism/1519740112?uo=4"
+    },
+    {
+      "id": "sousaku",
+      "index": 6,
+      "title": "創作",
+      "titleReading": "そうさく",
+      "titleCn": "创作",
+      "titleEn": "Creation",
+      "year": 2021,
+      "releaseDate": "2021-01-27",
+      "type": "EP",
+      "label": "Universal J / Universal Music LLC",
+      "arcTag": "盗作与创作 · 镜面",
+      "featuredTrackIds": [
+        "haru-dorobou",
+        "usotsuki"
+      ],
+      "conceptNote": "如果《盗作》是质问，那么《創作》就是回答。纯白压印的封面像一张尚未落笔的纸，五首歌从《強盗と花束》走到《春泥棒》《風を食む》《嘘月》：创作不是占有灵感，而是明知会失去仍不断写下。《春泥棒》以春风偷走花期的意象写离别，成为夜鹿最温柔也最残酷的代表作之一。",
+      "literaryMotif": "白纸、创作、春泥棒、花束、风与谎言；落笔的勇气。",
+      "coverArtNote": "盲压白纸：整张封面近乎纯白，只在纸面压出“創作”“CREATION”与“YORUSHIKA”的浅浮雕字样，像尚未写下第一行字的稿纸。",
+      "tracklist": [
+        "強盗と花束",
+        "春泥棒",
+        "創作",
+        "風を食む",
+        "嘘月"
+      ],
+      "appleMusicUrl": "https://music.apple.com/jp/album/creation-ep/1546186120?uo=4"
+    },
+    {
+      "id": "gentou",
+      "index": 7,
+      "title": "幻燈",
+      "titleReading": "げんとう",
+      "titleCn": "幻灯",
+      "titleEn": "Magic Lantern",
+      "year": 2023,
+      "releaseDate": "2023-04-05",
+      "type": "Art Book Album",
+      "label": "Polydor Records / Universal Music LLC",
+      "arcTag": "幻灯音乐画集",
+      "featuredTrackIds": [
+        "matasaburo",
+        "roujin-to-umi"
+      ],
+      "conceptNote": "《幻燈》是一部可以听的音乐画集。二十五首曲目分成两张唱片：前半从《夏の肖像》到《アルジャーノン》，后半以《第一夜》至《第十夜》为章，把宫泽贤治、海明威、川端康成、萩原朔太郎、雷·布拉德伯里与丹尼尔·凯斯的文学典故化成旋律。封面取自加藤隆画集的绘画，少女伸手触碰悬灯，像在打捞那些正在熄灭的记忆。",
+      "literaryMotif": "幻灯、画集、世界文学典故与第一夜至第十夜；艺术、记忆与夜间放映。",
+      "coverArtNote": "加藤隆画集式的绘画：深蓝夜色里，红发少女伸手触碰一串暖黄吊灯，四周悬着花束与光晕，像一部被点亮的幻灯。",
+      "tracklist": [
+        "夏の肖像",
+        "都落ち",
+        "ブレーメン",
+        "チノカテ",
+        "雪国",
+        "月に吠える",
+        "451",
+        "パドドゥ",
+        "又三郎",
+        "靴の花火 (Re-Recording)",
+        "老人と海",
+        "さよならモルテン",
+        "いさな",
+        "左右盲",
+        "アルジャーノン",
+        "第一夜",
+        "第二夜",
+        "第三夜",
+        "第四夜",
+        "第五夜",
+        "第六夜",
+        "第七夜",
+        "第八夜",
+        "第九夜",
+        "第十夜"
+      ],
+      "appleMusicUrl": "https://music.apple.com/jp/album/magic-lantern/6781645642?uo=4"
+    },
+    {
+      "id": "ninishou",
+      "index": 8,
+      "title": "二人称",
+      "titleReading": "ににんしょう",
+      "titleCn": "第二人称",
+      "titleEn": "Second Person",
+      "year": 2026,
+      "releaseDate": "2026-03-04",
+      "type": "Full Album",
+      "label": "Polydor Records / Universal Music LLC",
+      "arcTag": "书简小说 · 二人称",
+      "featuredTrackIds": [
+        "haru",
+        "chidori"
+      ],
+      "conceptNote": "《二人称》把九年前的书信重新拆开。n-buna 先以讲谈社出版的书简型小说《二人称》写下少年与老师之间的往复，再让二十二首歌成为同一故事的声部：《早朝、郵便受け》从清晨的信箱开始，《晴る》与重录的《ヒッチコック》在旧作与此刻之间搭桥，最后以《千鳥》《櫂》《海へ》收束。它既是第五张全长专辑，也是夜鹿书信叙事的又一次回望与重启。",
+      "literaryMotif": "书简小说、第二人称、清晨的邮筒、云、花与海；九年的回望与回声。",
+      "coverArtNote": "白墙上的一只牛皮纸信封，封口由蓝色纽扣与黑绳系紧，极简、安静，像一封等待被拆开的第二人称来信。",
+      "tracklist": [
+        "早朝、郵便受け",
+        "雲になる",
+        "花も騒めく",
+        "魔性",
+        "プレイシック",
+        "ポスト春",
+        "太陽",
+        "晴る",
+        "忘れてください",
+        "修羅",
+        "火星人",
+        "ルバート",
+        "火葬",
+        "アポリア",
+        "へび",
+        "うめき",
+        "啄木鳥",
+        "ヒッチコック (Re-Recording)",
+        "月光浴",
+        "千鳥",
+        "櫂",
+        "海へ"
+      ],
+      "appleMusicUrl": "https://music.apple.com/jp/album/second-person/1876728371?uo=4"
+    }
+  ],
+  "literaryArcs": [
+    {
+      "id": "amy-elma-letters",
+      "sealCode": "LETTER-01",
+      "title": "艾米与艾尔玛的书简",
+      "subtitle": "《だから僕は音楽を辞めた》→《エルマ》：一封没有收件人的信，如何抵达？",
+      "relatedAlbumIds": [
+        "dakaboku",
+        "elma"
+      ],
+      "summary": "艾米带着未寄出的歌与信离开东京，在瑞典的旧城与海风之间写下最后的告白；艾尔玛沿着这些日期、旋律与地址前往哥德堡，把回信写在旅途里。两张专辑互为上下篇，也是一组被谱成音乐的往复书简。",
+      "motifs": [
+        "书信",
+        "斯德哥尔摩旧城",
+        "哥德堡",
+        "日期",
+        "告别",
+        "回信"
+      ],
+      "excerpt": "“艾米，你留下的每一首歌都像一封没有写日期的信。等我终于沿着你的路走到哥德堡，才发现你早就把告别藏进了每一句副歌。现在轮到我回信了——用你教我的方式，把海风、雨和咖啡都写进去。”"
+    },
+    {
+      "id": "plagiarism-creation-mirror",
+      "sealCode": "MIRROR-02",
+      "title": "盗作与创作的镜面",
+      "subtitle": "《盗作》→《創作》：当所有声音都来自别处，写作者还剩下什么？",
+      "relatedAlbumIds": [
+        "tousaku",
+        "sousaku"
+      ],
+      "summary": "《盗作》把原创、引用与作者身份放上审判席；《創作》则用纯白的封面和五首克制的歌给出回应。前者是拼贴的镜子，后者是落笔的勇气——明知一切终将失去，仍要把花束、春风与谎言写下来。",
+      "motifs": [
+        "盗作",
+        "创作",
+        "引用",
+        "原创",
+        "白纸",
+        "春泥棒"
+      ],
+      "excerpt": "“如果我说，连这句自白也是借来的，你还会相信吗？可创作大概就是这样：把手伸进别人的光里，折下一截，写进自己的黑夜。等到春天被偷走，至少还有一首歌，证明我曾经认真地写过。”"
+    },
+    {
+      "id": "gentou-literary-gallery",
+      "sealCode": "LANTERN-03",
+      "title": "幻燈：画作与世界文学典故",
+      "subtitle": "《幻燈》：二十五首歌，一部可以聆听的音乐画集",
+      "relatedAlbumIds": [
+        "gentou"
+      ],
+      "summary": "《幻燈》把画集、小说与诗歌装进两张唱片：从宫泽贤治《风之又三郎》、海明威《老人与海》、川端康成《雪国》，到萩原朔太郎《月吠》、雷·布拉德伯里《华氏451》与丹尼尔·凯斯《献给阿尔吉侬的花束》。前半是散落的名作回响，后半以《第一夜》至《第十夜》收束成一场夜间放映。",
+      "motifs": [
+        "幻灯",
+        "加藤隆画集",
+        "文学典故",
+        "第一夜至第十夜",
+        "又三郎",
+        "老人与海",
+        "雪国"
+      ],
+      "excerpt": "“灯亮起来的时候，书页里的海、雪国与月亮都坐进了同一间放映室。我们一首一首地看，看那些被写过的故事如何借由旋律重新显影。等第十夜落幕，画里的少女仍伸着手——她触碰的不是灯，是我们舍不得关掉的记忆。”"
+    },
+    {
+      "id": "nininshou-letter-echo",
+      "sealCode": "ECHO-04",
+      "title": "二人称：跨越九年的书简回声",
+      "subtitle": "《二人称》：从《ヒッチコック》到第二十二封信",
+      "relatedAlbumIds": [
+        "ninishou",
+        "makeinu"
+      ],
+      "summary": "2026年2月26日，n-buna 原案并执笔的书简型小说《二人称》由讲谈社出版；3月4日，同名第五张全长数字专辑以22首歌把同一故事展开。清晨的邮筒、云、花与海依次出现，重录的《ヒッチコック》像一枚旧邮票，把2017年以来的夜鹿书简重新寄回听众手中。",
+      "motifs": [
+        "二人称",
+        "书简小说",
+        "早朝、郵便受け",
+        "重录",
+        "海へ",
+        "九年"
+      ],
+      "excerpt": "“第一封信从清晨的邮箱开始，收件人写着‘你’。九年过去，寄信的人换过许多名字：少年、老师、艾米、艾尔玛，还有那个在夏天里不肯醒来的我。现在，请用第二人称读它——因为每一个‘你’，都曾是我。”"
+    }
+  ],
+  "videos": [
+    {
+      "id": "itte-mv",
+      "bvid": "BV19x41167us",
+      "bilibiliUrl": "https://www.bilibili.com/video/BV19x41167us",
+      "title": "【ヨルシカ】「言って。 (说吧。)」MV【ナブナ/n-buna × suis】",
+      "titleCn": "言って。 / 说吧。",
+      "albumId": "natsukusa",
+      "year": 2017,
+      "uploader": "KitanoNani",
+      "thumbPath": "assets/media/video-thumbs/itte-mv.jpg",
+      "description": "首张迷你专辑《夏草が邪魔をする》收录曲《言って。》的动画 MV，由 n-buna 作词、作曲、编曲，suis 演唱；B站版本为 KitanoNani 上传的授权转载。"
+    },
+    {
+      "id": "tada-kimi-mv",
+      "bvid": "BV1dW41137on",
+      "bilibiliUrl": "https://www.bilibili.com/video/BV1dW41137on",
+      "title": "【ヨルシカ】「ただ君に晴れ (只给予你的晴天)」MV【ナブナ/n-buna × suis】",
+      "titleCn": "ただ君に晴れ / 只给予你的晴天",
+      "albumId": "makeinu",
+      "year": 2018,
+      "uploader": "KitanoNani",
+      "thumbPath": "assets/media/video-thumbs/tada-kimi-mv.jpg",
+      "description": "《負け犬にアンコールはいらない》收录曲《ただ君に晴れ》的 MV，以清透的夏日旋律与离别说成为夜鹿早期最具辨识度的代表作。"
+    },
+    {
+      "id": "dakaboku-mv",
+      "bvid": "BV1Qb411g7bY",
+      "bilibiliUrl": "https://www.bilibili.com/video/BV1Qb411g7bY",
+      "title": "【ヨルシカ】「だから僕は音楽を辞めた (所以我放弃了音乐)」MV【ナブナ/n-buna × suis】",
+      "titleCn": "だから僕は音楽を辞めた / 所以我放弃了音乐",
+      "albumId": "dakaboku",
+      "year": 2019,
+      "uploader": "KitanoNani",
+      "thumbPath": "assets/media/video-thumbs/dakaboku-mv.jpg",
+      "description": "首张全长专辑同名曲的动画 MV，以拼贴与手绘影像揭开艾米与艾尔玛书简的序幕。"
+    },
+    {
+      "id": "hana-ni-bourei-mv",
+      "bvid": "BV1sK4y1a7aB",
+      "bilibiliUrl": "https://www.bilibili.com/video/BV1sK4y1a7aB",
+      "title": "花に亡霊 - ヨルシカ",
+      "titleCn": "花に亡霊 / 花之亡灵",
+      "albumId": "tousaku",
+      "year": 2020,
+      "uploader": "环球音乐中国",
+      "thumbPath": "assets/media/video-thumbs/hana-ni-bourei-mv.jpg",
+      "description": "《盗作》收录曲《花に亡霊》的官方 MV，由环球音乐中国 B站账号上传；温柔而带悼念色彩的旋律回望那些逝去却仍鲜活的花与记忆。"
+    },
+    {
+      "id": "haru-dorobou-mv",
+      "bvid": "BV1dv4y1Z7my",
+      "bilibiliUrl": "https://www.bilibili.com/video/BV1dv4y1Z7my",
+      "title": "春泥棒 - ヨルシカ",
+      "titleCn": "春泥棒 / 春泥棒",
+      "albumId": "sousaku",
+      "year": 2021,
+      "uploader": "环球音乐中国",
+      "thumbPath": "assets/media/video-thumbs/haru-dorobou-mv.jpg",
+      "description": "《創作》收录曲《春泥棒》的官方 MV，由环球音乐中国 B站账号上传；以偷走春天的意象写花期、离别与无法挽留的日常。"
+    },
+    {
+      "id": "haru-mv",
+      "bvid": "BV1Mx4y1k7Ut",
+      "bilibiliUrl": "https://www.bilibili.com/video/BV1Mx4y1k7Ut",
+      "title": "【夜鹿/主题曲/全新动画MV】葬送的芙莉莲 OP2「放晴」动画MV【官方歌词/4K画质】",
+      "titleCn": "晴る / 放晴",
+      "albumId": "ninishou",
+      "year": 2024,
+      "uploader": "夏日幻听MCE",
+      "thumbPath": "assets/media/video-thumbs/haru-mv.jpg",
+      "description": "动画《葬送的芙莉莲》后半程片头曲《晴る》的动画 MV，B站版本由夏日幻听MCE 上传；画面以父子情与告别呼应歌曲的晴朗与雨意，歌曲后收录于《二人称》。"
+    }
+  ],
+  "timeline": [
+    {
+      "id": "2017-debut",
+      "date": "2017-06-28",
+      "year": 2017,
+      "title": "结成与首张迷你专辑《夏草が邪魔をする》",
+      "description": "n-buna 与 suis 结成ヨルシカ，发行7曲迷你专辑《夏草が邪魔をする》。夏日、花束、钢琴与幽灵的意象，以及《雲と幽霊》中的「夜しかもう眠れずに」，奠定了乐队的名字与文学底色。",
+      "relatedAlbumIds": [
+        "natsukusa"
+      ]
+    },
+    {
+      "id": "2018-makeinu",
+      "date": "2018-05-09",
+      "year": 2018,
+      "title": "《負け犬にアンコールはいらない》",
+      "description": "第二张迷你专辑发行，收录《ただ君に晴れ》《ヒッチコック》等9曲；晴空与败犬的青春叙事让夜鹿迅速扩大听众，成为乐队早期最具辨识度的作品群。",
+      "relatedAlbumIds": [
+        "makeinu"
+      ]
+    },
+    {
+      "id": "2019-dakaboku",
+      "date": "2019-04-10",
+      "year": 2019,
+      "title": "《だから僕は音楽を辞めた》：艾米与艾尔玛上篇",
+      "description": "首张全长专辑发行，以14首曲目和日期标题展开音乐人艾米的瑞典书简，与随后的《エルマ》共同构成夜鹿最完整的双专辑叙事。",
+      "relatedAlbumIds": [
+        "dakaboku"
+      ]
+    },
+    {
+      "id": "2019-elma",
+      "date": "2019-08-28",
+      "year": 2019,
+      "title": "《エルマ》：艾米与艾尔玛下篇",
+      "description": "第二张全长专辑发行，以艾尔玛的视角回应上篇，在雨、咖啡、教堂与海之间完成告别与继承；《雨とカプチーノ》《ノーチラス》等成为代表作。",
+      "relatedAlbumIds": [
+        "elma"
+      ]
+    },
+    {
+      "id": "2020-hana-ni-bourei",
+      "date": "2020-04-22",
+      "year": 2020,
+      "title": "《花に亡霊》",
+      "description": "数字单曲《花に亡霊》发行，并作为动画电影《想哭的我戴上了猫的面具》主题曲；歌曲后收录于《盗作》，以温柔旋律书写记忆与亡灵。",
+      "relatedAlbumIds": [
+        "tousaku"
+      ]
+    },
+    {
+      "id": "2020-tousaku",
+      "date": "2020-07-29",
+      "year": 2020,
+      "title": "《盗作》",
+      "description": "第三张全长专辑发行，以拼贴式封面与14首曲目审视原创、引用与作者身份；《思想犯》《花人局》《夜行》等曲目把夜鹿的元叙事推向新阶段。",
+      "relatedAlbumIds": [
+        "tousaku"
+      ]
+    },
+    {
+      "id": "2021-sousaku",
+      "date": "2021-01-27",
+      "year": 2021,
+      "title": "《創作》与《春泥棒》",
+      "description": "EP《創作》发行，收录《春泥棒》（大成建设电视广告曲）、《強盗と花束》《風を食む》及动画电影《想哭的我戴上了猫的面具》片尾曲《嘘月》等5曲；纯白盲压封面与“创作”主题温柔回应《盗作》。",
+      "relatedAlbumIds": [
+        "sousaku"
+      ]
+    },
+    {
+      "id": "2023-gentou",
+      "date": "2023-04-05",
+      "year": 2023,
+      "title": "《幻燈》音乐画集",
+      "description": "以“Art Book Album／音乐画集”形式发行《幻燈》，25首曲目跨越两张唱片：前半化用世界文学典故，后半以《第一夜》至《第十夜》为章，封面采用加藤隆画集的绘画，展开一场关于艺术与记忆的夜间放映。",
+      "relatedAlbumIds": [
+        "gentou"
+      ]
+    },
+    {
+      "id": "2024-haru",
+      "date": "2024-01-05",
+      "year": 2024,
+      "title": "《晴る》",
+      "description": "数字单曲《晴る》发行，并成为动画《葬送的芙莉莲》后半程片头曲（OP2）；明朗辽阔的旋律让夜鹿进一步走向大众，歌曲后收录于2026年的《二人称》。",
+      "relatedAlbumIds": [
+        "ninishou"
+      ]
+    },
+    {
+      "id": "2026-nininshou",
+      "date": "2026-03-04",
+      "year": 2026,
+      "title": "《二人称》：书简小说与22曲数字专辑",
+      "description": "2月26日，n-buna 原案并执笔的书简型小说《二人称》由讲谈社出版；3月4日，同名第五张全长数字专辑发行，收录22曲，包括《晴る》《月光浴》《太陽》及重录版《ヒッチコック》，以少年与老师的往复书简完成跨越九年的回望。",
+      "relatedAlbumIds": [
+        "ninishou"
+      ]
+    }
+  ],
+  "links": {
+    "officialSite": "https://yorushika.com/",
+    "universalMusic": "https://www.universal-music.co.jp/yorushika/",
+    "youtubeOfficial": "https://www.youtube.com/@nbuna",
+    "bilibiliLabel": "https://space.bilibili.com/669334488",
+    "appleMusicArtist": "https://music.apple.com/jp/artist/%E3%83%A8%E3%83%AB%E3%82%B7%E3%82%AB/1250709916"
+  }
+}

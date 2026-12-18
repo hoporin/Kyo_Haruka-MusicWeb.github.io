@@ -1,0 +1,171 @@
+{
+  "covers": [
+    {
+      "id": "chinese-football",
+      "path": "assets/covers/chinese-football-2015.jpg",
+      "width": 960,
+      "height": 960,
+      "bytes": 388053
+    },
+    {
+      "id": "new-challenger",
+      "path": "assets/covers/new-challenger-2017.jpg",
+      "width": 960,
+      "height": 960,
+      "bytes": 394160
+    },
+    {
+      "id": "continue",
+      "path": "assets/covers/continue-2019.jpg",
+      "width": 960,
+      "height": 960,
+      "bytes": 236604
+    },
+    {
+      "id": "win-and-lose",
+      "path": "assets/covers/win-and-lose-2022.jpg",
+      "width": 960,
+      "height": 960,
+      "bytes": 394955
+    }
+  ],
+  "photos": [
+    {
+      "id": "live-wuhan-hero",
+      "path": "assets/media/live-wuhan-hero.jpg",
+      "width": 3034,
+      "height": 1841,
+      "aspectRatio": 1.648,
+      "orientation": "landscape",
+      "bytes": 2587051,
+      "subject": "Chinese Football 乐队在2023年3月武汉麦田音乐周末的现场演出，从左至右：郑紫莉、王博、李立鑫、徐波。",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/4/41/Chinese_Football%E7%8E%B0%E5%9C%BA.jpg"
+    },
+    {
+      "id": "band-press-hero",
+      "path": "assets/media/band-press-hero.jpg",
+      "width": 2000,
+      "height": 1269,
+      "aspectRatio": 1.576,
+      "orientation": "landscape",
+      "bytes": 1267675,
+      "subject": "《Win&Lose》时期官方宣传照（NME 2023-02 专访头图）。",
+      "sourceUrl": "https://www.nme.com/wp-content/uploads/2023/02/NME-Chinese-Football-HERO@2000x1269.jpg"
+    },
+    {
+      "id": "band-press-01",
+      "path": "assets/media/band-press-01.jpg",
+      "width": 2000,
+      "height": 1270,
+      "aspectRatio": 1.575,
+      "orientation": "landscape",
+      "bytes": 282999,
+      "subject": "《Win&Lose》时期官方宣传照 1。",
+      "sourceUrl": "https://www.nme.com/wp-content/uploads/2023/02/NME-Chinese-Football-1@2000x1270.jpg"
+    },
+    {
+      "id": "band-press-02",
+      "path": "assets/media/band-press-02.jpg",
+      "width": 2000,
+      "height": 1270,
+      "aspectRatio": 1.575,
+      "orientation": "landscape",
+      "bytes": 287876,
+      "subject": "《Win&Lose》时期官方宣传照 2。",
+      "sourceUrl": "https://www.nme.com/wp-content/uploads/2023/02/NME-Chinese-Football-2@2000x1270.jpg"
+    },
+    {
+      "id": "band-press-03",
+      "path": "assets/media/band-press-03.jpg",
+      "width": 2000,
+      "height": 1270,
+      "aspectRatio": 1.575,
+      "orientation": "landscape",
+      "bytes": 294489,
+      "subject": "《Win&Lose》时期官方宣传照 3。",
+      "sourceUrl": "https://www.nme.com/wp-content/uploads/2023/02/NME-Chinese-Football-3@2000x1270.jpg"
+    },
+    {
+      "id": "band-press-portrait-01",
+      "path": "assets/media/band-press-portrait-01.jpg",
+      "width": 1800,
+      "height": 2250,
+      "aspectRatio": 0.8,
+      "orientation": "portrait",
+      "bytes": 1102718,
+      "subject": "《Win&Lose》时期竖版人物照（1800×2250）。",
+      "sourceUrl": "https://www.nme.com/wp-content/uploads/2023/02/NME-Chinese-Football-4@1800x2250.jpg"
+    },
+    {
+      "id": "band-press-winlose-release",
+      "path": "assets/media/band-press-winlose-release.jpg",
+      "width": 2000,
+      "height": 1270,
+      "aspectRatio": 1.575,
+      "orientation": "landscape",
+      "bytes": 178470,
+      "subject": "《Win&Lose》发行报道头图。",
+      "sourceUrl": "https://www.nme.com/wp-content/uploads/2023/01/chinese-football-facebook@2000x1270.jpg"
+    },
+    {
+      "id": "band-press-continue-01",
+      "path": "assets/media/band-press-continue-01.jpg",
+      "width": 852,
+      "height": 463,
+      "aspectRatio": 1.84,
+      "orientation": "landscape",
+      "bytes": 131859,
+      "subject": "《Continue？》时期乐队照片（Metropolis Japan 专访头图）。",
+      "sourceUrl": "https://metropolisjapan.com/wp-content/uploads/2019/07/1563339692115-e1563503824597.jpg"
+    },
+    {
+      "id": "band-press-continue-02",
+      "path": "assets/media/band-press-continue-02.jpg",
+      "width": 860,
+      "height": 484,
+      "aspectRatio": 1.777,
+      "orientation": "landscape",
+      "bytes": 122773,
+      "subject": "《Continue？》时期乐队照片 2。",
+      "sourceUrl": "https://metropolisjapan.com/wp-content/uploads/2019/07/1563339737341.jpg"
+    }
+  ],
+  "videoThumbs": [
+    {
+      "videoId": "X2goYUJpq9k",
+      "path": "assets/media/video-thumbs/electronic-girl-mv.jpg",
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "videoId": "GmUeqr51LdE",
+      "path": "assets/media/video-thumbs/awaking-daydream-mv.jpg",
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "videoId": "DLvoJsOnjQE",
+      "path": "assets/media/video-thumbs/continue-mv.jpg",
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "videoId": "kNVXLGP3lYQ",
+      "path": "assets/media/video-thumbs/april-story-mv.jpg",
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "videoId": "ABulQvzDXqI",
+      "path": "assets/media/video-thumbs/audiotree-live-session.jpg",
+      "width": 1280,
+      "height": 720
+    }
+  ],
+  "members": {
+    "xubo": "assets/media/members/xubo.jpg",
+    "wangbo": "assets/media/members/wangbo.jpg",
+    "lilixin": "assets/media/members/lilixin.jpg",
+    "zhengzili": "assets/media/members/zhengzili.jpg"
+  }
+}

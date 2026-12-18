@@ -1,0 +1,264 @@
+/* ==========================================================================
+   ヨルシカ (Yorushika) — Eight-Album Literary Art-Book Design Tokens
+   Sampled directly from all 8 authentic extracted album covers (2017—2026)
+   Zero comic borders, zero offset ink shadows — pure museum hairline & lantern light
+   ========================================================================== */
+
+:root {
+  /* Typography */
+  --font-mincho: 'Shippori Mincho', 'Noto Serif SC', 'Yu Mincho', 'Songti SC', serif;
+  --font-latin: 'Cormorant Garamond', 'Georgia', serif;
+  --font-sans: 'Noto Sans SC', 'Hiragino Kaku Gothic ProN', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  --font-mono: 'JetBrains Mono', 'Consolas', monospace;
+
+  /* Geometry & Museum Hairlines */
+  --header-h: 56px;
+  --container-max: 1280px;
+  --gutter: clamp(18px, 3.6vw, 48px);
+  --radius-plate: 3px;
+
+  /* Live Audio-Reactive Signals (updated smoothly at 60fps) */
+  --audio-bass: 0;
+  --audio-mid: 0;
+  --audio-high: 0;
+  --audio-rms: 0;
+  --beat-kick: 0;
+  --beat-snare: 0;
+  --beat-peak: 0;
+  --climax-glow: 0;
+
+  /* Default Opening Theme: VII · 幻燈 (2023)
+     Takashi Kato Prussian Twilight Oil Painting + Kerosene Lantern Amber Gold */
+  --bg: #0E1A23;
+  --bg-elevated: #142430;
+  --surface: rgba(22, 37, 49, 0.84);
+  --surface-solid: #162633;
+  --ink: #F3EDE2;
+  --ink-muted: #A4B2BE;
+  --accent: #ECBA65;
+  --accent-soft: rgba(236, 186, 101, 0.16);
+  --accent-2: #C98C88;
+  --accent-ink: #121C24;
+  --hairline: rgba(243, 237, 226, 0.15);
+  --hairline-strong: rgba(243, 237, 226, 0.30);
+  --shadow-soft: 0 28px 68px -24px rgba(3, 8, 13, 0.72);
+  --salon-bg: #0B151D;
+  --is-dark: 1;
+}
+
+/* I · 夏草が邪魔をする (2017) — Bleached Milky Summer Mist & Hydrangea Violet */
+:root[data-album="natsukusa"] {
+  --bg: #F5F3EE;
+  --bg-elevated: #ECE9E0;
+  --surface: rgba(252, 251, 248, 0.88);
+  --surface-solid: #FCFBF8;
+  --ink: #252825;
+  --ink-muted: #676D66;
+  --accent: #8262A3;
+  --accent-soft: rgba(130, 98, 163, 0.12);
+  --accent-2: #5D7E58;
+  --accent-ink: #FDFCFA;
+  --hairline: rgba(37, 40, 37, 0.13);
+  --hairline-strong: rgba(37, 40, 37, 0.28);
+  --shadow-soft: 0 24px 60px -26px rgba(48, 44, 38, 0.22);
+  --salon-bg: #EFECE5;
+  --is-dark: 0;
+}
+
+/* II · 負け犬にアンコールはいらない (2018) — Torn Cotton Paper, Midnight Pupil & Chestnut Iris */
+:root[data-album="makeinu"] {
+  --bg: #F2EFE9;
+  --bg-elevated: #E8E3DA;
+  --surface: rgba(250, 248, 244, 0.9);
+  --surface-solid: #FAF8F4;
+  --ink: #131C2B;
+  --ink-muted: #5C626E;
+  --accent: #9A582A;
+  --accent-soft: rgba(154, 88, 42, 0.12);
+  --accent-2: #243959;
+  --accent-ink: #FAF8F4;
+  --hairline: rgba(19, 28, 43, 0.14);
+  --hairline-strong: rgba(19, 28, 43, 0.30);
+  --shadow-soft: 0 24px 60px -24px rgba(19, 28, 43, 0.24);
+  --salon-bg: #EAE5DC;
+  --is-dark: 0;
+}
+
+/* III · だから僕は音楽を辞めた (2019) — Stockholm Gamla Stan Limestone & Terracotta */
+:root[data-album="dakaboku"] {
+  --bg: #F4ECE0;
+  --bg-elevated: #EAE0D1;
+  --surface: rgba(251, 246, 238, 0.9);
+  --surface-solid: #FBF6EE;
+  --ink: #241F1C;
+  --ink-muted: #6C5D52;
+  --accent: #B4492C;
+  --accent-soft: rgba(180, 73, 44, 0.13);
+  --accent-2: #7C6A5B;
+  --accent-ink: #FBF6EE;
+  --hairline: rgba(36, 31, 28, 0.14);
+  --hairline-strong: rgba(36, 31, 28, 0.30);
+  --shadow-soft: 0 24px 60px -24px rgba(56, 34, 22, 0.24);
+  --salon-bg: #EDE2D3;
+  --is-dark: 0;
+}
+
+/* IV · エルマ (2019) — Gothenburg Summer Canopy Green & Dappled Stone Cream */
+:root[data-album="elma"] {
+  --bg: #EEF2E7;
+  --bg-elevated: #E3E9D9;
+  --surface: rgba(248, 250, 243, 0.9);
+  --surface-solid: #F8FAF3;
+  --ink: #1B291E;
+  --ink-muted: #556657;
+  --accent: #2D5C34;
+  --accent-soft: rgba(45, 92, 52, 0.13);
+  --accent-2: #8B9B4C;
+  --accent-ink: #F8FAF3;
+  --hairline: rgba(27, 41, 30, 0.14);
+  --hairline-strong: rgba(27, 41, 30, 0.28);
+  --shadow-soft: 0 24px 60px -24px rgba(27, 48, 30, 0.22);
+  --salon-bg: #E5ECDC;
+  --is-dark: 0;
+}
+
+/* V · 盗作 (2020) — Darkroom Cyanotype Slate, Sheet-Music Cyan & Golden Crack */
+:root[data-album="tousaku"] {
+  --bg: #10171F;
+  --bg-elevated: #17212C;
+  --surface: rgba(23, 33, 44, 0.86);
+  --surface-solid: #182330;
+  --ink: #EAEFF2;
+  --ink-muted: #9AAAB8;
+  --accent: #7BC8C4;
+  --accent-soft: rgba(123, 200, 196, 0.16);
+  --accent-2: #E2B75B;
+  --accent-ink: #0E151C;
+  --hairline: rgba(234, 239, 242, 0.15);
+  --hairline-strong: rgba(234, 239, 242, 0.30);
+  --shadow-soft: 0 28px 68px -24px rgba(3, 7, 12, 0.78);
+  --salon-bg: #0C1219;
+  --is-dark: 1;
+}
+
+/* VI · 創作 (2021) — Blind-Embossed Alabaster Paper & Spring-Thief Sakura Blush */
+:root[data-album="sousaku"] {
+  --bg: #F4F4F1;
+  --bg-elevated: #EAEAE5;
+  --surface: rgba(255, 255, 255, 0.92);
+  --surface-solid: #FFFFFF;
+  --ink: #26282B;
+  --ink-muted: #6C7076;
+  --accent: #B36470;
+  --accent-soft: rgba(179, 100, 112, 0.12);
+  --accent-2: #8A8F96;
+  --accent-ink: #FFFFFF;
+  --hairline: rgba(38, 40, 43, 0.12);
+  --hairline-strong: rgba(38, 40, 43, 0.25);
+  --shadow-soft: 0 24px 60px -28px rgba(38, 40, 43, 0.18);
+  --salon-bg: #EFEFEA;
+  --is-dark: 0;
+}
+
+/* VIII · 二人称 (2026) — Crisp Gallery Daylight, Kraft Envelope & Cobalt Button */
+:root[data-album="ninishou"] {
+  --bg: #EDF0F5;
+  --bg-elevated: #E2E7EF;
+  --surface: rgba(250, 251, 253, 0.9);
+  --surface-solid: #FAFBFE;
+  --ink: #172030;
+  --ink-muted: #59657B;
+  --accent: #263E88;
+  --accent-soft: rgba(38, 62, 136, 0.12);
+  --accent-2: #B89364;
+  --accent-ink: #FAFBFE;
+  --hairline: rgba(23, 32, 48, 0.13);
+  --hairline-strong: rgba(23, 32, 48, 0.28);
+  --shadow-soft: 0 24px 60px -24px rgba(23, 32, 48, 0.2);
+  --salon-bg: #E5EAF2;
+  --is-dark: 0;
+}
+
+/* Base Reset */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: clip;
+  background-color: var(--bg);
+  color: var(--ink);
+  transition: background-color 0.8s ease, color 0.6s ease;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  font-size: 15.5px;
+  line-height: 1.85;
+  background-color: var(--bg);
+  color: var(--ink);
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+  transition: background-color 0.8s ease, color 0.6s ease;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button, input {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+[tabindex="0"]:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+/* Delicate Washi Paper Texture */
+.washi-grain {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 90;
+  opacity: 0.028;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='w'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.68' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23w)'/%3E%3C/svg%3E");
+}
+
+.container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+}
+
+.eyebrow-mono {
+  margin: 0;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--accent);
+  font-variant-numeric: tabular-nums;
+}

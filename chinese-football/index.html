@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-era="chinese-football" data-fx="full">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>CHINESE FOOTBALL // 武汉独立摇滚 · 四部曲音画志</title>
+  <meta name="description" content="来自武汉的 Midwest Emo / 数学摇滚乐队 Chinese Football（国足）交互音画档案：四张代表作无损卡点视觉剧场、乐队编年史、首发阵容与现场影像。">
+  <link rel="preconnect" href="https://fonts.loli.net">
+  <link rel="preconnect" href="https://gstatic.loli.net" crossorigin>
+  <link href="https://fonts.loli.net/css2?family=Barlow+Condensed:ital,wght@0,700;0,900;1,900&family=JetBrains+Mono:wght@400;700&family=Noto+Sans+SC:wght@400;500;700;900&family=Noto+Serif+SC:wght@600;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/motion.css">
+</head>
+<body>
+  <div class="film-grain" aria-hidden="true"></div>
+
+  <!-- Persistent Top Arcade / Matchday Header -->
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <div class="header-brand-group">
+        <a href="../" class="hub-back-link" title="返回音乐总站">← 总站</a>
+        <span class="hub-sep" aria-hidden="true"></span>
+        <a href="#hero" class="brand-link" aria-label="Chinese Football 回到顶部">
+          <span class="brand-mark">CHINESE FOOTBALL</span>
+          <span id="nav-beat-dot" class="beat-dot" aria-hidden="true"></span>
+        </a>
+      </div>
+
+      <nav class="site-nav" aria-label="页面导航">
+        <a href="#hero" data-nav="hero" class="is-active">序幕</a>
+        <a href="#story" data-nav="story">关于乐队</a>
+        <a href="#discography" data-nav="discography">四部曲·卡点剧场</a>
+        <a href="#members" data-nav="members">首发阵容</a>
+        <a href="#archive" data-nav="archive">现场与编年史</a>
+      </nav>
+
+      <div class="header-actions">
+        <button id="fx-toggle" class="btn-chip" type="button" title="切换卡点动效强度">卡点: 强</button>
+        <button id="nav-play-btn" class="btn-pill-accent" type="button">
+          <span class="play-glyph" aria-hidden="true">▶</span>
+          <span id="nav-play-label">播放 · 世界悲</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ACT I: Full-Viewport Hero Stage -->
+    <section id="hero" class="hero" aria-label="开球序幕">
+      <img
+        class="hero-bg-img"
+        src="assets/media/band-press-hero.jpg"
+        alt="Chinese Football 乐队四位成员在武汉长江江滩合影"
+        fetchpriority="high"
+      >
+      <div class="hero-veil" aria-hidden="true"></div>
+      <canvas id="hero-beat-canvas" class="hero-canvas" aria-hidden="true"></canvas>
+
+      <div class="hero-top container">
+        <div class="hero-telemetry">
+          <span>WUHAN, CHINA · EST. 2011.04.01</span>
+          <span class="sep" aria-hidden="true">/</span>
+          <span>MIDWEST EMO · MATH ROCK · INDIE</span>
+          <span class="sep" aria-hidden="true">/</span>
+          <span id="hero-credit-badge">CREDIT 04 · 4 ALBUM TRACKS</span>
+        </div>
+
+        <div class="hero-title-row">
+          <h1 id="hero-wordmark" class="band-wordmark">CHINESE FOOTBALL</h1>
+          <div class="hero-seal" aria-label="国足 武汉">
+            <span>国足</span>
+            <small>武汉 · 野生唱片</small>
+          </div>
+        </div>
+
+        <p class="hero-subtitle">
+          来自武汉的四人数学摇滚 / Midwest Emo 乐队——把青春里说不出口的拧巴、自嘲与不甘心，全部写进闪烁的吉他与明亮的失真里。
+        </p>
+      </div>
+
+      <!-- Bottom Control Ribbon (sits cleanly below the band members in the photograph) -->
+      <div class="hero-footer-bar">
+        <div class="hero-controls-inner container">
+          <div class="hero-cta-group">
+            <button id="hero-start-btn" class="btn-arcade" type="button">
+              <span class="btn-arcade-icon" aria-hidden="true">▶</span>
+              <span id="hero-start-label">PRESS START · 开启音画同步</span>
+            </button>
+            <a href="#discography" class="btn-ghost-ink">进入四部曲剧场 ↓</a>
+          </div>
+
+          <div id="hero-era-pills" class="era-pills" role="group" aria-label="快速切换四张专辑代表作">
+            <button type="button" class="era-pill is-active" data-track-id="chinese-football">
+              <span class="pill-num">01</span>
+              <span class="pill-name">世界悲</span>
+              <span class="pill-year">2015</span>
+            </button>
+            <button type="button" class="era-pill" data-track-id="new-challenger">
+              <span class="pill-num">02</span>
+              <span class="pill-name">电动少女</span>
+              <span class="pill-year">2017</span>
+            </button>
+            <button type="button" class="era-pill" data-track-id="continue">
+              <span class="pill-num">03</span>
+              <span class="pill-name">漂流人间</span>
+              <span class="pill-year">2019</span>
+            </button>
+            <button type="button" class="era-pill" data-track-id="win-and-lose">
+              <span class="pill-num">04</span>
+              <span class="pill-name">世界一分为二</span>
+              <span class="pill-year">2022</span>
+            </button>
+          </div>
+        </div>
+
+        <div id="hero-lyric-strip" class="hero-lyric-strip" aria-live="polite">
+          <div class="lyric-strip-inner container">
+            <span id="hero-lyric-meta" class="lyric-meta">LYRIC // 01 世界悲 · 120 BPM</span>
+            <span id="hero-lyric-text" class="lyric-text">谁把我放逐人群 · 一万人一种表情</span>
+            <span class="lyric-hint">按 SPACE 播放 / 1-4 切歌 / C 空降高潮</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ACT II: Band Manifesto & Wuhan Origin -->
+    <section id="story" class="section halftone-band">
+      <div class="container">
+        <header class="section-header">
+          <p class="section-kicker">01 // KICK-OFF · 2011 武汉愚人节</p>
+          <h2 class="section-title">“如果他们没重组，这本来算致敬”</h2>
+        </header>
+
+        <div class="story-grid">
+          <div class="story-media">
+            <figure class="manga-panel portrait-plate">
+              <div class="plate-img-wrap">
+                <img
+                  src="assets/media/band-press-portrait-01.jpg"
+                  alt="Chinese Football 四人在武汉长江江滩合影，背后是长江大桥"
+                  loading="lazy"
+                >
+                <span class="plate-stamp">ROLL 04 · 18A</span>
+              </div>
+              <figcaption class="plate-caption">
+                <div>
+                  <strong>WUHAN YANGTZE RIVERBANK · 35MM FILM</strong>
+                  <span>徐波 / 王博 / 李立鑫 / 郑紫莉 · 《Win&amp;Lose》时期宣传照</span>
+                </div>
+                <span class="beat-dot" aria-hidden="true"></span>
+              </figcaption>
+            </figure>
+          </div>
+
+          <div class="story-content">
+            <blockquote id="story-quote" class="pull-quote manga-panel">
+              <p class="quote-zh">“三年过去了，我还是没能成为一个强大的人。Chinese Football 也没能出名。只是我有时还会做梦，在梦里我还没有走到最终结局。在某个结局里，我成了一个强大的人，Chinese Football 成了中国摇滚传奇。”</p>
+              <p class="quote-en">“Three years have passed, I still haven't been able to become a powerful man... In a certain ending, Chinese Football became a Chinese rock legend.”</p>
+              <footer class="quote-cite">—— 徐波 Xu Bo · 《Win&amp;Lose》Bandcamp 专辑文案</footer>
+            </blockquote>
+
+            <div id="story-bio" class="bio-copy"></div>
+
+            <aside id="story-name-origin" class="name-origin-box"></aside>
+
+            <dl class="telemetry-strip" aria-label="乐队档案参数">
+              <div class="telemetry-cell">
+                <dt>成军日期</dt>
+                <dd>2011.04.01</dd>
+              </div>
+              <div class="telemetry-cell">
+                <dt>发源地</dt>
+                <dd>中国·武汉</dd>
+              </div>
+              <div class="telemetry-cell">
+                <dt>自有厂牌</dt>
+                <dd>野生唱片 Wild Records</dd>
+              </div>
+              <div class="telemetry-cell">
+                <dt>漫画封面</dt>
+                <dd>史悲 Shi Bei</dd>
+              </div>
+            </dl>
+
+            <div class="diptych-strip">
+              <figure class="manga-panel contact-frame">
+                <img src="assets/media/band-press-02.jpg" alt="乐队四人在武汉江滩芦苇旁" loading="lazy">
+                <figcaption><span>FRAME 22A</span><span>2022 · 武汉江滩</span></figcaption>
+              </figure>
+              <figure class="manga-panel contact-frame">
+                <img src="assets/media/band-press-continue-02.jpg" alt="Continue时期乐队在水边木亭合影" loading="lazy">
+                <figcaption><span>FRAME 09B</span><span>2019 · 《Continue？》巡演时期</span></figcaption>
+              </figure>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ACT III: The Crown Jewel — Four-Album Discography & Beat-Synced Theater -->
+    <section id="discography" class="section discography-section">
+      <div class="container">
+        <header class="section-header section-header-row">
+          <div>
+            <p class="section-kicker">02 // GAME TRILOGY + DEBUT · 四张代表作 × 实时卡点视觉剧场</p>
+            <h2 class="section-title">四部曲：从开球到胜负</h2>
+          </div>
+          <p class="section-note">
+            切换任一专辑，整站将同步切换为对应漫画封面的配色世界，并载入对应专辑代表作与实测鼓点卡点地图。
+          </p>
+        </header>
+
+        <!-- 4-Cartridge Album Selector Bar -->
+        <div id="album-tabs" class="album-tabs" role="tablist" aria-label="选择专辑与代表作"></div>
+
+        <!-- Split Interactive Stage + Liner Notes -->
+        <div class="discography-grid">
+          <!-- LEFT: Beat-Synced Visual Stage -->
+          <div class="beat-stage-panel manga-panel" id="beat-stage-panel">
+            <canvas id="stage-canvas" class="stage-canvas" aria-hidden="true"></canvas>
+
+            <!-- Top Stage HUD -->
+            <div class="stage-hud">
+              <div class="stage-hud-left">
+                <span id="stage-code" class="stage-pill">KICK-OFF · 2015 LP</span>
+                <span id="stage-bpm" class="stage-bpm">120.2 BPM</span>
+                <span id="stage-beat-badge" class="beat-badge" aria-hidden="true">KICK!</span>
+              </div>
+              <div class="stage-hud-right">
+                <span id="stage-choreo-name" class="choreo-tag">PITCH &amp; SONAR</span>
+                <div id="stage-eq" class="stage-eq" aria-hidden="true">
+                  <span class="eq-col"><i data-band="bass"></i><em>B</em></span>
+                  <span class="eq-col"><i data-band="mid"></i><em>M</em></span>
+                  <span class="eq-col"><i data-band="high"></i><em>H</em></span>
+                  <span class="eq-col"><i data-band="rms"></i><em>R</em></span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Center Vinyl & Manga Sleeve Assembly -->
+            <div class="stage-center">
+              <div id="stage-sleeve" class="vinyl-assembly">
+                <div id="stage-vinyl" class="vinyl-disc" aria-hidden="true">
+                  <div class="vinyl-label"></div>
+                </div>
+                <div class="sleeve-frame">
+                  <img
+                    id="stage-cover"
+                    class="sleeve-img"
+                    src="assets/covers/chinese-football-2015.jpg"
+                    alt="Chinese Football 专辑封面"
+                  >
+                </div>
+                <span id="stage-bang" class="manga-bang" aria-hidden="true">!</span>
+              </div>
+            </div>
+
+            <!-- Kinetic Synchronized Lyrics Display -->
+            <div class="stage-lyrics" aria-live="polite">
+              <p id="stage-lyric-prev" class="lyric-line is-prev">&nbsp;</p>
+              <p id="stage-lyric-current" class="lyric-line is-current">点击播放，开启鼓点同步与歌词卡点</p>
+              <p id="stage-lyric-next" class="lyric-line is-next">谁把我放逐人群</p>
+            </div>
+
+            <!-- Interactive Waveform Scrubber + Controls + Climax Cues -->
+            <div class="stage-controls">
+              <div class="waveform-wrap" id="waveform-wrap" title="点击或拖动波形跳转进度">
+                <canvas id="waveform-canvas" class="waveform-canvas"></canvas>
+                <span id="waveform-tooltip" class="waveform-tooltip" aria-hidden="true">00:00</span>
+              </div>
+
+              <div class="transport-row">
+                <div class="transport-buttons">
+                  <button id="btn-prev" class="btn-icon" type="button" aria-label="上一首">⏮</button>
+                  <button id="btn-play" class="btn-play-main" type="button" aria-label="播放或暂停">
+                    <span id="btn-play-icon" aria-hidden="true">▶</span>
+                    <span id="btn-play-text">播放《世界悲》</span>
+                  </button>
+                  <button id="btn-next" class="btn-icon" type="button" aria-label="下一首">⏭</button>
+                </div>
+
+                <div class="transport-meta">
+                  <span id="stage-time" class="timecode">00:00 / 06:26</span>
+                  <label class="volume-control" aria-label="音量调节">
+                    <span class="vol-label">VOL</span>
+                    <input id="stage-volume" type="range" min="0" max="1" step="0.01" value="0.85">
+                  </label>
+                </div>
+              </div>
+
+              <div class="climax-bar">
+                <span class="climax-label">⚡ 空降卡点</span>
+                <div id="climax-cues" class="climax-cues"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- RIGHT: Editorial Liner Notes & Full Verified Tracklist -->
+          <article class="liner-panel manga-panel" aria-label="专辑文案与完整曲目">
+            <div id="album-meta" class="album-meta"></div>
+            <h3 id="album-title" class="album-title">Chinese Football</h3>
+            <p id="album-featured-sub" class="album-featured-sub"></p>
+            <p id="album-concept" class="album-concept"></p>
+
+            <div class="tracklist-header">
+              <span>TRACKLIST · 完整曲目表</span>
+              <span id="tracklist-count" class="mono-dim">13 TRACKS</span>
+            </div>
+            <ol id="album-tracklist" class="tracklist"></ol>
+
+            <details class="credits-details" id="album-credits-wrap">
+              <summary>录音与制作名单 · LINER CREDITS</summary>
+              <ul id="album-credits" class="credits-list"></ul>
+            </details>
+
+            <div id="album-links" class="album-links"></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ACT IV: Starting Four Band Lineup -->
+    <section id="members" class="section halftone-band">
+      <div class="container">
+        <!-- Full-Width Reflection Interlude -->
+        <figure class="reflection-interlude manga-panel">
+          <img
+            src="assets/media/band-press-01.jpg"
+            alt="Chinese Football 四人在武汉江滩水洼中的金色倒影"
+            loading="lazy"
+          >
+          <figcaption class="interlude-plaque">
+            <span class="plaque-tag">WUHAN REFLECTION // 35MM</span>
+            <strong>“看世界一分为二”</strong>
+          </figcaption>
+        </figure>
+
+        <header class="section-header section-header-row">
+          <div>
+            <p class="section-kicker">03 // STARTING FOUR · 首发阵容 × 声部实时响应</p>
+            <h2 class="section-title">场上的四个人</h2>
+          </div>
+          <p class="section-note">
+            播放音乐时，四张球员卡顶部的 8 段 LED 电平表将分别实时响应 <strong>中频吉他 / 高频闪烁 / 低频贝斯 / 鼓点瞬态</strong>。
+          </p>
+        </header>
+
+        <div id="members-grid" class="members-grid"></div>
+        <div id="former-members-bar" class="former-members-bar"></div>
+      </div>
+    </section>
+
+    <!-- ACT V: Live Footage Cinema & Band Chronicle -->
+    <section id="archive" class="section">
+      <div class="container">
+        <header class="section-header">
+          <p class="section-kicker">04 // LIVE ARCHIVE &amp; CHRONICLE · 现场录像与巡演编年史</p>
+          <h2 class="section-title">从武汉 VOX 到北美现场</h2>
+        </header>
+
+        <!-- Panoramic Live Stage Photo -->
+        <figure class="live-hero-frame manga-panel">
+          <div class="live-hero-img-wrap">
+            <img
+              src="assets/media/live-wuhan-hero.jpg"
+              alt="Chinese Football 2023年3月武汉麦田音乐周末现场演出"
+              loading="lazy"
+            >
+            <div class="live-stage-glow" aria-hidden="true"></div>
+          </div>
+          <figcaption class="live-caption">
+            <span>LIVE ARCHIVE // 2023.03 武汉麦田音乐周末</span>
+            <span>舞台从左至右：郑紫莉（鼓）、王博（吉他）、李立鑫（贝斯）、徐波（主唱/吉他）</span>
+          </figcaption>
+        </figure>
+
+        <!-- Broadcast CRT Video Monitor + 5-Tape Selector -->
+        <div class="cinema-grid">
+          <div id="video-monitor" class="video-monitor manga-panel">
+            <div class="monitor-bezel-top">
+              <span id="video-channel-label" class="mono-label">CH-01 // MV · 2017</span>
+              <span class="rec-indicator"><i class="rec-dot" aria-hidden="true"></i> TAPE READY</span>
+            </div>
+
+            <div class="monitor-screen">
+              <img
+                id="video-poster"
+                src="assets/media/video-thumbs/electronic-girl-mv.jpg"
+                alt="视频封面"
+                loading="lazy"
+              >
+              <button id="video-play-btn" class="monitor-play-btn" type="button">
+                <span class="play-triangle" aria-hidden="true">▶</span>
+                <span>点击播放 B站 官方影像</span>
+                <small>自动暂停背景音乐 · Bilibili 官方源直连</small>
+              </button>
+              <div id="video-iframe-wrap" class="monitor-iframe-wrap" hidden></div>
+            </div>
+
+            <div class="monitor-bezel-bottom">
+              <div class="monitor-info">
+                <h3 id="video-title">电动少女 Official MV</h3>
+                <p id="video-desc"></p>
+              </div>
+              <div class="monitor-actions">
+                <button id="video-close-btn" class="btn-chip" type="button" hidden>关闭播放器</button>
+                <a id="video-ext-link" class="btn-chip" href="https://www.bilibili.com/video/BV1cJ411178c/" target="_blank" rel="noopener noreferrer">
+                  在 B站 打开原片 ↗
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <aside class="playlist-column" aria-label="官方影像录像带列表">
+            <div class="playlist-header">
+              <span>VHS TAPE ARCHIVE</span>
+              <span class="mono-dim">05 TAPES</span>
+            </div>
+            <div id="video-playlist" class="video-playlist"></div>
+          </aside>
+        </div>
+
+        <!-- Editorial Leap Diptych + 2011-2025 Chronicle Timeline -->
+        <div class="chronicle-header-block">
+          <div class="chronicle-subhead">
+            <p class="section-kicker">MATCH LOG // 2011 — 2025</p>
+            <h3 class="chronicle-title">十四年巡演与大事记</h3>
+          </div>
+          <div class="timeline-diptych">
+            <figure class="manga-panel contact-frame">
+              <img src="assets/media/band-press-03.jpg" alt="徐波在武汉江滩跃过泥沟，其余成员在一旁注视" loading="lazy">
+              <figcaption><span>LEAP // 2022</span><span>跨越时代 · 武汉江滩</span></figcaption>
+            </figure>
+            <figure class="manga-panel contact-frame">
+              <img src="assets/media/band-press-continue-01.jpg" alt="2019年Continue时期乐队四人合影" loading="lazy">
+              <figcaption><span>TOUR // 2019</span><span>第三次日本巡演 · Metropolis 专访</span></figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <ol id="timeline-grid" class="timeline-grid"></ol>
+      </div>
+    </section>
+  </main>
+
+  <!-- ACT VI: Vinyl Back-Cover Colophon & Arcade Continue Footer -->
+  <footer id="footer" class="site-footer">
+    <div class="container">
+      <div class="footer-hero">
+        <div class="footer-continue-block">
+          <span class="footer-kicker">GAME OVER? // INSERT COIN TO KEEP DRIFTING</span>
+          <div class="continue-display" aria-hidden="true">CONTINUE?</div>
+        </div>
+        <button id="footer-insert-coin" class="btn-arcade btn-arcade-lg" type="button">
+          <span>INSERT COIN · 切换下一章</span>
+          <span class="coin-badge">1P</span>
+        </button>
+      </div>
+
+      <div class="footer-cols">
+        <div id="footer-credits" class="footer-col">
+          <h4>唱片与音频档案 · ARCHIVE CREDITS</h4>
+          <ul>
+            <li><strong>发行厂牌</strong>：野生唱片 Wild Records</li>
+            <li><strong>漫画封面插画</strong>：史悲 Shi Bei</li>
+            <li><strong>视听同步音频</strong>：4 张专辑代表作网页流媒体版（MP3 + 同步 LRC 歌词）</li>
+            <li><strong>现场摄影署名</strong>：武汉麦田现场照源自 Wikimedia Commons（CC 协议）；请前往 Bandcamp / 流媒体支持正版</li>
+            <li><strong>录音室记录</strong>：VOX STUDIO · 光合录音室（详见各专辑名单）</li>
+          </ul>
+        </div>
+
+        <div id="footer-official-links" class="footer-col">
+          <h4>官方与流媒体 · LISTEN</h4>
+          <ul id="footer-links-list" class="link-list"></ul>
+        </div>
+
+        <div id="footer-press-shortcuts" class="footer-col">
+          <h4>专访来源与快捷键 · PRESS &amp; KEYS</h4>
+          <ul id="footer-press-list" class="link-list"></ul>
+          <div class="shortcuts-box">
+            <span><kbd>Space</kbd> 播放/暂停</span>
+            <span><kbd>1</kbd>–<kbd>4</kbd> 切换专辑</span>
+            <span><kbd>C</kbd> 空降高潮</span>
+            <span><kbd>←</kbd><kbd>→</kbd> 进退 5 秒</span>
+          </div>
+        </div>
+      </div>
+
+      <aside class="disclaimer-box" aria-label="版权与免责声明">
+        <span class="disclaimer-tag">DISCLAIMER // 版权与免责声明</span>
+        <p>
+          本页面为非官方乐迷自制致敬作品，<strong>仅用于个人学习、网页视觉创意展示及小范围同好交流，不作任何商业用途，亦不包含任何广告、付费或盈利行为</strong>。页面中所展示的音乐试听、歌词文本、漫画专辑封面、乐队宣传与现场摄影及外部视频链接等素材，其著作权及一切合法权益均归原权利人（Chinese Football 乐队、野生唱片 Wild Records、封面画师史悲及各原摄影师/出版媒体）所有；武汉现场大图源自 Wikimedia Commons 共享协议素材。请通过 Bandcamp、Bilibili 官方频道及各大正版流媒体支持乐队作品与现场演出。<strong>如本页面任何内容不慎侵犯了您的合法权益，请告知作者，收到通知后将第一时间核实并彻底删除相关内容或下线页面。</strong>
+        </p>
+      </aside>
+
+      <div class="footer-bottom">
+        <span>CHINESE FOOTBALL · WUHAN INDIE ARCHIVE</span>
+        <span>非官方乐迷致敬页 · 仅个人非商业交流使用 · 侵删</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Persistent Floating Bottom Audio Deck -->
+  <aside id="audio-dock" class="audio-dock" aria-label="底部全局播放器">
+    <div class="dock-inner">
+      <div class="dock-left">
+        <img id="dock-cover" class="dock-cover" src="assets/covers/chinese-football-2015.jpg" alt="当前播放专辑封面">
+        <div class="dock-meta">
+          <strong id="dock-track">世界悲</strong>
+          <span id="dock-stage">01 · Chinese Football</span>
+        </div>
+      </div>
+
+      <div class="dock-transport">
+        <button id="dock-prev" class="dock-btn" type="button" aria-label="上一首">⏮</button>
+        <button id="dock-play" class="dock-btn dock-btn-play" type="button" aria-label="播放或暂停">▶</button>
+        <button id="dock-next" class="dock-btn" type="button" aria-label="下一首">⏭</button>
+      </div>
+
+      <div class="dock-center">
+        <div class="dock-lyric-row">
+          <span id="dock-lyric" class="dock-lyric">谁把我放逐人群 · 点击播放开启卡点同步</span>
+          <span id="dock-time" class="dock-time">00:00 / 06:26</span>
+        </div>
+        <div id="dock-progress" class="dock-progress" role="slider" tabindex="0" aria-label="播放进度" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+          <div id="dock-progress-fill" class="dock-progress-fill"></div>
+          <div id="dock-climax-dots" class="dock-climax-dots" aria-hidden="true"></div>
+        </div>
+      </div>
+
+      <div class="dock-right">
+        <button id="dock-climax-btn" class="btn-chip btn-climax-mini" type="button" title="空降下一处高潮卡点">⚡ 高潮</button>
+        <input id="dock-volume" class="dock-volume" type="range" min="0" max="1" step="0.01" value="0.85" aria-label="音量">
+        <button id="dock-toggle" class="dock-btn dock-btn-collapse" type="button" aria-label="收起或展开播放器" title="收起/展开播放器">▾</button>
+      </div>
+    </div>
+  </aside>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,216 @@
+/* ==========================================================================
+   CHINESE FOOTBALL — Four-Era Manga-Arcade Zine Design Tokens
+   Sampled directly from the 4 official album covers (artwork by Shi Bei)
+   ========================================================================== */
+
+:root {
+  /* Typography */
+  --font-display: 'Barlow Condensed', 'Impact', 'Arial Narrow', sans-serif;
+  --font-serif-cn: 'Noto Serif SC', 'Songti SC', 'STSong', 'SimSun', serif;
+  --font-sans-cn: 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  --font-mono: 'JetBrains Mono', 'Cascadia Mono', 'Consolas', monospace;
+
+  /* Geometry & Print Craft */
+  --border-w: 2.5px;
+  --border-heavy: 3px;
+  --radius-none: 0px;
+  --radius-sm: 2px;
+  --header-h: 56px;
+  --container-max: 1340px;
+  --gutter: clamp(16px, 3.2vw, 42px);
+
+  /* Live Audio-Reactive Signals (updated at 60fps by audio-engine.js) */
+  --audio-bass: 0;
+  --audio-mid: 0;
+  --audio-high: 0;
+  --audio-rms: 0;
+  --beat-kick: 0;
+  --beat-snare: 0;
+  --beat-peak: 0;
+  --climax-flash: 0;
+
+  /* Default Era 01: Chinese Football (2015 LP · 《世界悲》)
+     Stark B&W Shōnen Sports Manga Screentone + Red-Card Vermilion */
+  --bg: #F5F2EA;
+  --surface: #FFFFFF;
+  --surface-alt: #EAE4D6;
+  --ink: #111110;
+  --ink-muted: #55524B;
+  --accent: #DF3821;
+  --accent-2: #111110;
+  --accent-ink: #FFFFFF;
+  --tone-dot: rgba(17, 17, 16, 0.085);
+  --shadow-color: #111110;
+  --stage-bg: #F8F6F0;
+  --hero-ink: #111110;
+  --hero-ink-sub: #2B2A26;
+  --hero-veil-top: rgba(245, 242, 234, 0.56);
+  --hero-veil-mid: rgba(245, 242, 234, 0.06);
+  --hero-veil-bot: rgba(245, 242, 234, 0.14);
+  --panel-shadow: 6px 6px 0 var(--shadow-color);
+  --panel-shadow-sm: 4px 4px 0 var(--shadow-color);
+}
+
+/* Era 02: Here Comes a New Challenger! (2017 EP · 《电动少女》)
+   Aged Warm Kraft Sketchbook Paper + Sepia Ink + Marker Crimson */
+:root[data-era="new-challenger"] {
+  --bg: #F2E9D3;
+  --surface: #FAF5E8;
+  --surface-alt: #E5D6B5;
+  --ink: #2E2017;
+  --ink-muted: #6A5240;
+  --accent: #D62839;
+  --accent-2: #DD8F6F;
+  --accent-ink: #FAF5E8;
+  --tone-dot: rgba(46, 32, 23, 0.095);
+  --shadow-color: #2E2017;
+  --stage-bg: #F6EEDC;
+  --hero-ink: #2E2017;
+  --hero-ink-sub: #473225;
+  --hero-veil-top: rgba(242, 233, 211, 0.62);
+  --hero-veil-mid: rgba(242, 233, 211, 0.08);
+  --hero-veil-bot: rgba(46, 32, 23, 0.12);
+}
+
+/* Era 03: Continue？ (2019 EP · 《漂流人间》)
+   Stormy Twilight Indigo + Crisp Comic White + Band-Aid Amber Gold */
+:root[data-era="continue"] {
+  --bg: #151C2C;
+  --surface: #1D273D;
+  --surface-alt: #263450;
+  --ink: #F3F5FA;
+  --ink-muted: #A4B5D3;
+  --accent: #F0A83C;
+  --accent-2: #6FA3D6;
+  --accent-ink: #111622;
+  --tone-dot: rgba(243, 245, 250, 0.075);
+  --shadow-color: #070B14;
+  --stage-bg: #101726;
+  --hero-ink: #F5F7FC;
+  --hero-ink-sub: #DCE4F5;
+  --hero-veil-top: rgba(16, 23, 38, 0.86);
+  --hero-veil-mid: rgba(21, 28, 44, 0.36);
+  --hero-veil-bot: rgba(16, 23, 38, 0.54);
+}
+
+/* Era 04: Win&Lose (2022 LP · 《世界一分为二》)
+   Blazing Sunset Apricot/Tangerine + Golden Hair Highlight + Stark Ink Split */
+:root[data-era="win-and-lose"] {
+  --bg: #FFF6EC;
+  --surface: #FFFFFF;
+  --surface-alt: #FDE0C2;
+  --ink: #111112;
+  --ink-muted: #59473C;
+  --accent: #EB6D1F;
+  --accent-2: #F5C400;
+  --accent-ink: #FFFFFF;
+  --tone-dot: rgba(235, 109, 31, 0.12);
+  --shadow-color: #111112;
+  --stage-bg: #FFF9F2;
+  --hero-ink: #111112;
+  --hero-ink-sub: #3A2A1E;
+  --hero-veil-top: rgba(255, 246, 236, 0.62);
+  --hero-veil-mid: rgba(240, 116, 39, 0.08);
+  --hero-veil-bot: rgba(17, 17, 18, 0.14);
+}
+
+/* Reset & Base Document */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: clip;
+  background-color: var(--bg);
+  color: var(--ink);
+  transition: background-color 0.55s ease, color 0.45s ease;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans-cn);
+  font-size: 16px;
+  line-height: 1.75;
+  background-color: var(--bg);
+  color: var(--ink);
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+  transition: background-color 0.55s ease, color 0.45s ease;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button, input {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+[tabindex="0"]:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+}
+
+/* Subtle Organic 35mm Film / Paper Grain Overlay */
+.film-grain {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 90;
+  opacity: 0.032;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  mix-blend-mode: multiply;
+}
+
+:root[data-era="continue"] .film-grain {
+  opacity: 0.05;
+  mix-blend-mode: screen;
+}
+
+/* Signature Manga Panel & Halftone Screentone Primitives */
+.manga-panel {
+  background-color: var(--surface);
+  border: var(--border-w) solid var(--ink);
+  box-shadow: var(--panel-shadow);
+  transition: background-color 0.5s ease, border-color 0.45s ease, box-shadow 0.45s ease, transform 0.2s ease;
+}
+
+.halftone-band {
+  background-image: radial-gradient(var(--tone-dot) 1.35px, transparent 1.35px);
+  background-size: 9px 9px;
+}
+
+.container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+}
+
+.mono-dim {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  letter-spacing: 0.08em;
+  color: var(--ink-muted);
+  font-variant-numeric: tabular-nums;
+}
