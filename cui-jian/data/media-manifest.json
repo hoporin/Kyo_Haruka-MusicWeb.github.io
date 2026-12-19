@@ -1,0 +1,115 @@
+{
+  "generatedAt": "2026-12-19T07:34:41+00:00",
+  "covers": [
+    {
+      "path": "assets/covers/01-changzheng.jpg",
+      "width": 960,
+      "height": 960,
+      "bytes": 475333
+    },
+    {
+      "path": "assets/covers/02-jiejue.jpg",
+      "width": 960,
+      "height": 960,
+      "bytes": 314698
+    },
+    {
+      "path": "assets/covers/03-hongqixia.jpg",
+      "width": 800,
+      "height": 800,
+      "bytes": 106253
+    },
+    {
+      "path": "assets/covers/04-wuneng.jpg",
+      "width": 960,
+      "height": 960,
+      "bytes": 404371
+    },
+    {
+      "path": "assets/covers/05-yanse.jpg",
+      "width": 960,
+      "height": 960,
+      "bytes": 312992
+    },
+    {
+      "path": "assets/covers/06-guangdong.jpg",
+      "width": 960,
+      "height": 960,
+      "bytes": 276786
+    },
+    {
+      "path": "assets/covers/07-feigou.jpg",
+      "width": 960,
+      "height": 960,
+      "bytes": 146832
+    }
+  ],
+  "videoThumbs": [
+    {
+      "path": "assets/media/video-thumbs/changzheng-live.jpg",
+      "width": 720,
+      "height": 450,
+      "bytes": 43584,
+      "bvid": "BV1Cs41117yw"
+    },
+    {
+      "path": "assets/media/video-thumbs/hongbu-mv.jpg",
+      "width": 960,
+      "height": 720,
+      "bytes": 33416,
+      "bvid": "BV1TT4y1s7oH"
+    },
+    {
+      "path": "assets/media/video-thumbs/xuedi-mv.jpg",
+      "width": 960,
+      "height": 600,
+      "bytes": 65376,
+      "bvid": "BV1P6zUYEEcg"
+    },
+    {
+      "path": "assets/media/video-thumbs/hongqixia-live.jpg",
+      "width": 960,
+      "height": 720,
+      "bytes": 47270,
+      "bvid": "BV13iQcYfE85"
+    },
+    {
+      "path": "assets/media/video-thumbs/lansegutou-mv.jpg",
+      "width": 960,
+      "height": 600,
+      "bytes": 81437,
+      "bvid": "BV1Qb4y197S4"
+    },
+    {
+      "path": "assets/media/video-thumbs/bmian-live.jpg",
+      "width": 960,
+      "height": 540,
+      "bytes": 87408,
+      "bvid": "BV182he6ZEhB"
+    }
+  ],
+  "stagePhotos": [
+    {
+      "path": "assets/media/stage-beijing-2008.jpg",
+      "width": 1600,
+      "height": 1068,
+      "bytes": 376676,
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Cui_Jian_concert_Jan_08.jpg",
+      "author": "keso s (洪波)",
+      "year": 2008,
+      "location": "北京工人体育馆",
+      "license": "CC BY-SA 2.0"
+    },
+    {
+      "path": "assets/media/stage-changsha-2022.jpg",
+      "width": 1600,
+      "height": 1063,
+      "bytes": 208710,
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:2022%E5%B4%94%E5%81%A5%E9%95%BF%E6%B2%99_(4).jpg",
+      "author": "布达",
+      "year": 2022,
+      "location": "长沙演唱会现场",
+      "license": "CC BY 2.5"
+    }
+  ]
+}

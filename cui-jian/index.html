@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-album="changzheng" data-signal="full">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>崔健 // CUI JIAN — 声墙档案 1986—2026</title>
+  <meta name="description" content="中国摇滚先驱崔健（Cui Jian）老式开盘磁带录音棚与暗房印样交互式视听档案：7 张录音室专辑、18 首代表作实时声场控台、乐队五声部 LED 电平与 B 站经典现场放映室。">
+  <link rel="preconnect" href="https://fonts.loli.net">
+  <link rel="preconnect" href="https://gstatic.loli.net" crossorigin>
+  <link href="https://fonts.loli.net/css2?family=JetBrains+Mono:wght@400;500;700&family=Noto+Sans+SC:wght@300;400;500;700;900&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/motion.css">
+</head>
+<body>
+  <div class="concrete-grain" aria-hidden="true"></div>
+
+  <!-- Industrial Anodized-Aluminum Top Console Bar -->
+  <header class="console-header" id="console-header">
+    <div class="header-inner">
+      <div class="header-left">
+        <a href="../" class="hub-return" title="返回总站">← 总站</a>
+        <span class="rack-div" aria-hidden="true"></span>
+        <a href="#signal" class="brand-stamp" aria-label="崔健 回到顶部">
+          <span class="brand-cn">崔健</span>
+          <span class="brand-en">CUI JIAN // TAPE ARCHIVE</span>
+          <span id="nav-signal-led" class="signal-led" aria-hidden="true"></span>
+        </a>
+      </div>
+
+      <nav class="console-nav" aria-label="档案章节导航">
+        <a href="#signal" data-nav="signal" class="is-active">01 信号</a>
+        <a href="#deck" data-nav="deck">02 七盘母带</a>
+        <a href="#ensemble" data-nav="ensemble">03 乐队声部</a>
+        <a href="#manifesto" data-nav="manifesto">04 三色宣言</a>
+        <a href="#footage" data-nav="footage">05 暗房映像</a>
+      </nav>
+
+      <div class="header-right">
+        <button id="signal-fx-btn" class="rack-switch" type="button" title="切换声波响应强度">声场: 全开</button>
+        <button id="nav-play-btn" class="fader-cta" type="button">
+          <span id="nav-play-glyph" aria-hidden="true">▶</span>
+          <span id="nav-track-label">一无所有</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- SECTION I: Brutalist Signal & Reel-to-Reel Tape Hero -->
+    <section id="signal" class="signal-hero" aria-label="崔健声墙档案开播序幕">
+      <canvas id="hero-scope-canvas" class="hero-scope-canvas" aria-hidden="true"></canvas>
+
+      <div class="container signal-grid">
+        <!-- Left Brutalist Poster Typography & Hardware Fader Controls -->
+        <div class="signal-left">
+          <div class="telemetry-strip">
+            <span class="led-pill">ON AIR · MONOGRAPH NO. 03</span>
+            <span class="mono-dim">BEIJING 1986—2026 · 7 ALBUMS · 18 MASTER TRACKS</span>
+          </div>
+
+          <h1 class="poster-headline">
+            <span class="headline-cn">崔健</span>
+            <span class="headline-sub">CUI JIAN // 声墙档案</span>
+          </h1>
+
+          <p class="hero-lead">
+            从 1986 年工人体育馆的一声呐喊，到 2022 年金曲奖首位大陆籍歌王。七张录音室母带、十八首代表曲目，用老式开盘磁带机与实测频谱，重放中国摇滚四十年的现场温度。
+          </p>
+
+          <div class="hero-switchboard">
+            <button id="hero-play-btn" class="master-fader-btn" type="button">
+              <span class="fader-cap" aria-hidden="true">
+                <span id="hero-play-glyph">▶</span>
+              </span>
+              <span class="fader-copy">
+                <strong id="hero-play-title">推起推子 · 播放《新长征路上的摇滚》</strong>
+                <small id="hero-play-meta">CH.01 · 1989 · 127.2 BPM · 开启模拟示波与声墙联动</small>
+              </span>
+            </button>
+            <a href="#deck" class="btn-industrial-ghost">进入七盘主控台 ↓</a>
+          </div>
+
+          <div class="channel-strip" aria-label="七张专辑快速切道">
+            <span class="mono-label">TAPE CHANNELS</span>
+            <div id="hero-channels" class="channel-buttons" role="group"></div>
+          </div>
+        </div>
+
+        <!-- Right Dual-Layer Stage & Album Turntable / Reel Plate -->
+        <div class="signal-right">
+          <div class="stage-monitor-card">
+            <div class="monitor-bezel-top">
+              <span id="hero-bezel-ch" class="mono-accent">CH.01 // 1989</span>
+              <span class="mono-dim">REEL 15 IPS · STEREO</span>
+            </div>
+
+            <div class="monitor-visual">
+              <img
+                class="monitor-stage-bg"
+                src="assets/media/stage-changsha-2022.jpg"
+                alt="2022年崔健长沙演唱会聚光舞台现场"
+                loading="eager"
+              >
+              <div class="monitor-stage-veil" aria-hidden="true"></div>
+              <figure class="monitor-sleeve">
+                <img id="hero-cover-img" src="assets/covers/01-changzheng.jpg" alt="新长征路上的摇滚 专辑封面" fetchpriority="high">
+                <figcaption id="hero-cover-cap">01 · 新长征路上的摇滚 (1989)</figcaption>
+              </figure>
+            </div>
+
+            <div class="monitor-bezel-bot">
+              <span id="hero-lyric-ticker" class="hero-ticker">听说过 没见过 两万五千里</span>
+              <span class="mono-dim hero-keys">Space 播放 · 1–7 换盘 · C 高潮</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION II: 7-Tape Master Console & 18-Track Studio Archive -->
+    <section id="deck" class="studio-section deck-section">
+      <div class="container">
+        <header class="section-head">
+          <div class="head-left">
+            <span class="sec-code">SECTION 02 // 7-ALBUM MASTER TAPE CONSOLE</span>
+            <h2 class="sec-title">七盘录音室母带与实测声墙控台</h2>
+          </div>
+          <p class="sec-desc">
+            切换 1989—2021 任意一盘母带，整座录音棚将切换对应时期的真实封面色谱与独立音频可视化算法；每张专辑收录 2–3 首精选母带曲目与同步 LRC 歌词。
+          </p>
+        </header>
+
+        <!-- 7-Tape Horizontal Rack Selector -->
+        <div id="tape-rack" class="tape-rack" role="tablist" aria-label="七张专辑磁带机架"></div>
+
+        <!-- Full-Width Analog Reel-to-Reel Studio Deck -->
+        <div id="master-deck" class="master-deck">
+          <canvas id="deck-visual-canvas" class="deck-visual-canvas" aria-hidden="true"></canvas>
+
+          <!-- Deck Top Telemetry Bar -->
+          <div class="deck-header-bar">
+            <div class="deck-meta-group">
+              <span id="deck-ch-badge" class="deck-badge-accent">CH.01 · 1989</span>
+              <span id="deck-bpm-badge" class="deck-badge">127.2 BPM</span>
+              <span id="deck-algo-badge" class="deck-badge">SUONA &amp; MARCH // 唢呐行进声墙</span>
+            </div>
+
+            <div class="deck-track-bank" id="deck-track-switches" role="group" aria-label="本专辑收录试听曲目"></div>
+          </div>
+
+          <!-- Deck Main Body: Mechanical Tape Reel + Studio Teleprompter Monitor -->
+          <div class="deck-stage">
+            <div class="deck-reel-col">
+              <div class="reel-housing">
+                <div class="reel-spindle" aria-hidden="true">
+                  <span class="reel-spoke"></span>
+                  <span class="reel-spoke"></span>
+                  <span class="reel-spoke"></span>
+                </div>
+                <img id="deck-cover" src="assets/covers/01-changzheng.jpg" alt="当前母带封面">
+              </div>
+              <div class="deck-now-title">
+                <h3 id="deck-track-name">新长征路上的摇滚</h3>
+                <p id="deck-album-meta">新长征路上的摇滚 · 1st Studio Album (1989)</p>
+              </div>
+            </div>
+
+            <div class="teleprompter-panel" aria-live="polite">
+              <div class="teleprompter-bar">
+                <span class="mono-accent">LYRIC MONITOR // 同步提词轨</span>
+                <span id="deck-rate-tag" class="mono-dim">44.1kHz FLAC</span>
+              </div>
+              <div class="teleprompter-lines">
+                <p id="lyric-prev" class="tp-line is-prev">&nbsp;</p>
+                <p id="lyric-cur" class="tp-line is-cur">推起推子播放，启动同步提词与声墙响应</p>
+                <p id="lyric-next" class="tp-line is-next">&nbsp;</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Deck Bottom Industrial Spectrum Scrubber & Transport -->
+          <div class="deck-console-foot">
+            <div class="vu-wave-wrap" id="vu-wave-wrap" title="点击或拖动 160 段声纹刻度跳转进度">
+              <canvas id="vu-wave-canvas" class="vu-wave-canvas"></canvas>
+              <span id="vu-wave-tip" class="vu-wave-tip" aria-hidden="true">00:00</span>
+            </div>
+
+            <div class="deck-transport-row">
+              <div class="transport-btns">
+                <button id="btn-prev" class="hw-btn" type="button" aria-label="上一首">«</button>
+                <button id="btn-play-deck" class="hw-btn hw-btn-play" type="button" aria-label="播放或暂停">
+                  <span id="deck-play-glyph" aria-hidden="true">▶</span>
+                </button>
+                <button id="btn-next" class="hw-btn" type="button" aria-label="下一首">»</button>
+                <span id="deck-timecode" class="deck-timecode">00:00 / 04:45</span>
+              </div>
+
+              <div class="cue-bank">
+                <span class="mono-label">CUE</span>
+                <div id="deck-cues" class="cue-list"></div>
+              </div>
+
+              <label class="gain-slider" aria-label="监听音量">
+                <span class="mono-label">GAIN</span>
+                <input id="deck-volume" type="range" min="0" max="1" step="0.01" value="0.85">
+              </label>
+            </div>
+          </div>
+        </div>
+
+        <!-- Below Deck: Album Liner Notes & Verified Tracklist Ledger -->
+        <div class="ledger-grid">
+          <article class="liner-card">
+            <div id="liner-tags" class="liner-tags"></div>
+            <div class="liner-heading">
+              <h3 id="liner-title">新长征路上的摇滚</h3>
+              <span id="liner-en" class="liner-en">Rock 'n' Roll on the New Long March</span>
+            </div>
+            <p id="liner-concept" class="liner-concept"></p>
+
+            <div class="liner-specs">
+              <div class="spec-row">
+                <span class="spec-key">封面视觉</span>
+                <p id="liner-cover-note"></p>
+              </div>
+              <div class="spec-row">
+                <span class="spec-key">声音坐标</span>
+                <p id="liner-sonic-note"></p>
+              </div>
+              <div class="spec-row">
+                <span class="spec-key">原始发行</span>
+                <p id="liner-label-note"></p>
+              </div>
+            </div>
+
+            <div id="liner-links" class="liner-links"></div>
+          </article>
+
+          <aside class="ledger-tracks" aria-label="专辑完整曲目表">
+            <div class="ledger-head">
+              <span>TRACK LEDGER // 完整核实曲目</span>
+              <span id="ledger-count" class="mono-accent">09 TRACKS</span>
+            </div>
+            <ol id="ledger-list" class="ledger-list"></ol>
+            <details class="ledger-credits">
+              <summary>LRC 词曲与制作注记 · CREDITS</summary>
+              <ul id="ledger-credits-list"></ul>
+            </details>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION III: Live Ensemble & 5-Channel LED Sound Anatomy -->
+    <section id="ensemble" class="studio-section ensemble-section">
+      <div class="container">
+        <header class="section-head">
+          <div class="head-left">
+            <span class="sec-code">SECTION 03 // LIVE ENSEMBLE &amp; 5-CHANNEL METERS</span>
+            <h2 class="sec-title">崔健乐队与五声部实时电平解剖</h2>
+          </div>
+          <p class="sec-desc" id="artist-ethos"></p>
+        </header>
+
+        <!-- Dual Verified Wikimedia Commons Live Concert Stage Plates -->
+        <div id="stage-diptych" class="stage-diptych"></div>
+
+        <!-- 5-Channel Live Mixer Rack (Each driven by its real frequency band!) -->
+        <div id="ensemble-rack" class="ensemble-rack"></div>
+
+        <!-- Artist Biography & Verified Quotes -->
+        <div class="bio-matrix">
+          <div class="bio-col">
+            <span class="sec-code">BIOGRAPHY // 1961—2026</span>
+            <div id="artist-bio-paras" class="bio-paras"></div>
+            <p id="ensemble-footnote" class="ensemble-footnote"></p>
+          </div>
+          <div class="quotes-col" id="artist-quotes"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION IV: Interactive Three-Color Manifesto & Cross-Media Switcher -->
+    <section id="manifesto" class="studio-section manifesto-section">
+      <div class="container">
+        <header class="section-head">
+          <div class="head-left">
+            <span class="sec-code">SECTION 04 // THREE-COLOR MANIFESTO DECK</span>
+            <h2 class="sec-title">红 · 蓝 · 金：三色精神与跨媒介档案</h2>
+          </div>
+          <p class="sec-desc">
+            拨动红、蓝、金三组信号通道，检视崔健四十年来贯穿摇滚现场、真唱运动、电影导演与民乐说唱实验的三条主轴，并直达代表曲目试听。
+          </p>
+        </header>
+
+        <div id="manifesto-tabs" class="manifesto-tabs" role="tablist" aria-label="三色宣言频道"></div>
+
+        <article id="manifesto-monitor" class="manifesto-monitor" data-color="red" aria-live="polite">
+          <div class="manifesto-top">
+            <span id="mf-code" class="mono-accent">SIGNAL // RED-01</span>
+            <div id="mf-tags" class="mf-tags"></div>
+          </div>
+          <h3 id="mf-title">摇滚乐的命脉在真唱与现场</h3>
+          <p id="mf-sub" class="mf-sub"></p>
+          <blockquote id="mf-quote" class="mf-quote"></blockquote>
+          <p id="mf-body" class="mf-body"></p>
+          <div id="mf-jumps" class="mf-jumps"></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- SECTION V: 35mm Darkroom Contact Sheet Screening Room & 40-Year Broadcast Log -->
+    <section id="footage" class="studio-section footage-section">
+      <div class="container">
+        <header class="section-head">
+          <div class="head-left">
+            <span class="sec-code">SECTION 05 // 35MM CONTACT SHEET &amp; CHRONOLOGY</span>
+            <h2 class="sec-title">暗房胶片放映室与四十年编年</h2>
+          </div>
+          <p class="sec-desc">
+            精选 6 支经核实的 Bilibili 4K 修复经典 MV 与标志性演唱会实录。点击放映自动静音主控台音频，避免双声道重叠。
+          </p>
+        </header>
+
+        <div class="contact-screening">
+          <div class="contact-stage-shell">
+            <div class="sprocket-bar" aria-hidden="true">
+              <span>KODAK TRI-X 400 // BEIJING DARKROOM ARCHIVE</span>
+              <span id="film-frame-code">FILM 01A</span>
+            </div>
+
+            <div class="contact-screen" id="contact-screen">
+              <img id="video-poster" src="assets/media/video-thumbs/changzheng-live.jpg" alt="映像剧照" loading="lazy">
+              <button id="video-play-btn" class="screen-play-btn" type="button">
+                <span class="screen-play-box" aria-hidden="true">▶</span>
+                <span>开始放映此卷胶片</span>
+                <small>Bilibili 高清源 · 放映时自动暂停背景音乐</small>
+              </button>
+              <div id="video-iframe-wrap" class="video-iframe-wrap" hidden></div>
+            </div>
+
+            <div class="contact-caption-bar">
+              <div class="contact-caption-text">
+                <span id="video-meta" class="mono-accent">FILM 01A · 1992 · BILIBILI</span>
+                <h3 id="video-title">新长征路上的摇滚（1992 北京演唱会现场）</h3>
+                <p id="video-desc"></p>
+              </div>
+              <div class="contact-caption-actions">
+                <button id="video-close-btn" class="rack-switch" type="button" hidden>停止放映</button>
+                <a id="video-ext-link" class="rack-switch" href="https://www.bilibili.com/video/BV1Cs41117yw/" target="_blank" rel="noopener noreferrer">
+                  前往 B站 观看 ↗
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div id="contact-strip" class="contact-strip" role="listbox" aria-label="35mm 胶片印样列表"></div>
+        </div>
+
+        <div class="chrono-block">
+          <div class="chrono-head">
+            <span class="sec-code">BROADCAST LOG // 1984 — 2024</span>
+            <h3>中国摇滚四十年编年记录</h3>
+          </div>
+          <ol id="chrono-list" class="chrono-list"></ol>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- SECTION VI: Brutalist Archive Colophon & Disclaimer -->
+  <footer id="colophon" class="archive-footer">
+    <div class="container">
+      <div class="footer-banner">
+        <div>
+          <span class="sec-code">END OF REEL // 崔健声墙档案 · 1986—2026</span>
+          <div class="footer-slogan">继续在这条路上撒点儿野。</div>
+        </div>
+        <button id="footer-next-album" class="fader-cta fader-cta-lg" type="button">
+          切至下一盘母带 →
+        </button>
+      </div>
+
+      <div class="footer-cols">
+        <div class="f-col">
+          <h4>ARCHIVE SPECS // 馆藏规格</h4>
+          <ul>
+            <li><strong>收录规模</strong>：7 张正式摇滚录音室专辑 · 18 首代表曲目与同步 LRC 歌词</li>
+            <li><strong>现场摄影</strong>：Wikimedia Commons 开源 CC 协议实拍（署名见展板注记）</li>
+            <li><strong>总站归属</strong>：SOUND ARCHIVE 私人音乐人视听档案馆 · 03 号展厅</li>
+          </ul>
+        </div>
+
+        <div class="f-col">
+          <h4>OFFICIAL &amp; STREAMING // 正版聆听</h4>
+          <ul id="footer-links" class="f-links"></ul>
+        </div>
+
+        <div class="f-col">
+          <h4>CONSOLE SHORTCUTS // 快捷键</h4>
+          <div class="shortcut-grid">
+            <span><kbd>Space</kbd> 播放 / 暂停</span>
+            <span><kbd>1</kbd>–<kbd>7</kbd> 切换七盘专辑</span>
+            <span><kbd>C</kbd> 跳至下一处高潮</span>
+            <span><kbd>←</kbd><kbd>→</kbd> 进退 5 秒</span>
+          </div>
+        </div>
+      </div>
+
+      <aside class="disclaimer-box" aria-label="版权与免责声明">
+        <span class="sec-code">DISCLAIMER // 版权与免责声明</span>
+        <p>
+          本页面为非官方乐迷自制致敬档案，<strong>仅用于个人学习、网页视觉创意展示及小范围同好交流，绝不作任何商业用途，亦不包含任何广告、收费或盈利行为</strong>。页面中所引用的音乐作品、歌词、专辑封面美术及外部 Bilibili 视频链接，其著作权及一切合法权益均归原权利人（崔健、东西音乐及各唱片发行与版权方）所有；两幅演唱会现场摄影源自 Wikimedia Commons，严格遵循其 CC BY-SA 2.0 / CC BY 2.5 协议并注明作者。请通过 Apple Music、正版实体唱片与合法渠道支持音乐人创作。<strong>如本页面任何内容不慎侵犯了您的合法权益，请告知作者，收到通知后将第一时间核实并彻底删除相关内容或下线页面。</strong>
+        </p>
+      </aside>
+
+      <div class="footer-bar">
+        <span>CUI JIAN // SOUNDWALL ARCHIVE (1986—2026)</span>
+        <span>非官方乐迷致敬页 · 仅个人非商业交流使用 · 侵删</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Anodized Studio Monitor Strip (Strictly hidden while in #signal Hero!) -->
+  <aside id="monitor-dock" class="monitor-dock" aria-label="底部录音室监听条">
+    <div class="dock-inner">
+      <div class="dock-left">
+        <img id="dock-cover" class="dock-cover" src="assets/covers/01-changzheng.jpg" alt="当前封面">
+        <div class="dock-meta">
+          <strong id="dock-track">新长征路上的摇滚</strong>
+          <span id="dock-album">CH.01 · 1989</span>
+        </div>
+      </div>
+
+      <div class="dock-controls">
+        <button id="dock-prev" class="dock-btn" type="button" aria-label="上一首">«</button>
+        <button id="dock-play" class="dock-btn dock-btn-main" type="button" aria-label="播放或暂停">▶</button>
+        <button id="dock-next" class="dock-btn" type="button" aria-label="下一首">»</button>
+      </div>
+
+      <div class="dock-center">
+        <div class="dock-top-row">
+          <span id="dock-lyric" class="dock-lyric">听说过 没见过 两万五千里</span>
+          <span id="dock-time" class="dock-time">00:00 / 04:45</span>
+        </div>
+        <div id="dock-progress" class="dock-progress" role="slider" tabindex="0" aria-label="播放进度" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+          <div id="dock-progress-fill" class="dock-progress-fill"></div>
+          <div id="dock-cue-marks" class="dock-cue-marks" aria-hidden="true"></div>
+        </div>
+      </div>
+
+      <div class="dock-right">
+        <button id="dock-cue-btn" class="rack-switch rack-switch-sm" type="button" title="空降下一高潮">CUE</button>
+        <input id="dock-volume" class="dock-volume" type="range" min="0" max="1" step="0.01" value="0.85" aria-label="音量">
+        <button id="dock-collapse" class="dock-btn" type="button" aria-label="折叠或展开监听条">▾</button>
+      </div>
+    </div>
+  </aside>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

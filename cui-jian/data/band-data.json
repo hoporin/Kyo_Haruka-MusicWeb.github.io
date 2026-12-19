@@ -1,0 +1,480 @@
+{
+  "artist": {
+    "name": "崔健",
+    "romaji": "Cui Jian",
+    "moniker": "中国摇滚之父 · 老崔",
+    "activeYears": "1984 —",
+    "origin": "中国 · 北京 (Beijing, China)",
+    "tagline": "从 1986 年工人体育馆的一声呐喊，到 2022 年金曲奖歌王与四十年不息的现场：一把吉他、一支小号，把中国摇滚的根扎进时代混凝土里。",
+    "ethos": "崔健从不把摇滚简化成怀旧符号。他将唢呐、古筝、爵士管乐、放克切分、早期中文说唱与电子实验不断编织进中文语境，并在 2002 年发起「真唱运动」，坚持摇滚的本质不是叛逆姿态，而是直面现实的诚实与现场生命力。",
+    "bio": [
+      "1961 年生于北京音乐世家（父为小号手，母为朝鲜族舞蹈家），早年随父亲学习小号并进入北京歌舞团担任专业小号演奏员。1984 年与刘元等七人组建「七合板」乐队，1986 年 5 月 9 日在北京工人体育馆百名歌星演唱会上以《一无所有》一鸣惊人，正式拉开中国内地原创摇滚乐的序幕。",
+      "此后三十余年间，崔健仅以精雕细琢的节奏推出七张正式摇滚录音室专辑：从《新长征路上的摇滚》《解决》的呐喊与民乐融合，到《红旗下的蛋》《无能的力量》率先在华语摇滚中引入爵士摇滚、密集打击乐与 Hip-Hop 说唱，再到《给你一点颜色》的红黄蓝三色概念、《光冻》的极致声场与《飞狗》的当代回望，每一张都在重写自己的音乐边界。",
+      "音乐之外，他亦以导演身份执导电影《蓝色骨头》（2013/2014）与短片《成都，我爱你》；2016 年凭《光冻》获第 27 届金曲奖最佳演唱录音专辑奖，2022 年凭《飞狗》摘得第 33 届金曲奖最佳华语男歌手奖，成为首位获此殊荣的中国大陆籍男歌手；同年 4 月微信视频号「继续撒点野」线上演唱会吸引超 4500 万人次观看，见证跨代际的摇滚共鸣。"
+    ],
+    "quotes": [
+      {
+        "text": "只要天安门城楼上还挂着毛主席像，我们就是同一代人。",
+        "context": "谈代际经验与《红旗下的蛋》的时代观察"
+      },
+      {
+        "text": "摇滚乐就像一把刀子，它不是为了发泄愤怒，而是为了诚实地切开现实，让光透进来。",
+        "context": "谈摇滚乐的锋芒与真实"
+      },
+      {
+        "text": "如果音乐本身停止了探索，那它就只剩下了怀旧。时间是有 B 面的，现场永远在向前走。",
+        "context": "谈《飞狗》与持续进化（意译自金曲奖及专辑访谈）"
+      }
+    ]
+  },
+  "ensemble": [
+    {
+      "id": "cuijian",
+      "channel": "CH 01",
+      "name": "崔健",
+      "nameEn": "CUI JIAN",
+      "role": "主唱 / 吉他 / 小号 / 词曲与制作",
+      "bandKey": "mid",
+      "meterLabel": "VOCAL & TRUMPET // 中频人声与铜管",
+      "bio": "北京歌舞团专业小号手出身，用沙哑直率、带强烈节奏切分的咬字重新发明了汉语摇滚唱腔；始终包办词曲、编曲与现场艺术统筹，并在音乐之外跨界执导电影《蓝色骨头》。"
+    },
+    {
+      "id": "liuyuan",
+      "channel": "CH 02",
+      "name": "刘元",
+      "nameEn": "LIU YUAN (1960—2024)",
+      "role": "萨克斯 / 唢呐 / 管乐核心（永远的战友）",
+      "bandKey": "high",
+      "meterLabel": "SAX & SUONA // 管乐与唢呐高频",
+      "bio": "中国爵士乐先驱与崔健并肩四十年的灵魂战友。1984 年共同创立「七合板」、1986 年组建 ADO，《一无所有》的唢呐与无数场演出的萨克斯即兴都刻着他的呼吸。2024 年 11 月获中国爵士力量盛典终身成就奖，12 月 22 日于北京辞世，永远留在华语摇滚与爵士的声场里。"
+    },
+    {
+      "id": "eddie",
+      "channel": "CH 03",
+      "name": "艾迪",
+      "nameEn": "EDDIE RANDRIAMAMPIONONA",
+      "role": "主音吉他 / 编曲合作（ADO 时期至今）",
+      "bandKey": "highMid",
+      "meterLabel": "LEAD GUITAR // 布鲁斯与放克吉他",
+      "bio": "来自马达加斯加的传奇吉他手，早期 ADO 乐队核心成员。他将纯正的布鲁斯、放克、雷鬼与非洲律动带入《新长征路上的摇滚》《解决》与《红旗下的蛋》，是塑造崔健乐队硬朗律动基因的关键推手。"
+    },
+    {
+      "id": "beibei",
+      "channel": "CH 04",
+      "name": "贝贝（武勇恒）",
+      "nameEn": "WU YONGHENG / BEIBEI",
+      "role": "鼓 / 打击乐（中后期节奏引擎）",
+      "bandKey": "kick",
+      "meterLabel": "DRUMS & KICK // 低频底鼓与军鼓",
+      "bio": "中国顶尖爵士与摇滚鼓手，曾历练于多支传奇乐队并长期坐镇崔健乐队鼓手席。兼具爆发力与精密爵士切分控制，为《给你一点颜色》《光冻》《飞狗》及大型巡演提供了钢铁般的律动底座。"
+    },
+    {
+      "id": "xiajia",
+      "channel": "CH 05",
+      "name": "夏佳",
+      "nameEn": "XIA JIA",
+      "role": "键盘 / 爵士钢琴 / 合成器织体",
+      "bandKey": "bass",
+      "meterLabel": "KEYS & SYNTH // 和声织体与低频铺底",
+      "bio": "杰出的中国爵士钢琴家与作曲家，将深厚的爵士和声色彩与现代电子键盘织体融入崔健乐队中后期编曲与现场即兴，使《光冻》《飞狗》等作品呈现出丰厚辽阔的当代音响空间。"
+    }
+  ],
+  "ensembleNote": "四十年来，与崔健同台与录音的功勋乐手还包括早期七合板与 ADO 战友、贝斯手刘君利、巴拉什、打击乐与古筝演奏家王勇等众多中国摇滚拓荒者，共同筑起崔健乐队教科书级的现场编制。",
+  "discography": [
+    {
+      "id": "changzheng",
+      "index": 1,
+      "channel": "CH.01",
+      "title": "新长征路上的摇滚",
+      "titleEn": "Rock 'n' Roll on the New Long March",
+      "year": 1989,
+      "releaseDate": "1989-02",
+      "type": "1st Studio Album",
+      "label": "中国旅游声像出版社（海外版：可登唱片）",
+      "eraTag": "中国摇滚原点",
+      "sonicTag": "唢呐 · 古筝 · 粗砺吉他",
+      "coverPath": "assets/covers/01-changzheng.jpg",
+      "conceptNote": "中国内地历史上第一张原创摇滚录音室专辑。在红色丝网剪影与铜金字样之下，崔健把西北唢呐、古筝与硬朗电吉他拧成一股划破沉寂的冲击波。《一无所有》发出整整一代人的自我觉醒之问，《新长征路上的摇滚》在铿锵行进间写尽迷茫与奔跑，《花房姑娘》则留下一抹滚烫又倔强的柔情。",
+      "coverArtNote": "极具冲击力的双色网版视觉：大面积信号红底衬出崔健高反差暗黑剪影，下方压印厚重铜金宋体标题，成为中国摇滚最著名的视觉图腾之一。",
+      "tracklist": [
+        "新长征路上的摇滚",
+        "不再掩饰",
+        "让我睡个好觉",
+        "花房姑娘",
+        "假行僧",
+        "从头再来",
+        "出走",
+        "一无所有",
+        "不是我不明白"
+      ]
+    },
+    {
+      "id": "jiejue",
+      "index": 2,
+      "channel": "CH.02",
+      "title": "解决",
+      "titleEn": "Solution",
+      "year": 1991,
+      "releaseDate": "1991-02",
+      "type": "2nd Studio Album",
+      "label": "中国北光声像艺术公司 / 台湾飞碟唱片",
+      "eraTag": "红布与荒原狂野",
+      "sonicTag": "红布史诗 · 古筝放克 · 早期说唱",
+      "coverPath": "assets/covers/02-jiejue.jpg",
+      "conceptNote": "比首专更具锋芒与多元野心的第二张专辑，将朋克、放克、说唱雏形与东方古筝一炉共冶。《一块红布》以极度克制的节奏层层推向痛彻肺腑的铜管呐喊；《快让我在这雪地上撒点儿野》凭古筝采样与狂野拍点赢得 1991 年美国 MTV 亚洲观众最喜爱歌手奖；同名曲《解决》则以紧绷冷峻的律动直面悬而未决的现实。",
+      "coverArtNote": "暗房银盐质感的半侧肖像被一枚由外汇券、花朵与红吉他碎片拼贴而成的五角星斜切开来，冷灰与炽红的拼贴感极具 90 年代初先锋美学。",
+      "tracklist": [
+        "解决",
+        "这儿的空间",
+        "一块红布",
+        "寂寞就像一团烈火",
+        "投机分子",
+        "快让我在这雪地上撒点儿野",
+        "像一把刀子",
+        "最后一枪",
+        "南泥湾",
+        "子曰"
+      ]
+    },
+    {
+      "id": "hongqixia",
+      "index": 3,
+      "channel": "CH.03",
+      "title": "红旗下的蛋",
+      "titleEn": "Balls Under the Red Flag",
+      "year": 1994,
+      "releaseDate": "1994-08",
+      "type": "3rd Studio Album",
+      "label": "北京东西文化发展公司 / EMI 百代",
+      "eraTag": "爵士摇滚与时代隐喻",
+      "sonicTag": "密集打击乐 · 萨克斯 · 放克说唱",
+      "coverPath": "assets/covers/03-hongqixia.jpg",
+      "conceptNote": "在 90 年代商品大潮奔涌之际，崔健彻底走出早期民谣摇滚框架，全面引入爵士管乐、密集非洲打击乐与尖锐的汉语说唱节奏。《红旗下的蛋》用冷静辛辣的视角审视新旧交替中的一代人；《宽容》以漫长沉潜的节奏流淌出罕见的温柔宽广；压轴曲《彼岸》在迷幻声墙中指向远方。",
+      "coverArtNote": "左右两道朱红竖幅手写英文字幕夹住中央灰白聚光场，上方红底盾徽印着《紅旗下的蛋》，下方红带缠绕的胚胎隐喻着在时代阵痛中孕育的新生。",
+      "tracklist": [
+        "飞了",
+        "宽容",
+        "红旗下的蛋",
+        "北京故事",
+        "盒子",
+        "误会",
+        "最后的抱怨",
+        "彼岸"
+      ]
+    },
+    {
+      "id": "wuneng",
+      "index": 4,
+      "channel": "CH.04",
+      "title": "无能的力量",
+      "titleEn": "The Power of the Powerless",
+      "year": 1998,
+      "releaseDate": "1998-04",
+      "type": "4th Studio Album",
+      "label": "中国唱片上海公司 / 京文唱片",
+      "eraTag": "世纪末暗涌与 Hip-Hop 转向",
+      "sonicTag": "中文说唱先声 · 电子节拍 · 暗夜律动",
+      "coverPath": "assets/covers/04-wuneng.jpg",
+      "conceptNote": "世纪末氛围浓烈的一次大胆转身。崔健大幅压缩传统吉他独奏，将重心推向黑人 Hip-Hop 节拍、采样与冰冷的城市电子律动。《混子》堪称华语摇滚说唱教科书，切分犀利、字字扎心；《时代的晚上》则是无数资深乐迷心中的隐藏至宝，低沉鼓点与暗夜低吟描摹出千年之交的孤独与躁动。",
+      "coverArtNote": "近距离闪光灯抓拍蓝白格纹婴儿服与奶瓶，左下角堆叠极具压迫感的工业空心体与警示琥珀黄英文大字，反差出“无能”与“力量”的剧烈张力。",
+      "tracklist": [
+        "混子",
+        "无能的力量",
+        "九十年代",
+        "笼中鸟儿",
+        "缓冲",
+        "新鲜摇滚 (Rock 'n Roll)",
+        "另一个空间",
+        "春节",
+        "时代的晚上"
+      ]
+    },
+    {
+      "id": "yanse",
+      "index": 5,
+      "channel": "CH.05",
+      "title": "给你一点颜色",
+      "titleEn": "Show You Color",
+      "year": 2005,
+      "releaseDate": "2005-03",
+      "type": "5th Studio Album",
+      "label": "京文唱片 / 东西音乐",
+      "eraTag": "红黄蓝三色概念体系",
+      "sonicTag": "三色叙事 · 电子采样 · 吉他锐度",
+      "coverPath": "assets/covers/05-yanse.jpg",
+      "conceptNote": "阔别七年，崔健用红（心灵）、黄（爱情）、蓝（智慧）三色搭建起高度观念化的双面世界。《蓝色骨头》不仅成为整张专辑的精神核心，更在八年后化作他亲自编导的同名电影；《农村包围城市》以荒诞幽默的方言说唱与电子节拍针砭城乡变迁；《舞过38线》以磅礴律动直面历史裂痕与和平祈愿。",
+      "coverArtNote": "高饱和波普丝网版画：大红底色上矗立着粗糙颗粒感的灰黑孩童背影，背部中央烙印着红黄斑驳的巨大五角星，视觉锋利如街头版画宣言。",
+      "tracklist": [
+        "城市船夫",
+        "蓝色骨头",
+        "迷失的季节",
+        "小城故事 V21（上）",
+        "红先生",
+        "网络处男",
+        "小城故事 V21（中）",
+        "农村包围城市",
+        "小城故事 V21（下）",
+        "舞过38线",
+        "超越那一天"
+      ]
+    },
+    {
+      "id": "guangdong",
+      "index": 6,
+      "channel": "CH.06",
+      "title": "光冻",
+      "titleEn": "Frozen Light",
+      "year": 2015,
+      "releaseDate": "2015-12-18",
+      "type": "6th Studio Album",
+      "label": "索尼音乐娱乐 / 东西音乐",
+      "eraTag": "十年磨剑 · 金曲最佳录音",
+      "sonicTag": "极简声场 · 动态爆破 · 艺术摇滚",
+      "coverPath": "assets/covers/06-guangdong.jpg",
+      "conceptNote": "沉淀十年交出的音响艺术高峰，斩获第 27 届金曲奖「最佳演唱录音专辑奖」。“光冻”喻指本该自由穿行的光被冻结成块，却仍蕴藏破冰而出的力量：同名开篇曲《光冻》在极度克制与骤然撕裂之间展开七分半钟的宏阔动态；《死不回头》则以沉重坚定的贝斯与鼓点宣告老派摇滚人绝不妥协的骨气。",
+      "coverArtNote": "纯粹黑白银灰调：乌云与低垂冷日之前，一块布满裂纹、正欲炸裂的巨型坚冰包裹着一棵倔强伸展的孤树，冷冽、宏大且充满雕塑感。",
+      "tracklist": [
+        "光冻",
+        "死不回头",
+        "鱼鸟之恋",
+        "外面的妞",
+        "酷瓜树",
+        "金色早晨",
+        "滚动的蛋",
+        "浑水湖漫步",
+        "阳光下的梦"
+      ]
+    },
+    {
+      "id": "feigou",
+      "index": 7,
+      "channel": "CH.07",
+      "title": "飞狗",
+      "titleEn": "A Flying Dog",
+      "year": 2021,
+      "releaseDate": "2021-08-27",
+      "type": "7th Studio Album",
+      "label": "环球音乐 / 东西音乐",
+      "eraTag": "金曲奖首位大陆籍歌王",
+      "sonicTag": "现代放克 · 电子爵士 · 时间凝视",
+      "coverPath": "assets/covers/07-feigou.jpg",
+      "conceptNote": "六十岁的崔健没有交出一张安全怀旧的纪念品，而是凭《飞狗》夺下第 33 届金曲奖「最佳华语男歌手奖」，写下大陆音乐人的历史新页。开篇《飞狗》以弹性十足的现代放克律动与讽刺意象直刺当下；《时间的B面》则是全专最深沉动人的诗篇，在沉稳推进的节奏里翻转时间背面，凝视衰老、记忆与不熄的野心。",
+      "coverArtNote": "暗黑舞台顶光只打亮帽檐之下紧抿的胡须与唇线，标志性红星白帽半隐于浓黑之中，下方飞白狂草血红二字「飞狗」扑面而来，极简而威严。",
+      "tracklist": [
+        "飞狗",
+        "时间的B面",
+        "留守者",
+        "末日海滩",
+        "爱情量子定律",
+        "兔子牛",
+        "半边儿天",
+        "继续"
+      ]
+    }
+  ],
+  "manifestoChannels": [
+    {
+      "id": "red-live",
+      "code": "SIGNAL // RED-01",
+      "colorKey": "red",
+      "tabTitle": "红 · 真唱运动与现场",
+      "title": "摇滚乐的命脉在真唱与现场",
+      "subtitle": "从 1986 工人体育馆到 2002「真唱运动」再到 2022《继续撒点野》",
+      "quote": "「假唱是对现场听众最大的欺骗。只要站在舞台上，就必须用真实的汗水和呼吸把每一个音符唱出去。」",
+      "body": "2002 年 8 月，崔健在北京 CD 咖啡馆发起「真唱运动」签名宣言，反对商业演出中的对口型假唱，呼吁保护现场音乐的真实性与尊严。四十年来，无论是 1990 年代横跨大江南北的巡演、2002 年开创中国户外音乐节先河的丽江雪山音乐节，还是 2022 年吸引超 4500 万人观看的线上演唱会《继续撒点野》，崔健始终以最严苛的乐队全真编排证明：摇滚乐在现场永远活着。",
+      "tags": ["1986 工体首唱", "2002 真唱运动", "丽江雪山音乐节", "4500万+ 继续撒点野"],
+      "jumpTrackIds": ["yiwu-suoyou", "xin-changzheng", "yikuai-hongbu"]
+    },
+    {
+      "id": "blue-cinema",
+      "code": "SIGNAL // BLUE-02",
+      "colorKey": "blue",
+      "tabTitle": "蓝 · 银幕与蓝色骨头",
+      "title": "三色哲学与跨界电影作者",
+      "subtitle": "《给你一点颜色》→《成都，我爱你》→ 电影《蓝色骨头》",
+      "quote": "「红是心灵与热血，黄是情爱与冲动，蓝是智慧与清醒——每个人骨子里都需要一根折不断的蓝色骨头。」",
+      "body": "崔健对叙事的野心从未止步于唱片。2005 年在《给你一点颜色》中提出红黄蓝三色概念后，他先是在 2009 年联合执导《成都，我爱你》与音乐纪录电影《超越那一天》，随后历时多年自编自导剧情长片《蓝色骨头》（2013 年亮相罗马电影节，2014 年公映），以两代人的青春与摇滚地下创作交织，把歌曲里的视觉意象延伸至大银幕。",
+      "tags": ["红黄蓝三色概念", "自编自导电影", "《蓝色骨头》", "跨媒介视觉叙事"],
+      "jumpTrackIds": ["lanse-gutou", "guangdong", "shijian-bmian"]
+    },
+    {
+      "id": "gold-pioneer",
+      "code": "SIGNAL // GOLD-03",
+      "colorKey": "gold",
+      "tabTitle": "金 · 民乐与说唱拓荒",
+      "title": "把唢呐、古筝、爵士与 Hip-Hop 焊进中文摇滚",
+      "subtitle": "从未停歇的声音实验者，直至 2022 金曲歌王加冕",
+      "quote": "「西方摇滚是工具，不是模板；中国摇滚必须长出自己的节奏、自己的乐器呼吸和汉语的切分方式。」",
+      "body": "早在 1986–1991 年，崔健便与刘元、艾迪等乐手将唢呐、古筝与失真吉他、布鲁斯律动无缝熔接；1994 年《红旗下的蛋》与 1998 年《无能的力量》更比华语主流早十余年系统探索了中文说唱、放克切分与电子采样。这种长达四十年的持续进化，最终在 2016 年《光冻》最佳录音奖与 2022 年《飞狗》金曲奖最佳华语男歌手奖上获得了华语乐坛最高规格的历史认证。",
+      "tags": ["唢呐与古筝摇滚", "早期中文说唱", "第27届金曲录音奖", "第33届金曲歌王"],
+      "jumpTrackIds": ["xuedi-sadanye", "hongqixia-dedan", "hunzi", "feigou"]
+    }
+  ],
+  "videos": [
+    {
+      "id": "changzheng-live",
+      "frameNo": "FILM 01A",
+      "bvid": "BV1Cs41117yw",
+      "bilibiliUrl": "https://www.bilibili.com/video/BV1Cs41117yw/",
+      "title": "新长征路上的摇滚（1992 北京演唱会现场）",
+      "albumId": "changzheng",
+      "year": 1992,
+      "uploader": "李肖雅",
+      "thumbPath": "assets/media/video-thumbs/changzheng-live.jpg",
+      "description": "1992 年北京演唱会经典现场实录：白衣 Telecaster、烟雾与管乐齐鸣，近百万播放见证早期崔健乐队最炽热的现场张力。"
+    },
+    {
+      "id": "hongbu-mv",
+      "frameNo": "FILM 02A",
+      "bvid": "BV1TT4y1s7oH",
+      "bilibiliUrl": "https://www.bilibili.com/video/BV1TT4y1s7oH/",
+      "title": "一块红布（4K 60帧 修复经典 MV）",
+      "albumId": "jiejue",
+      "year": 1991,
+      "uploader": "我哋聽BEYOND",
+      "thumbPath": "assets/media/video-thumbs/hongbu-mv.jpg",
+      "description": "1991 年《解决》核心代表作《一块红布》经典红布蒙眼音乐录像高清修复版，中国摇滚史上最具象征意义的影像定格。"
+    },
+    {
+      "id": "xuedi-mv",
+      "frameNo": "FILM 03A",
+      "bvid": "BV1P6zUYEEcg",
+      "bilibiliUrl": "https://www.bilibili.com/video/BV1P6zUYEEcg/",
+      "title": "快让我在这雪地上撒点儿野（4K 修复官方 MV）",
+      "albumId": "jiejue",
+      "year": 1991,
+      "uploader": "swansongw",
+      "thumbPath": "assets/media/video-thumbs/xuedi-mv.jpg",
+      "description": "荣获 1991 年美国 MTV 亚洲观众最喜爱歌手奖的传奇音乐录像 4K 修复版，古筝切分与黑白胶片街头奔跑相得益彰。"
+    },
+    {
+      "id": "hongqixia-live",
+      "frameNo": "FILM 04A",
+      "bvid": "BV13iQcYfE85",
+      "bilibiliUrl": "https://www.bilibili.com/video/BV13iQcYfE85/",
+      "title": "红旗下的蛋（2005 北京首体演唱会 60FPS Live）",
+      "albumId": "hongqixia",
+      "year": 2005,
+      "uploader": "青山晨乐",
+      "thumbPath": "assets/media/video-thumbs/hongqixia-live.jpg",
+      "description": "2005 年北京首都体育馆「阳光下的梦」大型个人演唱会实录，完整乐队编制下的爵士摇滚打击乐现场极具压迫感。"
+    },
+    {
+      "id": "lansegutou-mv",
+      "frameNo": "FILM 05A",
+      "bvid": "BV1Qb4y197S4",
+      "bilibiliUrl": "https://www.bilibili.com/video/BV1Qb4y197S4/",
+      "title": "蓝色骨头（音乐录像与银幕意象）",
+      "albumId": "yanse",
+      "year": 2014,
+      "uploader": "Love灬RemiliA",
+      "thumbPath": "assets/media/video-thumbs/lansegutou-mv.jpg",
+      "description": "贯通《给你一点颜色》概念专辑与同名自编自导电影的精神主题曲，凝聚崔健关于红色热血与蓝色清醒的双重思考。"
+    },
+    {
+      "id": "bmian-live",
+      "frameNo": "FILM 06A",
+      "bvid": "BV182he6ZEhB",
+      "bilibiliUrl": "https://www.bilibili.com/video/BV182he6ZEhB/",
+      "title": "时间的B面（电影频道官方全乐队现场）",
+      "albumId": "feigou",
+      "year": 2026,
+      "uploader": "电影频道融媒体中心",
+      "thumbPath": "assets/media/video-thumbs/bmian-live.jpg",
+      "description": "电影频道官方发布的《时间的B面》全编制现场实录：标志性红星白帽下，老崔以沉稳而充满力量的演绎翻转时间背面。"
+    }
+  ],
+  "stagePhotos": [
+    {
+      "path": "assets/media/stage-changsha-2022.jpg",
+      "caption": "2022.01.14 长沙演唱会全乐队现场（左起可见刘元萨克斯、键盘、崔健、鼓手与贝斯）",
+      "credit": "摄影：布达 · Wikimedia Commons (CC BY 2.5)",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:2022%E5%B4%94%E5%81%A5%E9%95%BF%E6%B2%99_(4).jpg"
+    },
+    {
+      "path": "assets/media/stage-beijing-2008.jpg",
+      "caption": "2008.01.05 北京工人体育馆演唱会全景与中央巨幕实景",
+      "credit": "摄影：keso s (洪波) · Wikimedia Commons (CC BY-SA 2.0)",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Cui_Jian_concert_Jan_08.jpg"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "1984",
+      "title": "组建「七合板」乐队",
+      "description": "与刘元等七位专业乐手在北京组建中国内地最早的流行/摇滚乐队之一「七合板」，开始脱离体制编配探索自主创作。",
+      "albumId": "changzheng"
+    },
+    {
+      "date": "1986.05.09",
+      "title": "工体首唱《一无所有》：中国摇滚诞生日",
+      "description": "在北京工人体育馆「让世界充满爱」百名歌星演唱会上，穿着一长一短裤腿唱响《一无所有》，成为公认的中国原创摇滚乐起点。",
+      "albumId": "changzheng"
+    },
+    {
+      "date": "1989.02",
+      "title": "发行首张原创摇滚专辑《新长征路上的摇滚》",
+      "description": "携手 ADO 乐队（刘元、艾迪等）推出中国内地第一张原创摇滚录音室专辑，收录《一无所有》《花房姑娘》《假行僧》等传世经典。",
+      "albumId": "changzheng"
+    },
+    {
+      "date": "1991.02",
+      "title": "《解决》发行并夺得 MTV 亚洲大奖",
+      "description": "第二张专辑《解决》面世，同年 10 月凭独立制作的《快让我在这雪地上撒点儿野》音乐录像斩获美国 MTV 亚洲观众最喜爱歌手奖。",
+      "albumId": "jiejue"
+    },
+    {
+      "date": "1994.08",
+      "title": "《红旗下的蛋》开启爵士摇滚与中文说唱实验",
+      "description": "大幅拓展管乐、打击乐与放克说唱编制，在市场化浪潮中写下锋利而深邃的代际寓言。",
+      "albumId": "hongqixia"
+    },
+    {
+      "date": "1998.04",
+      "title": "《无能的力量》转向世纪末 Hip-Hop 与电子",
+      "description": "推出第四张专辑，以《混子》《时代的晚上》展现冷峻的世纪末城市景观与成熟汉语说唱切分。",
+      "albumId": "wuneng"
+    },
+    {
+      "date": "2002.08",
+      "title": "发起「真唱运动」与丽江雪山音乐节",
+      "description": "公开号召反对假唱、捍卫现场尊严，并于同年主导举办丽江雪山音乐节，开启中国大型户外摇滚音乐节时代。",
+      "albumId": "yanse"
+    },
+    {
+      "date": "2005.03",
+      "title": "《给你一点颜色》构筑红黄蓝三色体系",
+      "description": "沉淀七年发行第五张专辑，以《蓝色骨头》《农村包围城市》《舞过38线》展现更锋利的观念与音响实验。",
+      "albumId": "yanse"
+    },
+    {
+      "date": "2013—2014",
+      "title": "自编自导电影《蓝色骨头》上映",
+      "description": "将摇滚记忆与两代人的历史体验搬上大银幕，亮相罗马电影节并于国内院线公映。",
+      "albumId": "yanse"
+    },
+    {
+      "date": "2015—2016",
+      "title": "《光冻》发行并获第 27 届金曲奖最佳录音专辑",
+      "description": "十年磨一剑，以极致声场动态与艺术摇滚织体赢得华语唱片工业最高录音荣誉。",
+      "albumId": "guangdong"
+    },
+    {
+      "date": "2021—2022",
+      "title": "《飞狗》加冕金曲歌王 & 《继续撒点野》4500 万观看",
+      "description": "2021 年 8 月发行第七张专辑《飞狗》；2022 年 4 月线上演唱会刷屏全网；同年 7 月成为金曲奖史上首位中国大陆籍「最佳华语男歌手」。",
+      "albumId": "feigou"
+    },
+    {
+      "date": "2024.12",
+      "title": "成都巡演唱响《出走》与永别战友刘元",
+      "description": "2024 年 12 月 22 日，并肩四十年的萨克斯与唢呐灵魂乐手刘元辞世；崔健与乐队在巡演舞台深情致敬，继续把未竟的声响带向下一站。",
+      "albumId": "feigou"
+    }
+  ],
+  "links": {
+    "appleMusicArtist": "https://music.apple.com/cn/artist/291689367",
+    "bilibiliSearch": "https://search.bilibili.com/all?keyword=%E5%B4%94%E5%81%A5",
+    "wikimediaCategory": "https://commons.wikimedia.org/wiki/Category:Cui_Jian"
+  }
+}

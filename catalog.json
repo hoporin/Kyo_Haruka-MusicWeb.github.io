@@ -32,9 +32,26 @@
       "aesthetic": "日系文库画集 × 煤油幻灯画廊",
       "summary": "收录 2017《夏草が邪魔をする》至 2026《二人称》全部八张概念作品与十四首代表曲目，支持八卷真采色动态换装、日语竖排同步歌词、拆封书简与 B 站官方影像。",
       "cover": "yorushika/assets/covers/07-gentou.jpg",
-      "secondaryCover": "yorushika/assets/covers/08-ninishou.jpg",
+      "secondaryCover": "yorushika/assets/covers/03-dakaboku.jpg",
       "accent": "#ECBA65",
       "stats": "8 张概念作 · 14 首同步歌词 · 6 支官方 MV",
+      "status": "live"
+    },
+    {
+      "no": "03",
+      "slug": "cui-jian",
+      "sourceDeploy": "Cui Jian/deploy",
+      "sourceRoot": "Cui Jian",
+      "title": "崔健",
+      "subtitle": "Cui Jian · 声墙档案 1986—2026",
+      "region": "BEIJING, CHINA · 1984 —",
+      "genre": "中国摇滚 / 爵士放克 / 说唱先驱",
+      "aesthetic": "老式开盘磁带棚 × 35mm 暗房印样",
+      "summary": "横跨 1989《新长征路上的摇滚》至 2021《飞狗》全部七张摇滚录音室母带与十八首代表曲目，配备七套音频声墙、乐队五声部实时 LED 电平与 35mm 胶片放映室。",
+      "cover": "cui-jian/assets/covers/01-changzheng.jpg",
+      "secondaryCover": "cui-jian/assets/covers/05-yanse.jpg",
+      "accent": "#DC1F26",
+      "stats": "7 张录音室专辑 · 18 首母带 · 6 支现场/MV",
       "status": "live"
     }
   ]
